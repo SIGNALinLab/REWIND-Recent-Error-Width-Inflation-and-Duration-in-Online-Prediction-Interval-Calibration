@@ -1,0 +1,34 @@
+[
+  {
+    "config_sha256": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+    "identifier": "amazon/chronos-2",
+    "revision_or_release": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+    "sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+    "type": "fixed pretrained weights",
+    "use": "download for Level B"
+  },
+  {
+    "config_sha256": "ff17bbc07b792c5a904cca265b8468579d736a4fe84981da25eb871b0a125bc6",
+    "identifier": "google/timesfm-3.0-pytorch",
+    "revision_or_release": "43046b85ec22d584a13f8098c2ed39c889e129c2",
+    "sha256": "a7592b0a8432baee54483254e5647856911ce69e09d09a9bb65904b2d98f17da",
+    "type": "fixed pretrained weights",
+    "use": "download for Level B"
+  },
+  {
+    "config_sha256": "",
+    "identifier": "aalborg-heat-meters-v1.1.zip",
+    "revision_or_release": "aalborg-heat-meters-v1.1",
+    "sha256": "2db920df7cd35f8f529cbaf917e97b41fec9f3562de800e4f021ca26afe8a958",
+    "type": "source dataset",
+    "use": "verify release archive for Level B"
+  },
+  {
+    "config_sha256": "",
+    "identifier": "predist-v2.zip",
+    "revision_or_release": "predist-v2",
+    "sha256": "bbd95677835110a953146441f2215ad4ebd207bf3aca70496ce799605cfc218e",
+    "type": "source dataset",
+    "use": "verify release archive for Level B"
+  }
+]

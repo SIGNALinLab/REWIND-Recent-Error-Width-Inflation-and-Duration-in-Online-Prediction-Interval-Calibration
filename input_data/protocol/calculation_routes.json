@@ -1,0 +1,1762 @@
+{
+  "consumers": {
+    "archived_outputs/aalborg/chronos2/customer_0011b3a3b9988f195728_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_00202a477988211cf32e_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_002b572cf45ea59a676b_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_004b100f8f8900f8b646_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_006b5d1c73baca981e32_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_029a42ecc85f4e7edb2a_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_038585d2b60bb98f4089_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_04356d55fcb2c1ce7bfe_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_047470b73d1f041f91a4_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_0493192659f82e8a39dc_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_04bba9932705eaf9d4f9_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_04ebd1438516da1c68b6_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_04fe2a0de618052d0151_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_04ff8e4f16a63307d1d0_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_053bfe132a9ba9806a13_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_057cb917a1d8cab8cdf8_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_05b275b765d57a06c1cb_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_06700b6ffaf99e63d24d_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_06caeeac7cd6a636cd07_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_072e35fdcfee039f561b_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_075259c49d40abda2a26_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_077893512e0c1c59216d_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_079a682f77c3d748582e_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_08255411e7b77b304a97_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_08ccced3dca1b286b814_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_0905c65e3106fc65b8b3_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_09e2b0d11a674d037717_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_0a6d2955df5d38a0ea66_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_0aa44f0c903c05457fb1_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_0abd538a2042dec2111c_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_0acd4b2bc9a0a2802a53_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/chronos2/customer_0b0275ceba14d9d5f5aa_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/enrollment.json": [
+      "endpoint_scores"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_0011b3a3b9988f195728_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_00202a477988211cf32e_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_002b572cf45ea59a676b_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_004b100f8f8900f8b646_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_006b5d1c73baca981e32_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_029a42ecc85f4e7edb2a_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_038585d2b60bb98f4089_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_04356d55fcb2c1ce7bfe_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_047470b73d1f041f91a4_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_0493192659f82e8a39dc_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_04bba9932705eaf9d4f9_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_04ebd1438516da1c68b6_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_04fe2a0de618052d0151_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_04ff8e4f16a63307d1d0_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_053bfe132a9ba9806a13_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_057cb917a1d8cab8cdf8_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_05b275b765d57a06c1cb_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_06700b6ffaf99e63d24d_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_06caeeac7cd6a636cd07_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_072e35fdcfee039f561b_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_075259c49d40abda2a26_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_077893512e0c1c59216d_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_079a682f77c3d748582e_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_08255411e7b77b304a97_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_08ccced3dca1b286b814_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_0905c65e3106fc65b8b3_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_09e2b0d11a674d037717_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_0a6d2955df5d38a0ea66_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_0aa44f0c903c05457fb1_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_0abd538a2042dec2111c_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_0acd4b2bc9a0a2802a53_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/aalborg/timesfm3/customer_0b0275ceba14d9d5f5aa_intervals.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/score_floor_and_context_flags.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_15/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_15/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_15/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_15/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_15/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_15/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_15/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_15/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_15/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_23/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_23/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_23/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_23/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_23/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_23/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_23/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_23/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_23/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_32/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_32/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_32/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_32/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_32/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_32/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_32/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_32/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_32/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_52/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_52/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_52/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_52/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_52/focal_event_source_history.csv": [
+      "audit",
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_52/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_52/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_52/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_52/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_52/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_6/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_6/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_6/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_6/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_6/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_6/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_6/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_6/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_6/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_62/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_62/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_62/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_62/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_62/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_62/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_62/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_62/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_fault_62/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_21/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_21/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_21/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_21/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_21/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_21/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_21/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_21/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_21/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_27/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_27/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_27/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_27/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_27/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_27/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_27/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_27/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_27/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_50/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_50/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_50/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_50/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_50/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_50/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_50/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_50/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m1_normal_50/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_10/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_10/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_10/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_10/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_10/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_10/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_10/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_10/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_10/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_25/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_25/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_25/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_25/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_25/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_25/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_25/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_25/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_25/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_3/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_3/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_3/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_3/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_3/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_3/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_3/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_3/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_3/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_32/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_32/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_32/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_32/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_32/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_32/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_32/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_32/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_32/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_38/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_38/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_38/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_38/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_38/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_38/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_38/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_38/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_38/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_5/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_5/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_5/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_5/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_5/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_5/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_5/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_5/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_5/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_6/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_6/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_6/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_6/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_6/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_6/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_6/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_6/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_fault_6/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_46/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_46/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_46/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_46/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_46/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_46/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_46/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_46/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_46/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_47/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_47/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_47/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_47/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_47/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_47/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_47/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_47/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_47/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_59/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_59/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_59/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_59/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_59/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_59/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_59/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_59/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/test/m2_normal_59/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_10/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_10/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_10/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_10/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_10/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_10/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_10/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_10/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_10/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_37/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_37/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_37/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_37/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_37/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_37/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_37/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_37/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_37/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_47/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_47/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_47/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_47/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_47/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_47/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_47/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_47/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_47/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_49/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_49/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_49/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_49/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_49/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_49/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_49/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_49/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_49/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_5/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_5/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_5/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_5/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_5/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_5/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_5/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_5/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_5/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_64/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_64/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_64/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_64/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_64/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_64/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_64/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_64/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_64/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_65/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_65/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_65/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_65/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_65/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_65/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_65/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_65/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_65/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_7/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_7/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_7/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_7/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_7/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_7/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_7/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_7/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_fault_7/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_12/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_12/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_12/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_12/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_12/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_12/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_12/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_12/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_12/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_14/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_14/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_14/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_14/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_14/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_14/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_14/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_14/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_14/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_35/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_35/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_35/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_35/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_35/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_35/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_35/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_35/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_35/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_48/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_48/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_48/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_48/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_48/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_48/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_48/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_48/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_48/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_66/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_66/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_66/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_66/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_66/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_66/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_66/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_66/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_66/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_8/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_8/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_8/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_8/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_8/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_8/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_8/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_8/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m1_normal_8/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_35/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_35/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_35/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_35/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_35/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_35/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_35/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_35/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_35/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_37/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_37/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_37/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_37/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_37/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_37/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_37/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_37/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_37/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_41/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_41/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_41/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_41/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_41/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_41/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_41/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_41/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_fault_41/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_56/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_56/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_56/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_56/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_56/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_56/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_56/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_56/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_56/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_58/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_58/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_58/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_58/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_58/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_58/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_58/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_58/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_58/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_61/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_61/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_61/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_61/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_61/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_61/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_61/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_61/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_61/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_62/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_62/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_62/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_62/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_62/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_62/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_62/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_62/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_62/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_67/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_67/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_67/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_67/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_67/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_67/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_67/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_67/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_67/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_68/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_68/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_68/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_68/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_68/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_68/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_68/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_68/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_68/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_69/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_69/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_69/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_69/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_69/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_69/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_69/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_69/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_69/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_70/chronos2_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_70/chronos2_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_70/chronos2_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_70/chronos2_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_70/forecast_issues.csv.gz": [
+      "endpoint_scores",
+      "study",
+      "verify_review"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_70/timesfm3_lead_30_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_70/timesfm3_lead_30_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_70/timesfm3_lead_60_history.csv": [
+      "study"
+    ],
+    "archived_outputs/german_cases/validation/m2_normal_70/timesfm3_lead_60_trace.csv.gz": [
+      "study"
+    ],
+    "archived_outputs/study_records/decision.json": [
+      "endpoint_scores",
+      "study"
+    ]
+  },
+  "proof_results": {
+    "aci-rank-boundaries.csv": "reference_results/theory/aci_rank_boundaries.csv",
+    "fixed-seed-initialization.csv": "reference_results/theory/fixed_seed_initialization.csv",
+    "initialization-law.csv": "reference_results/theory/initialization_law.csv",
+    "near-threshold-cases.csv": "reference_results/theory/near_threshold_cases.csv",
+    "test-details.json": "reference_results/theory/test_details.json",
+    "test-results.csv": "reference_results/theory/test_results.csv",
+    "threshold-roundoff.csv": "reference_results/theory/threshold_roundoff.csv",
+    "window-cutoffs.csv": "reference_results/theory/window_cutoffs.csv"
+  },
+  "publication": {
+    "article/results.tex": "reported_values/rewind_values.tex",
+    "article/value-origins.csv": "reported_values/value_origins.csv",
+    "supplement/derived-tables.tex": "reported_values/supplement/derived_tables.tex",
+    "supplement/results.tex": "reported_values/supplement/supplement_values.tex",
+    "supplement/value-origins.csv": "reported_values/supplement/value_origins.csv"
+  },
+  "reference_trace": "7b16f7c5f74b329e8e915220367176720d5969d9f45ac8130388045181748aaa",
+  "references": {
+    "article/evidence/aalborg-by-engine.csv": "reference_results/aalborg_by_engine.csv",
+    "article/evidence/aalborg-decision-audit.csv": "reference_results/aalborg_decision_audit.csv",
+    "article/evidence/score-summary.csv": "reference_results/score_summary.csv",
+    "proof-tests/distributional-results.json": "reference_results/theory/distributional_results.json",
+    "qa/review-checks.json": "reference_results/verification/review_checks.json",
+    "report/german-source-to-width.pdf": "reported_values/figures/german_source_to_width.pdf",
+    "report/german-source-to-width.svg": "reported_values/figures/german_source_to_width.svg",
+    "report/matched-width-ratios.pdf": "reported_values/figures/matched_width_ratios.pdf",
+    "report/matched-width-ratios.svg": "reported_values/figures/matched_width_ratios.svg",
+    "report/numbers.tex": "reference_results/illustration_values.tex",
+    "report/weight-duration.pdf": "reported_values/figures/weight_duration.pdf",
+    "report/weight-duration.svg": "reported_values/figures/weight_duration.svg",
+    "results/adjacent-issue-patterns.csv.gz": "reference_results/adjacent_issue_patterns.csv.gz",
+    "results/adjacent-width-groups.csv": "reference_results/adjacent_width_groups.csv",
+    "results/barber-changepoints.csv": "reference_results/barber_changepoints.csv",
+    "results/duration-cutoffs-tests.csv": "reference_results/duration_cutoffs_tests.csv",
+    "results/duration-tests.json": "reference_results/duration_tests.json",
+    "results/effective-level-tests.json": "reference_results/effective_level_tests.json",
+    "results/effective-levels.csv": "reference_results/effective_levels.csv",
+    "results/endpoint-inventory.csv": "reference_results/endpoint_inventory.csv",
+    "results/extreme-age-certificates.csv": "reference_results/extreme_age_certificates.csv",
+    "results/extreme-counts-by-cohort.csv": "reference_results/extreme_counts_by_cohort.csv",
+    "results/focal-duration.csv": "reference_results/focal_duration.csv",
+    "results/focal-independent-crosscheck.csv": "reference_results/focal_independent_crosscheck.csv",
+    "results/front-table.csv": "reference_results/front_table.csv",
+    "results/general-weight-tests.json": "reference_results/general_weight_tests.json",
+    "results/german-native-intervals.csv.gz": "reference_results/german_native_intervals.csv.gz",
+    "results/german-native-selected.csv.gz": "reference_results/german_native_selected.csv.gz",
+    "results/independent-audit.json": "reference_results/independent_audit.json",
+    "results/initial-moment-regimes.json": "reference_results/initial_moment_regimes.json",
+    "results/initial-seed-counts.csv": "reference_results/initial_seed_counts.csv",
+    "results/matched-exclusions.csv": "reference_results/matched_exclusions.csv",
+    "results/matched-issues.csv.gz": "reference_results/matched_issues.csv.gz",
+    "results/matched-width-groups.csv": "reference_results/matched_width_groups.csv",
+    "results/native-admission-audit.json": "reference_results/native_admission_audit.json",
+    "results/offset-summary.csv": "reference_results/offset_summary.csv",
+    "results/paired-offsets.csv.gz": "reference_results/paired_offsets.csv.gz",
+    "results/prespecified-aalborg-crosscheck.csv": "reference_results/prespecified_aalborg_crosscheck.csv",
+    "results/release-order-coverage.csv": "reference_results/release_order_coverage.csv",
+    "results/source-scale-ratios.csv": "reference_results/source_scale_ratios.csv",
+    "results/study-summary.json": "reference_results/study_summary.json",
+    "results/theory-constants.json": "reference_results/theory_constants.json",
+    "results/threshold-separation.csv": "reference_results/threshold_separation.csv",
+    "results/weight-duration-grid.csv.gz": "reference_results/weight_duration_grid.csv.gz",
+    "results/width-failures.csv": "reference_results/width_failures.csv",
+    "results/width-reconstructions.csv.gz": "reference_results/width_reconstructions.csv.gz",
+    "results/zero-miss-widths.csv": "reference_results/zero_miss_widths.csv"
+  },
+  "supply": {
+    "proof-tests/results/aci-rank-boundaries.csv": "aci-rank-boundaries.csv",
+    "proof-tests/results/fixed-seed-initialization.csv": "fixed-seed-initialization.csv",
+    "proof-tests/results/initialization-law.csv": "initialization-law.csv",
+    "proof-tests/results/near-threshold-cases.csv": "near-threshold-cases.csv",
+    "proof-tests/results/test-details.json": "test-details.json",
+    "proof-tests/results/test-results.csv": "test-results.csv",
+    "proof-tests/results/threshold-roundoff.csv": "threshold-roundoff.csv",
+    "proof-tests/results/window-cutoffs.csv": "window-cutoffs.csv",
+    "reference/aci-rank-boundaries.csv": "aci-rank-boundaries.csv",
+    "reference/fixed-seed-initialization.csv": "fixed-seed-initialization.csv",
+    "reference/initialization-law.csv": "initialization-law.csv",
+    "reference/test-results.csv": "test-results.csv",
+    "reference/threshold-roundoff.csv": "threshold-roundoff.csv"
+  },
+  "theory_sources": "input_data/protocol/theory_sources.csv",
+  "theory_values": "reported_values/generated_theory_values.tex",
+  "views": {
+    "adjacency-plan.json": "input_data/protocol/adjacent_exceedance_plan.json",
+    "analysis-plan.json": "input_data/protocol/analysis_plan.json",
+    "audit/figure_verification.json": "audit/figure_verification.json",
+    "audit/verify_saved_evidence.py": "audit/verify_saved_evidence.py",
+    "code/adjacency.py": "source_code/evaluation/adjacent_exceedance_width_ratios.py",
+    "code/article_values.py": "source_code/reporting/generate_manuscript_values.py",
+    "code/barber_changepoints.py": "source_code/evaluation/changepoint_example.py",
+    "code/clocks.py": "source_code/evaluation/german_label_release_clock.py",
+    "code/distributional_supplement.py": "source_code/reporting/generate_distributional_supplement.py",
+    "code/duration.py": "source_code/evaluation/block_duration_tests.py",
+    "code/effective_levels.py": "source_code/evaluation/effective_quantile_levels.py",
+    "code/endpoint_scores.py": "source_code/evaluation/matched_interval_scores.py",
+    "code/exhibits.py": "source_code/reporting/plot_empirical_figures.py",
+    "code/gaussian_tail.py": "source_code/theory_checks/gaussian_tail.py",
+    "code/shift_example.py": "source_code/evaluation/sustained_shift_example.py",
+    "code/study.py": "source_code/evaluation/analyze_saved_intervals.py",
+    "code/study_box.py": "source_code/evaluation/initial_profile_probabilities.py",
+    "code/supplement_provenance.py": "audit/supplement_value_origins.py",
+    "code/supplement_values.py": "source_code/reporting/generate_supplement_values.py",
+    "code/verify_german_source_ages.py": "audit/verify_german_source_ages.py",
+    "code/verify_review.py": "audit/verify_width_and_miss_classifications.py",
+    "code/weight_theory.py": "source_code/evaluation/geometric_weights_and_duration.py",
+    "foundation/foundation_runner.py": "source_code/theory_checks/foundation_runner.py",
+    "foundation/reference_fixture.py": "source_code/theory_checks/reference_fixture.py",
+    "foundation/reference_power.py": "source_code/theory_checks/reference_power.py",
+    "foundation/svml-power-table.bin": "source_code/theory_checks/svml-power-table.bin",
+    "proof-tests/code/distributional_tests.py": "tests/distributional_tests.py",
+    "proof-tests/code/fixtures.py": "tests/fixtures.py",
+    "proof-tests/code/population.py": "source_code/theory_checks/population.py",
+    "proof-tests/code/render_values.py": "source_code/theory_checks/render_values.py",
+    "proof-tests/code/settings.py": "source_code/theory_checks/settings.py",
+    "proof-tests/code/synthetic_tests.py": "tests/synthetic_tests.py",
+    "proof-tests/original/aalborg_calibrators.py": "source_code/interval_calibration/aalborg_calibrators.py",
+    "proof-tests/original/aalborg_meters.py": "source_code/data_preparation/aalborg_meters.py",
+    "proof-tests/original/aalborg_pace.py": "source_code/interval_calibration/aalborg_pace.py",
+    "proof-tests/original/analysis.py": "source_code/evaluation/aalborg_scores.py",
+    "proof-tests/original/data.py": "source_code/data_preparation/aalborg_meters.py",
+    "proof-tests/original/deep_review.py": "source_code/evaluation/reconstruct_german_source_history.py",
+    "proof-tests/original/german_matched_calibrators.py": "source_code/interval_calibration/german_matched_calibrators.py",
+    "proof-tests/original/local_audit.py": "source_code/interval_calibration/replay_german_comparators.py",
+    "proof-tests/original/pace.py": "source_code/interval_calibration/pace_tracker.py",
+    "proof-tests/original/replay.py": "source_code/interval_calibration/german_matched_calibrators.py",
+    "proof-tests/original/replay_german_comparators.py": "source_code/interval_calibration/replay_german_comparators.py",
+    "proof-tests/original/result_storage.py": "source_code/data_preparation/result_storage.py",
+    "proof-tests/original/storage.py": "source_code/data_preparation/result_storage.py",
+    "proof-tests/original/trace_pace.py": "source_code/interval_calibration/aalborg_pace.py",
+    "reference/analysis.py": "source_code/evaluation/aalborg_scores.py",
+    "reference/barber-expected-cutoffs.csv": "input_data/protocol/barber_expected_cutoffs.csv",
+    "reference/barber-setting-2.json": "input_data/protocol/barber_setting_2.json",
+    "reference/benchmark.py": "source_code/data_preparation/german_lead_grid.py",
+    "reference/data.py": "source_code/data_preparation/aalborg_meters.py",
+    "reference/dataset-release-metadata.json": "input_data/protocol/dataset_release_metadata.json",
+    "reference/deep_review.py": "source_code/evaluation/reconstruct_german_source_history.py",
+    "reference/delayed-feedback-equations.json": "input_data/protocol/delayed_feedback_equations.json",
+    "reference/evaluation-census.json": "input_data/protocol/evaluation_census.json",
+    "reference/focal-event.json": "input_data/protocol/focal_event.json",
+    "reference/historical-simulation-example.json": "input_data/protocol/historical_simulation_example.json",
+    "reference/pace.py": "source_code/interval_calibration/pace_tracker.py",
+    "reference/replay.py": "source_code/interval_calibration/german_matched_calibrators.py",
+    "reference/schedules.json": "input_data/protocol/schedules.json",
+    "reference/source_data.py": "source_code/data_preparation/german_observation_clock.py",
+    "reference/timesfm-release.json": "input_data/protocol/timesfm_release.json"
+  }
+}

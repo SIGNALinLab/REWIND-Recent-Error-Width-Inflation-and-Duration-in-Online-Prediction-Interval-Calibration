@@ -1,0 +1,82 @@
+{
+  "chronos_receipt": "environment/chronos_model_receipt.json",
+  "config_paths": {
+    "chronos2": "environment/chronos_model_configuration.json",
+    "timesfm3": "environment/timesfm_model_configuration.json"
+  },
+  "configs": {
+    "chronos2": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031",
+    "timesfm3": "ff17bbc07b792c5a904cca265b8468579d736a4fe84981da25eb871b0a125bc6"
+  },
+  "contexts": 548,
+  "day": "2020-01-01",
+  "endpoints": {
+    "chronos2": "6a4012b062eaf70a61abfca3c07138bdfd419af85ecb4bdcca627488f2faecfb",
+    "timesfm3": "92d99b70dc9a68bba36780ec9d98c0cf4ad2b28709ebf8874c0ac3a65442fac7"
+  },
+  "enrollment": "archived_outputs/aalborg/enrollment.json",
+  "meter": "0011b3a3b9988f1957280805c66d717e0a34a36cd1970369509e3fe7f3437d69",
+  "modules": {
+    "aalborg_calibrators": "source_code/interval_calibration/aalborg_calibrators.py",
+    "aalborg_campaign": "source_code/forecast_inference/aalborg_campaign.py",
+    "aalborg_meters": "source_code/data_preparation/aalborg_meters.py",
+    "aalborg_pace": "source_code/interval_calibration/aalborg_pace.py",
+    "aalborg_scores": "source_code/evaluation/aalborg_scores.py",
+    "forecast_settings": "source_code/forecast_inference/forecast_settings.py",
+    "foundation_gpu": "source_code/forecast_inference/foundation_gpu.py",
+    "result_storage": "source_code/data_preparation/result_storage.py",
+    "runtime_checks": "source_code/data_preparation/runtime_checks.py",
+    "timesfm_backend": "source_code/forecast_inference/timesfm_backend.py",
+    "timesfm_config": "source_code/forecast_inference/timesfm_config.py"
+  },
+  "packages": {
+    "chronos-forecasting": "2.2.2",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "safetensors": "0.8.0",
+    "torch": "2.7.1+cu126",
+    "transformers": "4.57.6"
+  },
+  "paths": {
+    "chronos2": "archived_outputs/aalborg/chronos2/customer_0011b3a3b9988f195728_intervals.csv.gz",
+    "timesfm3": "archived_outputs/aalborg/timesfm3/customer_0011b3a3b9988f195728_intervals.csv.gz"
+  },
+  "policy": {
+    "batch": 2,
+    "pause_temp": 75,
+    "rest_seconds": 0.3
+  },
+  "raw": "aalborg-heat-meters-v1.1.zip",
+  "raw_sha256": "2db920df7cd35f8f529cbaf917e97b41fec9f3562de800e4f021ca26afe8a958",
+  "reference_archive_sha256": "7791365509121baf44d92265f282c0427b4860fa95304bcf473a3e42921317ef",
+  "repositories": {
+    "chronos2": "amazon/chronos-2",
+    "timesfm3": "google/timesfm-3.0-pytorch"
+  },
+  "revisions": {
+    "chronos2": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+    "timesfm3": "43046b85ec22d584a13f8098c2ed39c889e129c2"
+  },
+  "seed": 3201,
+  "tolerance": {
+    "basis": "Same enrolled issue keys, checked source rows, frozen weights, archived runtime and FP32 batch policy. Require every selected endpoint field and every score to agree exactly.",
+    "batch_basis": "Retain the published code's engineering test of singleton versus paired synthetic FP32 input. These allowances never apply to the customer comparison.",
+    "endpoint_and_score_tolerance": 0,
+    "synthetic_batch_check_only": {
+      "chronos2": {
+        "atol": 0.005,
+        "rtol": 2e-05
+      },
+      "timesfm3": {
+        "atol": 0.0005,
+        "rtol": 0.0005
+      }
+    }
+  },
+  "vendor_commit": "918df02c9d366b2145bc5876135fa2131d3ed2a6",
+  "weight_hashes": {
+    "chronos2": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+    "timesfm3": "a7592b0a8432baee54483254e5647856911ce69e09d09a9bb65904b2d98f17da"
+  }
+}

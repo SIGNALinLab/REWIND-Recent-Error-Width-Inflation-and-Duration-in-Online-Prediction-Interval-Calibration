@@ -1,0 +1,44 @@
+{
+  "aalborg_day": "2020-01-01",
+  "aalborg_policy": {
+    "batch": 2,
+    "pause_temp": 75,
+    "rest_seconds": 0.3
+  },
+  "aalborg_selection": "input_data/aalborg_smoke.json",
+  "german_selection": "input_data/protocol/german_campaign.json",
+  "matching": {
+    "basis": "Same enrolled issue keys, checked source rows, frozen weights, archived runtime and FP32 batch policy. Require every selected endpoint field and every score to agree exactly.",
+    "batch_basis": "Retain the published code's engineering test of singleton versus paired synthetic FP32 input. These allowances never apply to the customer comparison.",
+    "endpoint_and_score_tolerance": 0,
+    "synthetic_batch_check_only": {
+      "chronos2": {
+        "atol": 0.005,
+        "rtol": 2e-05
+      },
+      "timesfm3": {
+        "atol": 0.0005,
+        "rtol": 0.0005
+      }
+    }
+  },
+  "model_configurations": {
+    "chronos2": "environment/chronos_model_configuration.json",
+    "timesfm3": "environment/timesfm_model_configuration.json"
+  },
+  "model_revisions": {
+    "chronos2": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+    "timesfm3": "43046b85ec22d584a13f8098c2ed39c889e129c2"
+  },
+  "protocol_sha256": "350718a19be46a78a7e3db1eab8818e7facf914a247b567b31770a76b51be19c",
+  "repositories": {
+    "chronos2": "amazon/chronos-2",
+    "timesfm3": "google/timesfm-3.0-pytorch"
+  },
+  "scope": "Verified trial settings only. No German inference or cohort rerun in the plan gate.",
+  "smoke_seed": 3201,
+  "weight_sha256": {
+    "chronos2": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+    "timesfm3": "a7592b0a8432baee54483254e5647856911ce69e09d09a9bb65904b2d98f17da"
+  }
+}

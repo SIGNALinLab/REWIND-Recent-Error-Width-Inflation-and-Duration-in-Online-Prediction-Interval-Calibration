@@ -1,0 +1,324 @@
+id,identifier,raw,source,calculation,typeset,rgb
+1,vNative,58296,results/study-summary.json,native,"58{,}296",4227073
+2,vSlots,291480,results/study-summary.json,slots,"291{,}480",4227074
+3,vExtIntervals,1558,results/study-summary.json,native_with_extreme,"1{,}558",4227075
+4,vExtSlots,4827,results/study-summary.json,extreme_slots,"4{,}827",4227076
+5,vAgeMedian,2.0,results/study-summary.json,age_extreme_eligible_median,2,4227077
+6,vAgeMax,81,results/study-summary.json,age_extreme_eligible_max,81,4227078
+7,vAllWidth,174888,results/study-summary.json,traced,"174{,}888",4227079
+8,vExactWidth,55831,results/study-summary.json,width_exact,"55{,}831",4227080
+9,vAgeUnknown,19057,results/study-summary.json,slots minus exact ages,"19{,}057",4227081
+10,vPeakN,8,results/study-summary.json,sum of older source counts,8,4227082
+11,vPeakNAll,15,results/study-summary.json,seeds times selected slots,15,4227083
+12,vSourceA,1481514600000000000,results/study-summary.json,"peak_source_a on the shifted PreDist calendar, read as UTC",03:50,4227084
+13,vSourceB,1481515200000000000,results/study-summary.json,"peak_source_b on the shifted PreDist calendar, read as UTC",04:00,4227085
+14,vPeakTime,1481520000000000000,results/study-summary.json,"peak_issue_ns on the shifted PreDist calendar, read as UTC",05:20,4227086
+15,vSourceDate,1481520000000000000,results/study-summary.json,"published PreDist calendar date, read as UTC",12 December 2016,4227087
+16,vZA,5143.445880965354,results/study-summary.json,standardized focal score,5143.45,4227088
+17,vZB,6172.135774715031,results/study-summary.json,standardized focal score,6172.14,4227089
+18,vAgeA,2,results/study-summary.json,identity,2,4227090
+19,vAgeB,1,results/study-summary.json,identity,1,4227091
+20,vPeakBySeed[0],2,results/study-summary.json,ordered components,2,4227092
+21,vPeakBySeed[1],3,results/study-summary.json,ordered components,3,4227093
+22,vPeakBySeed[2],3,results/study-summary.json,ordered components,3,4227094
+23,vNewerCount,0,results/study-summary.json,sum of newer-source selected slots at peak,0,4227095
+24,vPairCounts[0],8,results/focal-duration.csv,ordered components,8,4227096
+25,vPairCounts[1],8,results/focal-duration.csv,ordered components,8,4227097
+26,vPairCounts[2],4,results/focal-duration.csv,ordered components,4,4227098
+27,vPairAges[0],0,results/focal-duration.csv,ordered components,0,4227099
+28,vPairAges[1],1,results/focal-duration.csv,ordered components,1,4227100
+29,vPairAges[2],2,results/focal-duration.csv,ordered components,2,4227101
+30,vLastPairAge,2,results/focal-duration.csv,last observed younger-source age with a positive combined count after strict release,2,4227102
+31,vFirstNo,1481521200000000000,results/focal-duration.csv,next observed issue with neither source,05:40,4227103
+32,vPeakWidth,1077090.0602728366,results/width-reconstructions.csv.gz,"maximum focal width over seeds, rounded to kW","1{,}077{,}090",4227104
+33,vDisFull,2.3283064365386963e-10,results/study-summary.json,maximum absolute reconstructed width difference in kW,2.328\times10^{-10},4227105
+34,vRawCheck,2030,results/independent-audit.json,identity,"2{,}030",4227106
+35,vExtremeT,10,analysis-plan.json,identity,10,4227107
+36,cHistoryWindow,3,analysis-plan.json,identity,3,4227108
+37,cThetaOne,1,analysis-plan.json,identity,1,4227109
+38,cThetaTwo,1.5,analysis-plan.json,identity,1.5,4227110
+39,cThetaThree,2,analysis-plan.json,identity,2,4227111
+40,front/1/k,1,results/front-table.csv,k,1,4227112
+41,front/1/expected_tracker_share,0.0048281156697931111425505621284034820931100823112198919559686562928136689251990993,results/front-table.csv,expected_tracker_share,0.483\%,4227113
+42,front/1/expected_count_all,0.14484347009379333427651686385210446279330246933659675867905968878441006775597298,results/front-table.csv,expected_count_all,0.145,4227114
+43,front/1/probability_any_five,0.02390859409304009530886802800031673262904296433406747284420750798930418275881089,results/front-table.csv,probability_any_five,2.391\%,4227115
+44,front/1/aci_extremes,20,results/front-table.csv,aci_extremes,20,4227116
+45,front/2/k,2,results/front-table.csv,k,2,4227117
+46,front/2/expected_tracker_share,0.49502826065951024549524718110786683467647407769089827183975485411733237302017662,results/front-table.csv,expected_tracker_share,49.503\%,4227118
+47,front/2/expected_count_all,14.850847819785307364857415433236005040294222330726948155192645623519971190605299,results/front-table.csv,expected_count_all,14.851,4227119
+48,front/2/probability_any_five,0.96716512495447966101758972491178836392066558721828607966709586182308508612149354,results/front-table.csv,probability_any_five,96.717\%,4227120
+49,front/2/aci_extremes,20,results/front-table.csv,aci_extremes,20,4227121
+50,front/3/k,3,results/front-table.csv,k,3,4227122
+51,front/3/expected_tracker_share,0.67715794609798838023036929658380183300853648302309246767025435888285955034077977,results/front-table.csv,expected_tracker_share,67.716\%,4227123
+52,front/3/expected_count_all,20.314738382939651406911078897514054990256094490692774030107630766485786510223393,results/front-table.csv,expected_count_all,20.315,4227124
+53,front/3/probability_any_five,0.99649288095286764826948869956832004734385465312050834906909131628465120089973107,results/front-table.csv,probability_any_five,99.649\%,4227125
+54,front/3/aci_extremes,20,results/front-table.csv,aci_extremes,20,4227126
+55,level/decay/4/5,4/5,results/effective-levels.csv,illustrative decay,0.80,4227127
+56,level/decay/9/10,9/10,results/effective-levels.csv,illustrative decay,0.90,4227128
+57,level/decay/19/20,19/20,results/effective-levels.csv,illustrative decay,0.95,4227129
+58,level/decay/1,1,results/effective-levels.csv,illustrative decay,1.00,4227130
+59,vMissStep,1/250,results/effective-levels.csv,gamma times one minus target miscoverage,0.004,4227131
+60,level/r1/r,1,results/effective-levels.csv,number of separated recent scores,1,4227132
+61,level/r1/pace/9/10,39998937544044496500922644874711856881492683066189386422016101700153043630036394791268022461203823996/44998671930055620626153306093389821101865853832736733027520127125191304537545493489085028076504779995,results/effective-levels.csv,older strict weighted level before rounding,0.889,4227133
+62,level/r1/pace/19/20,50405817512336168122094300255627752433843824242260361848806668504263594076413687774108600336948435141015315933376502271537438487996/59838145389849636648876117306094690542304780302825452311008335630329492595517109717635750421185543926269144916720627839421798109995,results/effective-levels.csv,older strict weighted level before rounding,0.842,4227134
+63,level/r1/pace/1,80/99,results/effective-levels.csv,older strict weighted level before rounding,0.808,4227135
+64,level/r1/alpha_after_misses,49/250,results/effective-levels.csv,alpha_after_misses,0.196,4227136
+65,level/r1/aci_effective_exact,19899/24500,results/effective-levels.csv,aci_effective_exact,0.812,4227137
+66,level/r1/rank,81,results/effective-levels.csv,one-based higher rank,81,4227138
+67,level/r1/older,99,results/effective-levels.csv,older buffer size,99,4227139
+68,level/r2/r,2,results/effective-levels.csv,number of separated recent scores,2,4227140
+69,level/r2/pace/9/10,2105207239160236657943297098669045099025930687694178232737689563165949664738757620593053813747569684/2131509048950295822429121373336306373782413359617722790922111953957437080923447025741317267184462105,results/effective-levels.csv,older strict weighted level before rounding,0.988,4227141
+70,level/r2/pace/19/20,1292456859290670977489597442451993652149841647237445175610427397545220360933684301900220521460216285667059382907089801834293294564/1457114749084810046674908902392992065187302059046806469513034246931525451167105377375275651825270357083824228633862252292866618205,results/effective-levels.csv,older strict weighted level before rounding,0.887,4227142
+71,level/r2/pace/1,40/49,results/effective-levels.csv,older strict weighted level before rounding,0.816,4227143
+72,level/r2/alpha_after_misses,24/125,results/effective-levels.csv,alpha_after_misses,0.192,4227144
+73,level/r2/aci_effective_exact,9999/12125,results/effective-levels.csv,aci_effective_exact,0.825,4227145
+74,level/r2/rank,81,results/effective-levels.csv,one-based higher rank,81,4227146
+75,level/r2/older,98,results/effective-levels.csv,older buffer size,98,4227147
+76,level/r3/r,3,results/effective-levels.csv,number of separated recent scores,3,4227148
+77,level/r3/pace/19/20,50405817512336168122094300255627752433843824242260361848806668504263594076413687774108600336948435141015315933376502271537438487996/53967338547542649233194510586197090542304780302825452311008335630329492595517109717635750421185543926269144916720627839421798109995,results/effective-levels.csv,older strict weighted level before rounding,0.934,4227149
+78,level/r3/pace/1,80/97,results/effective-levels.csv,older strict weighted level before rounding,0.825,4227150
+79,level/r3/alpha_after_misses,47/250,results/effective-levels.csv,alpha_after_misses,0.188,4227151
+80,level/r3/aci_effective_exact,6699/8000,results/effective-levels.csv,aci_effective_exact,0.837,4227152
+81,level/r3/rank,82,results/effective-levels.csv,one-based higher rank,82,4227153
+82,level/r3/older,97,results/effective-levels.csv,older buffer size,97,4227154
+83,vMissPath[0],48,results/front-table.csv,ordered components,48,4227155
+84,vMissPath[1],45,results/front-table.csv,ordered components,45,4227156
+85,vMissPath[2],43,results/front-table.csv,ordered components,43,4227157
+86,vScaleMedians[0],1.0660270170864887,results/source-scale-ratios.csv,"median in native, smoothed median, smoothed past-load order",1.066,4227158
+87,vScaleMedians[1],0.9409614329643853,results/source-scale-ratios.csv,"median in native, smoothed median, smoothed past-load order",0.941,4227159
+88,vScaleMedians[2],0.9511692329915036,results/source-scale-ratios.csv,"median in native, smoothed median, smoothed past-load order",0.951,4227160
+89,vScaleMaxima[0],6070.4564343917245,results/source-scale-ratios.csv,"maximum in native, smoothed median, smoothed past-load order",6070.456,4227161
+90,vScaleMaxima[1],48.32294251686065,results/source-scale-ratios.csv,"maximum in native, smoothed median, smoothed past-load order",48.323,4227162
+91,vScaleMaxima[2],40.400248530568966,results/source-scale-ratios.csv,"maximum in native, smoothed median, smoothed past-load order",40.400,4227163
+92,vRangeLow,1,results/theory-constants.json,range_min from analytical formulas and study configuration,1,4227164
+93,vRangeHigh,30,results/theory-constants.json,range_max from analytical formulas and study configuration,30,4227165
+94,vOdds,4,results/theory-constants.json,odds from analytical formulas and study configuration,4,4227166
+95,vGridStep,0.001,results/theory-constants.json,step from analytical formulas and study configuration,0.001,4227167
+96,vBoundAges[0],4,results/theory-constants.json,integer universal age ceiling,4,4227168
+97,vBoundAges[1],8,results/theory-constants.json,integer universal age ceiling,8,4227169
+98,vBoundAges[2],12,results/theory-constants.json,integer universal age ceiling,12,4227170
+99,vPairCeiling,8,results/theory-constants.json,universal upper bound for the predeclared two-score block,8,4227171
+100,vUniformWindows[0],5,results/theory-constants.json,"equality window k/(1-p) for one, two and three upper scores",5,4227172
+101,vUniformWindows[1],10,results/theory-constants.json,"equality window k/(1-p) for one, two and three upper scores",10,4227173
+102,vUniformWindows[2],15,results/theory-constants.json,"equality window k/(1-p) for one, two and three upper scores",15,4227174
+103,vHighPrimary,3,adjacency-plan.json,primary threshold fixed before examining pattern outcomes,3,4227175
+104,vHighSens[0],2,adjacency-plan.json,prespecified sensitivity values for the new post hoc comparison,2,4227176
+105,vHighSens[1],4,adjacency-plan.json,prespecified sensitivity values for the new post hoc comparison,4,4227177
+106,vDKZeroPct,70.650636492220650636492220650636492220650636492220650636492220650636492220650636,results/zero-miss-widths.csv,6993/9898 times 100,70.7,4227178
+107,vDKPastPct,73.765152885833182558349918581508956034014836258368011579518726252940112176587661,results/zero-miss-widths.csv,8154/11054 times 100,73.8,4227179
+108,vDEZeroPct,63.177431328878990348923533778767631774313288789903489235337787676317743132887899,results/zero-miss-widths.csv,6808/10776 times 100,63.2,4227180
+109,vDEPastPct,59.203369012107387260922968941919635023688366380066678364625372872433760308826110,results/zero-miss-widths.csv,6748/11398 times 100,59.2,4227181
+110,adjacent/Germany/model median/2/threshold,2,results/adjacent-width-groups.csv,threshold,2,4227182
+111,adjacent/Germany/model median/2/lone_n,520,results/adjacent-width-groups.csv,lone_n,520,4227183
+112,adjacent/Germany/model median/2/lone_median,2.0024223686518554,results/adjacent-width-groups.csv,lone_median,2.00,4227184
+113,adjacent/Germany/model median/2/adjacent_pair_n,344,results/adjacent-width-groups.csv,adjacent_pair_n,344,4227185
+114,adjacent/Germany/model median/2/adjacent_pair_median,3.0598006505259696,results/adjacent-width-groups.csv,adjacent_pair_median,3.06,4227186
+115,adjacent/Germany/model median/2/pair_minus_lone,1.0573782818741142,results/adjacent-width-groups.csv,pair_minus_lone,1.06,4227187
+116,adjacent/Germany/model median/3/threshold,3,results/adjacent-width-groups.csv,threshold,3,4227188
+117,adjacent/Germany/model median/3/lone_n,264,results/adjacent-width-groups.csv,lone_n,264,4227189
+118,adjacent/Germany/model median/3/lone_median,2.8150450260441486,results/adjacent-width-groups.csv,lone_median,2.82,4227190
+119,adjacent/Germany/model median/3/adjacent_pair_n,177,results/adjacent-width-groups.csv,adjacent_pair_n,177,4227191
+120,adjacent/Germany/model median/3/adjacent_pair_median,4.007730292914027,results/adjacent-width-groups.csv,adjacent_pair_median,4.01,4227192
+121,adjacent/Germany/model median/3/pair_minus_lone,1.1926852668698782,results/adjacent-width-groups.csv,pair_minus_lone,1.19,4227193
+122,adjacent/Germany/model median/4/threshold,4,results/adjacent-width-groups.csv,threshold,4,4227194
+123,adjacent/Germany/model median/4/lone_n,168,results/adjacent-width-groups.csv,lone_n,168,4227195
+124,adjacent/Germany/model median/4/lone_median,3.3142715134867773,results/adjacent-width-groups.csv,lone_median,3.31,4227196
+125,adjacent/Germany/model median/4/adjacent_pair_n,110,results/adjacent-width-groups.csv,adjacent_pair_n,110,4227197
+126,adjacent/Germany/model median/4/adjacent_pair_median,5.2828931574829046,results/adjacent-width-groups.csv,adjacent_pair_median,5.28,4227198
+127,adjacent/Germany/model median/4/pair_minus_lone,1.9686216439961273,results/adjacent-width-groups.csv,pair_minus_lone,1.97,4227199
+128,adjacent/Germany/past load/2/threshold,2,results/adjacent-width-groups.csv,threshold,2,4227200
+129,adjacent/Germany/past load/2/lone_n,376,results/adjacent-width-groups.csv,lone_n,376,4227201
+130,adjacent/Germany/past load/2/lone_median,2.0534046646320006,results/adjacent-width-groups.csv,lone_median,2.05,4227202
+131,adjacent/Germany/past load/2/adjacent_pair_n,266,results/adjacent-width-groups.csv,adjacent_pair_n,266,4227203
+132,adjacent/Germany/past load/2/adjacent_pair_median,3.138071294417454,results/adjacent-width-groups.csv,adjacent_pair_median,3.14,4227204
+133,adjacent/Germany/past load/2/pair_minus_lone,1.0846666297854535,results/adjacent-width-groups.csv,pair_minus_lone,1.08,4227205
+134,adjacent/Germany/past load/3/threshold,3,results/adjacent-width-groups.csv,threshold,3,4227206
+135,adjacent/Germany/past load/3/lone_n,206,results/adjacent-width-groups.csv,lone_n,206,4227207
+136,adjacent/Germany/past load/3/lone_median,2.621199989935225,results/adjacent-width-groups.csv,lone_median,2.62,4227208
+137,adjacent/Germany/past load/3/adjacent_pair_n,148,results/adjacent-width-groups.csv,adjacent_pair_n,148,4227209
+138,adjacent/Germany/past load/3/adjacent_pair_median,4.461862052268346,results/adjacent-width-groups.csv,adjacent_pair_median,4.46,4227210
+139,adjacent/Germany/past load/3/pair_minus_lone,1.840662062333121,results/adjacent-width-groups.csv,pair_minus_lone,1.84,4227211
+140,adjacent/Germany/past load/4/threshold,4,results/adjacent-width-groups.csv,threshold,4,4227212
+141,adjacent/Germany/past load/4/lone_n,128,results/adjacent-width-groups.csv,lone_n,128,4227213
+142,adjacent/Germany/past load/4/lone_median,2.7228755936098246,results/adjacent-width-groups.csv,lone_median,2.72,4227214
+143,adjacent/Germany/past load/4/adjacent_pair_n,94,results/adjacent-width-groups.csv,adjacent_pair_n,94,4227215
+144,adjacent/Germany/past load/4/adjacent_pair_median,6.001089377820212,results/adjacent-width-groups.csv,adjacent_pair_median,6.00,4227216
+145,adjacent/Germany/past load/4/pair_minus_lone,3.2782137842103873,results/adjacent-width-groups.csv,pair_minus_lone,3.28,4227217
+146,adjacent/Aalborg/model median/2/threshold,2,results/adjacent-width-groups.csv,threshold,2,4227218
+147,adjacent/Aalborg/model median/2/lone_n,1001,results/adjacent-width-groups.csv,lone_n,"1{,}001",4227219
+148,adjacent/Aalborg/model median/2/lone_median,1.7752559883184087,results/adjacent-width-groups.csv,lone_median,1.78,4227220
+149,adjacent/Aalborg/model median/2/adjacent_pair_n,403,results/adjacent-width-groups.csv,adjacent_pair_n,403,4227221
+150,adjacent/Aalborg/model median/2/adjacent_pair_median,3.1288517658703316,results/adjacent-width-groups.csv,adjacent_pair_median,3.13,4227222
+151,adjacent/Aalborg/model median/2/pair_minus_lone,1.353595777551923,results/adjacent-width-groups.csv,pair_minus_lone,1.35,4227223
+152,adjacent/Aalborg/model median/3/threshold,3,results/adjacent-width-groups.csv,threshold,3,4227224
+153,adjacent/Aalborg/model median/3/lone_n,663,results/adjacent-width-groups.csv,lone_n,663,4227225
+154,adjacent/Aalborg/model median/3/lone_median,1.910985112862095,results/adjacent-width-groups.csv,lone_median,1.91,4227226
+155,adjacent/Aalborg/model median/3/adjacent_pair_n,232,results/adjacent-width-groups.csv,adjacent_pair_n,232,4227227
+156,adjacent/Aalborg/model median/3/adjacent_pair_median,4.0000412769869325,results/adjacent-width-groups.csv,adjacent_pair_median,4.00,4227228
+157,adjacent/Aalborg/model median/3/pair_minus_lone,2.0890561641248375,results/adjacent-width-groups.csv,pair_minus_lone,2.09,4227229
+158,adjacent/Aalborg/model median/4/threshold,4,results/adjacent-width-groups.csv,threshold,4,4227230
+159,adjacent/Aalborg/model median/4/lone_n,504,results/adjacent-width-groups.csv,lone_n,504,4227231
+160,adjacent/Aalborg/model median/4/lone_median,1.9189868123423768,results/adjacent-width-groups.csv,lone_median,1.92,4227232
+161,adjacent/Aalborg/model median/4/adjacent_pair_n,169,results/adjacent-width-groups.csv,adjacent_pair_n,169,4227233
+162,adjacent/Aalborg/model median/4/adjacent_pair_median,5.097330504766556,results/adjacent-width-groups.csv,adjacent_pair_median,5.10,4227234
+163,adjacent/Aalborg/model median/4/pair_minus_lone,3.1783436924241792,results/adjacent-width-groups.csv,pair_minus_lone,3.18,4227235
+164,adjacent/Aalborg/past load/2/threshold,2,results/adjacent-width-groups.csv,threshold,2,4227236
+165,adjacent/Aalborg/past load/2/lone_n,680,results/adjacent-width-groups.csv,lone_n,680,4227237
+166,adjacent/Aalborg/past load/2/lone_median,1.6169367010266684,results/adjacent-width-groups.csv,lone_median,1.62,4227238
+167,adjacent/Aalborg/past load/2/adjacent_pair_n,174,results/adjacent-width-groups.csv,adjacent_pair_n,174,4227239
+168,adjacent/Aalborg/past load/2/adjacent_pair_median,2.880971801614234,results/adjacent-width-groups.csv,adjacent_pair_median,2.88,4227240
+169,adjacent/Aalborg/past load/2/pair_minus_lone,1.2640351005875654,results/adjacent-width-groups.csv,pair_minus_lone,1.26,4227241
+170,adjacent/Aalborg/past load/3/threshold,3,results/adjacent-width-groups.csv,threshold,3,4227242
+171,adjacent/Aalborg/past load/3/lone_n,454,results/adjacent-width-groups.csv,lone_n,454,4227243
+172,adjacent/Aalborg/past load/3/lone_median,1.6255797182038492,results/adjacent-width-groups.csv,lone_median,1.63,4227244
+173,adjacent/Aalborg/past load/3/adjacent_pair_n,76,results/adjacent-width-groups.csv,adjacent_pair_n,76,4227245
+174,adjacent/Aalborg/past load/3/adjacent_pair_median,3.268243938445093,results/adjacent-width-groups.csv,adjacent_pair_median,3.27,4227246
+175,adjacent/Aalborg/past load/3/pair_minus_lone,1.642664220241244,results/adjacent-width-groups.csv,pair_minus_lone,1.64,4227247
+176,adjacent/Aalborg/past load/4/threshold,4,results/adjacent-width-groups.csv,threshold,4,4227248
+177,adjacent/Aalborg/past load/4/lone_n,330,results/adjacent-width-groups.csv,lone_n,330,4227249
+178,adjacent/Aalborg/past load/4/lone_median,1.679355140718372,results/adjacent-width-groups.csv,lone_median,1.68,4227250
+179,adjacent/Aalborg/past load/4/adjacent_pair_n,54,results/adjacent-width-groups.csv,adjacent_pair_n,54,4227251
+180,adjacent/Aalborg/past load/4/adjacent_pair_median,3.5960359068771695,results/adjacent-width-groups.csv,adjacent_pair_median,3.60,4227252
+181,adjacent/Aalborg/past load/4/pair_minus_lone,1.9166807661587975,results/adjacent-width-groups.csv,pair_minus_lone,1.92,4227253
+182,vCapVals[0],959.6683663302525,results/offset-summary.csv,median issue-specific theoretical cap,959.67,4227254
+183,vCapVals[1],960.6683663302525,results/offset-summary.csv,median issue-specific theoretical cap,960.67,4227255
+184,vCapVals[2],10.596683663302525,results/offset-summary.csv,median issue-specific theoretical cap,10.60,4227256
+185,vSmallOffset,0.9998579365600582,results/offset-summary.csv,pace_add_nominal median width ratio,0.99986,4227257
+186,vBigOffset,0.9807995458308676,results/offset-summary.csv,pace_add_10pct median width ratio,0.98080,4227258
+187,vZeroNative,2,results/offset-summary.csv,zero_native,2,4227259
+188,vPairN,58294,results/offset-summary.csv,pairs,"58{,}294",4227260
+189,vDECoh,16704,results/matched-exclusions.csv,Germany Coh,"16{,}704",4227261
+190,vDETotal,19432,results/matched-exclusions.csv,Germany Total,"19{,}432",4227262
+191,vDEEarly,1294,results/matched-exclusions.csv,Germany Early,"1{,}294",4227263
+192,vDEGap,354,results/matched-exclusions.csv,release_order_uncertified,354,4227264
+193,vDEMissing,1080,results/matched-exclusions.csv,recent_label_without_saved_same_run_ACI,"1{,}080",4227265
+194,vDEMedians[0],0.8520212971376073,results/matched-width-groups.csv,Germany primary threshold median,0.85,4227266
+195,vDEMedians[1],1.394263406528757,results/matched-width-groups.csv,Germany primary threshold median,1.39,4227267
+196,vDEMedians[2],2.126379074498659,results/matched-width-groups.csv,Germany primary threshold median,2.13,4227268
+197,vDEBandCounts[0],10776,results/matched-width-groups.csv,Germany primary threshold n,"10{,}776",4227269
+198,vDEBandCounts[1],2834,results/matched-width-groups.csv,Germany primary threshold n,"2{,}834",4227270
+199,vDEBandCounts[2],3094,results/matched-width-groups.csv,Germany primary threshold n,"3{,}094",4227271
+200,vDKCoh,17420,results/matched-exclusions.csv,Aalborg Coh,"17{,}420",4227272
+201,vDKTotal,23430,results/matched-exclusions.csv,Aalborg Total,"23{,}430",4227273
+202,vDKEarly,6010,results/matched-exclusions.csv,Aalborg Early,"6{,}010",4227274
+203,vDKMedians[0],0.756648620200091,results/matched-width-groups.csv,Aalborg primary threshold median,0.76,4227275
+204,vDKMedians[1],1.346051500835764,results/matched-width-groups.csv,Aalborg primary threshold median,1.35,4227276
+205,vDKMedians[2],2.0502707239978997,results/matched-width-groups.csv,Aalborg primary threshold median,2.05,4227277
+206,vDKBandCounts[0],9898,results/matched-width-groups.csv,Aalborg primary threshold n,"9{,}898",4227278
+207,vDKBandCounts[1],4696,results/matched-width-groups.csv,Aalborg primary threshold n,"4{,}696",4227279
+208,vDKBandCounts[2],2826,results/matched-width-groups.csv,Aalborg primary threshold n,"2{,}826",4227280
+209,vDKWins,31.0,results/prespecified-aalborg-crosscheck.csv,aci_wins,31,4227281
+210,vDKCustomers,32.0,results/prespecified-aalborg-crosscheck.csv,customers,32,4227282
+211,vDKGain,0.1709445179884896,results/prespecified-aalborg-crosscheck.csv,percent reduction,17.09,4227283
+212,vSignFull,1.5366822481155396e-08,results/prespecified-aalborg-crosscheck.csv,exact two-sided sign test,1.537\times10^{-8},4227284
+213,vGermanACI,1.8178365830332817,article/evidence/score-summary.csv,Germany aci_foundation_ew_scale unit-balanced mean,1.818,4227285
+214,vGermanPACE,2.2963583733360586,article/evidence/score-summary.csv,Germany pace_median_ew_scale unit-balanced mean,2.296,4227286
+215,vDanishACI,2.1010329164950368,article/evidence/score-summary.csv,Aalborg aci_foundation_ew unit-balanced mean,2.101,4227287
+216,vDanishPACE,2.534248867635938,article/evidence/score-summary.csv,Aalborg pace_foundation_ew unit-balanced mean,2.534,4227288
+217,vGermanStations,8,article/evidence/score-summary.csv,identity,8,4227289
+218,boundary/0/n,10,reference/threshold-roundoff.csv,n,10,4227290
+219,boundary/0/k,1,reference/threshold-roundoff.csv,k,1,4227291
+220,boundary/0/rho_repr,0.8316573192348568,reference/threshold-roundoff.csv,rho_repr,0.8316573192348568,4227292
+221,boundary/0/mass_decimal_80,0.19999999999999996662219280032234046609772795196066943937819699732303435583352362,reference/threshold-roundoff.csv,mass_decimal_80,0.199999999999999967,4227293
+222,boundary/1/n,10,reference/threshold-roundoff.csv,n,10,4227294
+223,boundary/1/k,1,reference/threshold-roundoff.csv,k,1,4227295
+224,boundary/1/rho_repr,0.8316573192348569,reference/threshold-roundoff.csv,rho_repr,0.8316573192348569,4227296
+225,boundary/1/mass_decimal_80,0.19999999999999988493015318064457606989949730835298749539467908033707913191441943,reference/threshold-roundoff.csv,mass_decimal_80,0.199999999999999885,4227297
+226,boundary/2/n,11,reference/threshold-roundoff.csv,n,11,4227298
+227,boundary/2/k,2,reference/threshold-roundoff.csv,k,2,4227299
+228,boundary/2/rho_repr,0.9785441000192028,reference/threshold-roundoff.csv,rho_repr,0.9785441000192028,4227300
+229,boundary/2/mass_decimal_80,0.19999999999999993179626914981984691290157840971216421696189869957461832960715503,reference/threshold-roundoff.csv,mass_decimal_80,0.199999999999999932,4227301
+230,boundary/3/n,30,reference/threshold-roundoff.csv,n,30,4227302
+231,boundary/3/k,3,reference/threshold-roundoff.csv,k,3,4227303
+232,boundary/3/rho_repr,0.9404047296044556,reference/threshold-roundoff.csv,rho_repr,0.9404047296044556,4227304
+233,boundary/3/mass_decimal_80,0.19999999999999988187471929762669474923218624366016782905636702715620910353999508,reference/threshold-roundoff.csv,mass_decimal_80,0.199999999999999882,4227305
+234,boundary/4/n,100,reference/threshold-roundoff.csv,n,100,4227306
+235,boundary/4/k,1,reference/threshold-roundoff.csv,k,1,4227307
+236,boundary/4/rho_repr,0.8000000000407408,reference/threshold-roundoff.csv,rho_repr,0.8000000000407408,4227308
+237,boundary/4/mass_decimal_80,0.19999999999999993121360010862426645374917538315228446102355929295212419043841534,reference/threshold-roundoff.csv,mass_decimal_80,0.199999999999999931,4227309
+238,cMinWindow,10,proof-tests/original/pace.py:20,parameter of the archived implementation,10,4227310
+239,cCap,150,proof-tests/original/pace.py:19,parameter of the archived implementation,150,4227311
+240,cSize,30,proof-tests/original/pace.py:19,parameter of the archived implementation,30,4227312
+241,cTarget,0.8,proof-tests/original/pace.py:19,parameter of the archived implementation,0.8,4227313
+242,cDecayLo,0.8,proof-tests/original/pace.py:21,parameter of the archived implementation,0.8,4227314
+243,cFactorLo,0.5,proof-tests/original/pace.py:22,parameter of the archived implementation,0.5,4227315
+244,cFactorHi,1.8,proof-tests/original/pace.py:22,parameter of the archived implementation,1.8,4227316
+245,cTop,5,proof-tests/original/pace.py:73,parameter of the archived implementation,5,4227317
+246,cCorrLo,0.85,proof-tests/original/pace.py:54,parameter of the archived implementation,0.85,4227318
+247,cCorrHi,1.25,proof-tests/original/pace.py:52,parameter of the archived implementation,1.25,4227319
+248,cBuffer,100,proof-tests/original/replay.py:43,parameter of the archived implementation,100,4227320
+249,cAlpha,0.2,proof-tests/original/replay.py:44,parameter of the archived implementation,0.20,4227321
+250,cGamma,0.005,proof-tests/original/replay.py:51,parameter of the archived implementation,0.005,4227322
+251,cRetention,0.92,proof-tests/original/replay.py:19,parameter of the archived implementation,0.92,4227323
+252,cFloorRate,0.001,proof-tests/original/deep_review.py:42,parameter of the archived implementation,0.001,4227324
+253,cBigRate,0.1,proof-tests/original/deep_review.py:106,parameter of the archived implementation,0.1,4227325
+254,cMuRetain,0.95,proof-tests/original/replay.py:20,parameter of the archived implementation,0.95,4227326
+255,cMuNew,0.05,proof-tests/original/replay.py:20,parameter of the archived implementation,0.05,4227327
+256,cWarm,96,proof-tests/original/replay.py:33,parameter of the archived implementation,96,4227328
+257,cHistory,512,proof-tests/original/replay.py:6,parameter of the archived implementation,512,4227329
+258,cFitness,0.07,proof-tests/original/pace.py:46,parameter of the archived implementation,0.07,4227330
+259,cMixEps,0.001,proof-tests/original/pace.py:28,parameter of the archived implementation,0.001,4227331
+260,cRecent,80,proof-tests/original/pace.py:30,parameter of the archived implementation,80,4227332
+261,cCovLo,0.78,proof-tests/original/pace.py:51,parameter of the archived implementation,0.78,4227333
+262,cCovHi,0.83,proof-tests/original/pace.py:53,parameter of the archived implementation,0.83,4227334
+263,cCorrStep,1.01,proof-tests/original/pace.py:52,parameter of the archived implementation,1.01,4227335
+264,cMutationPeriod,15,proof-tests/original/pace.py:56,parameter of the archived implementation,15,4227336
+265,cParents,10,proof-tests/original/pace.py:58,parameter of the archived implementation,10,4227337
+266,cFloorPower,1E-8,proof-tests/original/deep_review.py:42,absolute floor as negative power of ten,8,4227338
+267,cBoundLo,0.850,"proof-tests/original/pace.py:21-22,51-54",twice the product of multiplier and correction endpoints,0.85,4227339
+268,cBoundHi,4.500,"proof-tests/original/pace.py:21-22,51-54",twice the product of multiplier and correction endpoints,4.5,4227340
+269,cDeLeadA,30,reference/benchmark.py + reference/source_data.py,identity,30,4227341
+270,cDeLeadB,60,reference/benchmark.py + reference/source_data.py,identity,60,4227342
+271,cDkLo,55,reference/data.py,identity,55,4227343
+272,cDkHi,65,reference/data.py,identity,65,4227344
+273,vBarberChoices,4.3,reference/barber-setting-2.json,weight_choice_section in the cited work,4.3,4227345
+274,vBarberSimulations,5.1,reference/barber-setting-2.json,simulations_section in the cited work,5.1,4227346
+275,vBarberTheorem,6,reference/barber-setting-2.json,huber_theorem in the cited work,6,4227347
+276,vBarberSetting,2,reference/barber-setting-2.json,simulation_setting in the cited work,2,4227348
+277,vBarberAtom,1,reference/barber-setting-2.json,infinity_weight in the cited work,1,4227349
+278,vBarberLevel,0.9,reference/barber-setting-2.json,level in the cited work,0.9,4227350
+279,vBarberLag,1,reference/barber-setting-2.json,newest_observed_lag in the cited work,1,4227351
+280,vBarberDecay,0.99,reference/barber-setting-2.json,decay in the cited work,0.99,4227352
+281,vBarberChangeA,500,reference/barber-setting-2.json,last index before the change,500,4227353
+282,vBarberChangeB,1500,reference/barber-setting-2.json,last index before the change,"1{,}500",4227354
+283,vBarberLastA,237,results/barber-changepoints.csv,last observed post-change label count; pre-change history 500,237,4227355
+284,vBarberLastB,238,results/barber-changepoints.csv,last observed post-change label count; pre-change history 1500,238,4227356
+285,vBarberLastLimit,238,results/barber-changepoints.csv,last observed post-change label count; pre-change history unbounded,238,4227357
+286,vWidthRelTol,2E-12,proof-tests/original/deep_review.py + code/study.py,relative tolerance for agreement of the two width calculations,2\times10^{-12},4227358
+287,vWidthAbsTol,1E-8,proof-tests/original/deep_review.py + code/study.py,absolute tolerance in kW for agreement of the two width calculations,1\times10^{-8},4227359
+288,vGateN,8,article/evidence/aalborg-decision-audit.csv + proof-tests/original/analysis.py,prespecified non_tied_customers threshold,8,4227360
+289,vGateP,0.05,article/evidence/aalborg-decision-audit.csv + proof-tests/original/analysis.py,prespecified two_sided_sign threshold,0.05,4227361
+290,vGateGain,0.05,article/evidence/aalborg-decision-audit.csv + proof-tests/original/analysis.py,prespecified relative_gain threshold as a percentage,5,4227362
+291,vGateCover,0.78,article/evidence/aalborg-decision-audit.csv + proof-tests/original/analysis.py,prespecified both_coverages threshold as a percentage,78,4227363
+292,vDirChronos,0.4605990690454185,article/evidence/aalborg-decision-audit.csv,chronos2 customer-balanced mean normalized score difference (PACE minus ACI),0.461,4227364
+293,vCovChronos,0.8053811908613532,article/evidence/aalborg-decision-audit.csv,chronos2 customer-balanced ACI coverage as a percentage,80.54,4227365
+294,vDirTimes,0.40583283323638364,article/evidence/aalborg-decision-audit.csv,timesfm3 customer-balanced mean normalized score difference (PACE minus ACI),0.406,4227366
+295,vCovTimes,0.8073855179358094,article/evidence/aalborg-decision-audit.csv,timesfm3 customer-balanced ACI coverage as a percentage,80.74,4227367
+296,vFocalCase[1],1,reference/focal-event.json,numeric field of archived case identifier M1_fault_52,1,4227368
+297,vFocalCase[3],52,reference/focal-event.json,numeric field of archived case identifier M1_fault_52,52,4227369
+298,vFocalLead,60,reference/focal-event.json,forecast lead in minutes for the archived focal issue,60,4227370
+299,cInitialCorr,1,proof-tests/original/pace.py:29,parameter of the archived implementation,1,4227371
+300,cScoreNormFloor,1,reference/benchmark.py:53 + reference/analysis.py:26,minimum historical scale in kW used to normalize the interval score in each utility,1,4227372
+301,vTraceSeeds,3,results/focal-duration.csv + proof-tests/original/pace.py:5,distinct configured seeds in the focal trace,3,4227373
+302,vShiftWeights[0],1,code/verify_review.py:24,"synthetic shift fixture, weight in newest-first order",1,4227374
+303,vShiftWeights[1],1,code/verify_review.py:24,"synthetic shift fixture, weight in newest-first order",1,4227375
+304,vShiftWeights[2],8,code/verify_review.py:24,"synthetic shift fixture, weight in newest-first order",8,4227376
+305,vShiftLevel,3/4,code/verify_review.py:26,exact level of the archived synthetic shift example,0.75,4227377
+306,vShiftCount,1,code/verify_review.py + qa/review-checks.json,"smallest qualifying subset size, verified against the archived kernel result",1,4227378
+307,vShiftTime,3,code/verify_review.py + qa/review-checks.json,"first qualifying prefix length, verified against the archived kernel result",3,4227379
+308,vMomentProbOne,0.02390859409304009530886802800031673262904296433406747284420750798930418275881089,results/initial-moment-regimes.json,initial aggregate count stratum; difference of unrounded cumulative probabilities,0.0239,4227380
+309,vMomentKOne,1,results/initial-moment-regimes.json,"initial aggregate count, or first count in the residual stratum",1,4227381
+310,vMomentProbTwo,0.94325653086143956570872169691147163129162262288421860682288835383378090336268265,results/initial-moment-regimes.json,initial aggregate count stratum; difference of unrounded cumulative probabilities,0.9433,4227382
+311,vMomentKTwo,2,results/initial-moment-regimes.json,"initial aggregate count, or first count in the residual stratum",2,4227383
+312,vMomentProbOther,0.03283487504552033898241027508821163607933441278171392033290413817691491387850646,results/initial-moment-regimes.json,initial aggregate count stratum; difference of unrounded cumulative probabilities,0.0328,4227384
+313,vMomentKOther,3,results/initial-moment-regimes.json,"initial aggregate count, or first count in the residual stratum",3,4227385
+314,vMomentACI,20,results/initial-moment-regimes.json,"fixed interior higher rank, floor(alpha*(m-1))+1",20,4227386
+315,vRiskWindow,250,results/initial-moment-regimes.json,published geometric VaR example window,250,4227387
+316,vRiskTail,0.01,results/initial-moment-regimes.json,upper-tail probability in percent,1,4227388
+317,vRiskDecaySlow,0.99,results/initial-moment-regimes.json,published geometric decay,0.99,4227389
+318,vRiskAgeSlow,8,results/initial-moment-regimes.json,last selected age by exact rational mass; independently checked in archived strict rule,8,4227390
+319,vRiskDecayFast,0.97,results/initial-moment-regimes.json,published geometric decay,0.97,4227391
+320,vRiskAgeFast,36,results/initial-moment-regimes.json,last selected age by exact rational mass; independently checked in archived strict rule,36,4227392
+321,vTimesVersion,3.0,reference/timesfm-release.json,model version from the official card and the configuration at the archived workflow revision,3.0,4227393
+322,vPhaseUpdate,8,reference/delayed-feedback-equations.json,"Section 4.1, recursion indexed by phase and within-phase update.",8,4227394
+323,vDelayedBound,11,reference/delayed-feedback-equations.json,"Section 4.3, finite-sample bound on absolute time-averaged miscoverage error.",11,4227395

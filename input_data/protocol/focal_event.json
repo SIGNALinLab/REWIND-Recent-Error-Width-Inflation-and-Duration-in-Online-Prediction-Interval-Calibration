@@ -1,0 +1,236 @@
+{
+  "status": "completed",
+  "case": "M1_fault_52",
+  "engine": "timesfm3",
+  "lead_min": 60,
+  "package_identity": "0835a87c6da906a54d868a28d293c4ba69f4e3a0812ed40002e281508d58f70d",
+  "scored_file_sha256": "dc035b042039c18736208d0b926addad11d453a0f265dee7baf3800e4762c80e",
+  "peak_issue_utc": "2016-12-12T05:20:00+00:00",
+  "historical_median_halfwidth_kw": 17.01194190979004,
+  "effective_scale_floor_kw": 0.01701194190979004,
+  "peak_raw_halfwidth_kw": 103.2702522277832,
+  "results": [
+    {
+      "seed": 3201,
+      "reproduced_width_kw": 540658.930647453,
+      "prior_and_peak_issues_verified": 33,
+      "max_abs_endpoint_difference_kw": 0.0,
+      "correction": 0.9900990099009901,
+      "member_sources": [
+        {
+          "tracker": 14,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:50:00+00:00",
+          "target_release_utc": "2016-12-12T04:50:00+00:00",
+          "raw_halfwidth_kw": 3.814697265625e-06,
+          "effective_scale_kw": 0.01701194190979004,
+          "abs_error_kw": 87.50000254313147,
+          "standardized_error": 5143.445880965354,
+          "aggregation_weight": 0.24576500083937644,
+          "member_factor": 1.2910186438744058,
+          "width_contribution_kw": 333726.4154569766
+        },
+        {
+          "tracker": 7,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:20:00+00:00",
+          "target_release_utc": "2016-12-12T04:20:00+00:00",
+          "raw_halfwidth_kw": 5.478187561035156,
+          "effective_scale_kw": 5.478187561035156,
+          "abs_error_kw": 38.852755228678376,
+          "standardized_error": 7.0922645119030525,
+          "aggregation_weight": 0.24355512405609514,
+          "member_factor": 0.9877405047586938,
+          "width_contribution_kw": 348.9063862150295
+        },
+        {
+          "tracker": 24,
+          "source": "online",
+          "source_issue_utc": "2016-12-11T16:50:00+00:00",
+          "target_release_utc": "2016-12-11T17:50:00+00:00",
+          "raw_halfwidth_kw": 16.29058074951172,
+          "effective_scale_kw": 16.29058074951172,
+          "abs_error_kw": 69.28464762369794,
+          "standardized_error": 4.2530495805543715,
+          "aggregation_weight": 0.20204774359430902,
+          "member_factor": 0.7971616482160429,
+          "width_contribution_kw": 140.08276532105154
+        },
+        {
+          "tracker": 23,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:50:00+00:00",
+          "target_release_utc": "2016-12-12T04:50:00+00:00",
+          "raw_halfwidth_kw": 3.814697265625e-06,
+          "effective_scale_kw": 0.01701194190979004,
+          "abs_error_kw": 87.50000254313147,
+          "standardized_error": 5143.445880965354,
+          "aggregation_weight": 0.15742260613882944,
+          "member_factor": 1.2211345399456233,
+          "width_contribution_kw": 202194.17858732626
+        },
+        {
+          "tracker": 2,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:40:00+00:00",
+          "target_release_utc": "2016-12-12T04:40:00+00:00",
+          "raw_halfwidth_kw": 0.9176521301269531,
+          "effective_scale_kw": 0.9176521301269531,
+          "abs_error_kw": 70.05914052327469,
+          "standardized_error": 76.34607736766472,
+          "aggregation_weight": 0.15120952537138996,
+          "member_factor": 1.8,
+          "width_contribution_kw": 4249.347451614034
+        }
+      ]
+    },
+    {
+      "seed": 3202,
+      "reproduced_width_kw": 630183.442555996,
+      "prior_and_peak_issues_verified": 33,
+      "max_abs_endpoint_difference_kw": 0.0,
+      "correction": 0.8584999999999999,
+      "member_sources": [
+        {
+          "tracker": 0,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:40:00+00:00",
+          "target_release_utc": "2016-12-12T04:40:00+00:00",
+          "raw_halfwidth_kw": 0.9176521301269531,
+          "effective_scale_kw": 0.9176521301269531,
+          "abs_error_kw": 70.05914052327469,
+          "standardized_error": 76.34607736766472,
+          "aggregation_weight": 0.35429123981761784,
+          "member_factor": 1.7325675080051428,
+          "width_contribution_kw": 8309.652082248816
+        },
+        {
+          "tracker": 29,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:40:00+00:00",
+          "target_release_utc": "2016-12-12T04:40:00+00:00",
+          "raw_halfwidth_kw": 0.9176521301269531,
+          "effective_scale_kw": 0.9176521301269531,
+          "abs_error_kw": 70.05914052327469,
+          "standardized_error": 76.34607736766472,
+          "aggregation_weight": 0.2173619650960028,
+          "member_factor": 1.8,
+          "width_contribution_kw": 5296.4919656220745
+        },
+        {
+          "tracker": 25,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:50:00+00:00",
+          "target_release_utc": "2016-12-12T04:50:00+00:00",
+          "raw_halfwidth_kw": 3.814697265625e-06,
+          "effective_scale_kw": 0.01701194190979004,
+          "abs_error_kw": 87.50000254313147,
+          "standardized_error": 5143.445880965354,
+          "aggregation_weight": 0.2157524567059892,
+          "member_factor": 1.6518276094879425,
+          "width_contribution_kw": 325027.5527692755
+        },
+        {
+          "tracker": 8,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:50:00+00:00",
+          "target_release_utc": "2016-12-12T04:50:00+00:00",
+          "raw_halfwidth_kw": 3.814697265625e-06,
+          "effective_scale_kw": 0.01701194190979004,
+          "abs_error_kw": 87.50000254313147,
+          "standardized_error": 5143.445880965354,
+          "aggregation_weight": 0.1070490219227445,
+          "member_factor": 1.4182512495979605,
+          "width_contribution_kw": 138463.58950307334
+        },
+        {
+          "tracker": 9,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:50:00+00:00",
+          "target_release_utc": "2016-12-12T04:50:00+00:00",
+          "raw_halfwidth_kw": 3.814697265625e-06,
+          "effective_scale_kw": 0.01701194190979004,
+          "abs_error_kw": 87.50000254313147,
+          "standardized_error": 5143.445880965354,
+          "aggregation_weight": 0.10554531645764566,
+          "member_factor": 1.5903665945317298,
+          "width_contribution_kw": 153086.15623577617
+        }
+      ]
+    },
+    {
+      "seed": 3203,
+      "reproduced_width_kw": 1077090.0602728366,
+      "prior_and_peak_issues_verified": 33,
+      "max_abs_endpoint_difference_kw": 0.0,
+      "correction": 1.1429247802998912,
+      "member_sources": [
+        {
+          "tracker": 26,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:30:00+00:00",
+          "target_release_utc": "2016-12-12T04:30:00+00:00",
+          "raw_halfwidth_kw": 4.749809265136719,
+          "effective_scale_kw": 4.749809265136719,
+          "abs_error_kw": 54.564414978027344,
+          "standardized_error": 11.487706544034618,
+          "aggregation_weight": 0.3529446362832042,
+          "member_factor": 1.8,
+          "width_contribution_kw": 1722.801759582163
+        },
+        {
+          "tracker": 8,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:50:00+00:00",
+          "target_release_utc": "2016-12-12T04:50:00+00:00",
+          "raw_halfwidth_kw": 3.814697265625e-06,
+          "effective_scale_kw": 0.01701194190979004,
+          "abs_error_kw": 87.50000254313147,
+          "standardized_error": 5143.445880965354,
+          "aggregation_weight": 0.2843242637362475,
+          "member_factor": 1.6772746398854,
+          "width_contribution_kw": 579022.1274787778
+        },
+        {
+          "tracker": 16,
+          "source": "online",
+          "source_issue_utc": "2016-12-11T17:40:00+00:00",
+          "target_release_utc": "2016-12-11T18:40:00+00:00",
+          "raw_halfwidth_kw": 33.051239013671875,
+          "effective_scale_kw": 33.051239013671875,
+          "abs_error_kw": 95.82364400227866,
+          "standardized_error": 2.8992451376071116,
+          "aggregation_weight": 0.13130691263840447,
+          "member_factor": 1.0499038349418226,
+          "width_contribution_kw": 94.35065771764619
+        },
+        {
+          "tracker": 13,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:50:00+00:00",
+          "target_release_utc": "2016-12-12T04:50:00+00:00",
+          "raw_halfwidth_kw": 3.814697265625e-06,
+          "effective_scale_kw": 0.01701194190979004,
+          "abs_error_kw": 87.50000254313147,
+          "standardized_error": 5143.445880965354,
+          "aggregation_weight": 0.11649468934250636,
+          "member_factor": 1.7326563428344879,
+          "width_contribution_kw": 245073.08473872102
+        },
+        {
+          "tracker": 15,
+          "source": "online",
+          "source_issue_utc": "2016-12-12T03:50:00+00:00",
+          "target_release_utc": "2016-12-12T04:50:00+00:00",
+          "raw_halfwidth_kw": 3.814697265625e-06,
+          "effective_scale_kw": 0.01701194190979004,
+          "abs_error_kw": 87.50000254313147,
+          "standardized_error": 5143.445880965354,
+          "aggregation_weight": 0.11492949799963754,
+          "member_factor": 1.8,
+          "width_contribution_kw": 251177.69563803804
+        }
+      ]
+    }
+  ]
+}

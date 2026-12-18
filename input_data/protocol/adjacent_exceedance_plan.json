@@ -1,0 +1,15 @@
+{
+  "status": "New post hoc analysis. Design recorded before inspecting adjacency group outcomes.",
+  "eligible_records": "Previously eligible matched issue rows with three consecutive, certified, finite same-run releases, their original positive finite ACI half-widths, and a defined current PACE-to-ACI width ratio.",
+  "error_measure": "Each source label's absolute issued-center error divided by its own ACI half-width.",
+  "thresholds": [2, 3, 4],
+  "primary_threshold": 3,
+  "comparison": {"lone": [0,0,1], "adjacent_pair": [0,1,1]},
+  "order": "Oldest to newest among the three most recently released finite labels. Each bit is 1 for a strict exceedance. Both patterns end with a high error. Local isolation refers only to these three labels.",
+  "primary_center": "model median",
+  "secondary_center": "past load",
+  "utilities": ["Germany","Aalborg"],
+  "summary": "For each utility and center separately, report issue counts, median seed-mean PACE width divided by the same issue's matched ACI width, linear-interpolated quartiles and pair-minus-lone median differences. For an empty cell, report zero observations and no estimate. Report all thresholds irrespective of outcome.",
+  "existing_zero_group": "At the pre-existing miss threshold of 1, measure the fraction of zero-miss issues with current PACE width strictly below ACI width, plus ties and denominator. Distinguish this from the median width ratio.",
+  "scope": "Descriptive issue-level comparisons with no significance tests. No fit, inference, calibration or reconstruction of hidden ACI/PACE state."
+}

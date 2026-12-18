@@ -1,0 +1,21 @@
+{
+  "reference": "Barber, Candès, Ramdas and Tibshirani (2023), Conformal prediction beyond exchangeability, Annals of Statistics 51, 816–845",
+  "doi": "10.1214/23-AOS2276",
+  "journal_supplement_doi": "10.1214/23-AOS2276SUPP",
+  "full_text": "https://arxiv.org/pdf/2202.13415",
+  "corroborating_full_text": "https://par.nsf.gov/servlets/purl/10433171",
+  "weight_choice_section": "4.3",
+  "simulations_section": "5.1",
+  "simulation_setting": 2,
+  "huber_appendix": "C",
+  "huber_theorem": 6,
+  "quantile_equation": 11,
+  "decay": "0.99",
+  "level": "0.9",
+  "infinity_weight": "1",
+  "newest_observed_lag": 1,
+  "prechange_history_lengths": [500, 1500],
+  "source_notes": "Section 5.1 gives the last index before each change, the level and w_i = decay^(n+1-i). Equations (10) and (11) give the unnormalized unit test weight and the split-conformal atom at positive infinity. Section 2, footnote 1, chooses the smallest quantile at a tie. Setting 2 reports full-conformal experiments with candidate-dependent fits. Appendix C, Theorem 6 is a marginal miscoverage bound with contamination weighted by calibration position (normalization excludes the test).",
+  "example_assumption": "At every prediction considered, all finite residuals preceding the specified change exceed every finite residual observed since that change. For the later change, preceding means the entire history up to and including index 1500, across both earlier regimes. This ordering is an assumption of the example. The infinite-history case is a geometric limit added here.",
+  "step_convention": "b is the number of post-change residuals already observed at prediction. The first prediction after a change has b = 0."
+}

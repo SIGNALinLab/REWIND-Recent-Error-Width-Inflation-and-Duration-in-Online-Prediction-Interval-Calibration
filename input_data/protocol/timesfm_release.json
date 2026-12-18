@@ -1,0 +1,9 @@
+{
+  "model": "google/timesfm-3.0-pytorch",
+  "version": "3.0",
+  "workflow_field": "locations.timesfm",
+  "workflow_sha256": "350718a19be46a78a7e3db1eab8818e7facf914a247b567b31770a76b51be19c",
+  "revision": "43046b85ec22d584a13f8098c2ed39c889e129c2",
+  "official_card": "https://huggingface.co/google/timesfm-3.0-pytorch",
+  "pinned_config": "https://huggingface.co/google/timesfm-3.0-pytorch/blob/43046b85ec22d584a13f8098c2ed39c889e129c2/config.json"
+}

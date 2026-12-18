@@ -1,0 +1,11 @@
+{
+  "window": 250,
+  "upper_tail": "0.01",
+  "decays": [
+    "0.99",
+    "0.97"
+  ],
+  "primary": "https://doi.org/10.1016/j.jbankfin.2005.04.013",
+  "author_text": "https://www.federalreserve.gov/pubs/feds/2001/200127/200127pap.pdf",
+  "source_location": "Figures 1 and 2 and Proposition 1. Last ages are our strict-quantile calculation with the worst loss separated throughout."
+}

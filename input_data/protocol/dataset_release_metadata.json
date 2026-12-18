@@ -1,0 +1,56 @@
+{
+  "r23": {
+    "url": "https://zenodo.org/doi/10.5281/zenodo.19496480",
+    "version": null,
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      }
+    ],
+    "publicationYear": 2026,
+    "titles": [
+      {
+        "title": "PreDist Dataset - Operational data of district heating substations labelled with faults and maintenance information"
+      }
+    ],
+    "creators": [
+      "Roelofs, Cyriana",
+      "Bastidas Guevara, Edison",
+      "Hugo, Thomas",
+      "Faulstich, Stefan",
+      "Cadenbach (neé Kallert), Anna"
+    ]
+  },
+  "r24": {
+    "url": "https://zenodo.org/record/6563114",
+    "version": "1.1.0",
+    "rightsList": [
+      {
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX"
+      },
+      {
+        "rights": "Open Access",
+        "rightsUri": "info:eu-repo/semantics/openAccess"
+      }
+    ],
+    "publicationYear": 2022,
+    "titles": [
+      {
+        "title": "Three years of hourly data from 3021 smart heat meters installed in Danish residential buildings"
+      }
+    ],
+    "creators": [
+      "Schaffer, Markus",
+      "Tvedebrink, Torben",
+      "Marszal-Pomianowska, Anna"
+    ]
+  }
+}

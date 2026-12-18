@@ -1,0 +1,1052 @@
+{
+  "census": "input_data/protocol/evaluation_census.json",
+  "implementations": {
+    "german_lead_grid": "source_code/data_preparation/german_lead_grid.py",
+    "german_matched_calibrators": "source_code/interval_calibration/german_matched_calibrators.py",
+    "german_observation_clock": "source_code/data_preparation/german_observation_clock.py",
+    "pace_tracker": "source_code/interval_calibration/pace_tracker.py",
+    "reconstruct_german_source_history": "source_code/evaluation/reconstruct_german_source_history.py",
+    "replay_german_comparators": "source_code/interval_calibration/replay_german_comparators.py",
+    "run_german_campaign": "source_code/forecast_inference/run_german_campaign.py"
+  },
+  "manifest_sha256": "0835a87c6da906a54d868a28d293c4ba69f4e3a0812ed40002e281508d58f70d",
+  "raw": "predist-v2.zip",
+  "raw_sha256": "bbd95677835110a953146441f2215ad4ebd207bf3aca70496ce799605cfc218e",
+  "schedules": "input_data/protocol/schedules.json",
+  "splits": {
+    "test": {
+      "events": [
+        {
+          "case_id": "M1_fault_15",
+          "path": "archived_outputs/german_cases/test/m1_fault_15/forecast_issues.csv.gz",
+          "sha256": "a4e0df7124280666713d902ad6fc50cac06610a2d57d4d6e531b0f7c83438f18",
+          "station": "M1__substation_29"
+        },
+        {
+          "case_id": "M1_fault_23",
+          "path": "archived_outputs/german_cases/test/m1_fault_23/forecast_issues.csv.gz",
+          "sha256": "2fadb2ba32dd5286d54b9b534c8445e3cfa943c146717309d64eefb500c054af",
+          "station": "M1__substation_27"
+        },
+        {
+          "case_id": "M1_fault_32",
+          "path": "archived_outputs/german_cases/test/m1_fault_32/forecast_issues.csv.gz",
+          "sha256": "2c804d8fb1e33018864d675cfc5bef0f4d54e29add0052ac2ffc054f15893520",
+          "station": "M1__substation_21"
+        },
+        {
+          "case_id": "M1_fault_52",
+          "path": "archived_outputs/german_cases/test/m1_fault_52/forecast_issues.csv.gz",
+          "sha256": "d53ec3458d2a858a9b57bd33456427a2adf9fd17c82c253a4d064b28fd4ddc4a",
+          "station": "M1__substation_21"
+        },
+        {
+          "case_id": "M1_fault_6",
+          "path": "archived_outputs/german_cases/test/m1_fault_6/forecast_issues.csv.gz",
+          "sha256": "8692d486ae89342f9af35a1c30da8e07f9f4df4a064e76bbfd2b11970df4450d",
+          "station": "M1__substation_21"
+        },
+        {
+          "case_id": "M1_fault_62",
+          "path": "archived_outputs/german_cases/test/m1_fault_62/forecast_issues.csv.gz",
+          "sha256": "3401e286d636f7737dce01eab4311f9c1e77e5221ef32a46ced1780e4f217d20",
+          "station": "M1__substation_21"
+        },
+        {
+          "case_id": "M1_normal_21",
+          "path": "archived_outputs/german_cases/test/m1_normal_21/forecast_issues.csv.gz",
+          "sha256": "d8f4a9cd7153ed11ca4f734562e0cfa103e948a475179ae4da94561503c7511c",
+          "station": "M1__substation_1"
+        },
+        {
+          "case_id": "M1_normal_27",
+          "path": "archived_outputs/german_cases/test/m1_normal_27/forecast_issues.csv.gz",
+          "sha256": "d8fc19fcb7ca1184d2bfe3cbe2ab3060391e1a97984445543c529395737f2fc2",
+          "station": "M1__substation_12"
+        },
+        {
+          "case_id": "M1_normal_50",
+          "path": "archived_outputs/german_cases/test/m1_normal_50/forecast_issues.csv.gz",
+          "sha256": "fd9083a3db54dfc568b52ad383022f5bd18df29c08310ed8a30d61db87369b7a",
+          "station": "M1__substation_17"
+        },
+        {
+          "case_id": "M2_fault_10",
+          "path": "archived_outputs/german_cases/test/m2_fault_10/forecast_issues.csv.gz",
+          "sha256": "6fd6868434b248d6158666d8a84cbba00a2c6daadf8e8179cee61744d0745a1c",
+          "station": "M2__substation_18"
+        },
+        {
+          "case_id": "M2_fault_25",
+          "path": "archived_outputs/german_cases/test/m2_fault_25/forecast_issues.csv.gz",
+          "sha256": "8290ebec6d8e9a7dd874c2942d32a66340b489c4cf5074f2110f378dff43ed11",
+          "station": "M2__substation_10"
+        },
+        {
+          "case_id": "M2_fault_3",
+          "path": "archived_outputs/german_cases/test/m2_fault_3/forecast_issues.csv.gz",
+          "sha256": "d4e92d1f7511a1874e5f3af3250199b20cdc6d15d259f648e0e277bbe7f9bb3a",
+          "station": "M2__substation_45"
+        },
+        {
+          "case_id": "M2_fault_32",
+          "path": "archived_outputs/german_cases/test/m2_fault_32/forecast_issues.csv.gz",
+          "sha256": "50224558fa16e7a06eda1817489305a9259158f03c9f944964e7f3eb2bf4994e",
+          "station": "M2__substation_10"
+        },
+        {
+          "case_id": "M2_fault_38",
+          "path": "archived_outputs/german_cases/test/m2_fault_38/forecast_issues.csv.gz",
+          "sha256": "c0f61da85c2f479fe0f3b00c9b4b0b74ffd628d64b4d4a3c642e1a339ab3ffba",
+          "station": "M2__substation_10"
+        },
+        {
+          "case_id": "M2_fault_5",
+          "path": "archived_outputs/german_cases/test/m2_fault_5/forecast_issues.csv.gz",
+          "sha256": "647947f15b1580de776c0663c7a21fb2b3f24b40772c95c6ca3abbf1df8004bb",
+          "station": "M2__substation_8"
+        },
+        {
+          "case_id": "M2_fault_6",
+          "path": "archived_outputs/german_cases/test/m2_fault_6/forecast_issues.csv.gz",
+          "sha256": "f8269aefc7b4529fcc5a83db7c9126ec6eca4837a55475897194b4e7622f0ee3",
+          "station": "M2__substation_35"
+        },
+        {
+          "case_id": "M2_normal_46",
+          "path": "archived_outputs/german_cases/test/m2_normal_46/forecast_issues.csv.gz",
+          "sha256": "115d08c9633f7808997a4d79099d9b0657626e98faf860239506a32bd9bb3ac6",
+          "station": "M2__substation_8"
+        },
+        {
+          "case_id": "M2_normal_47",
+          "path": "archived_outputs/german_cases/test/m2_normal_47/forecast_issues.csv.gz",
+          "sha256": "b0cf8c49c98e4bffbb8569ee950286a0e5f55e4d2699547c9abd51f29818474b",
+          "station": "M2__substation_35"
+        },
+        {
+          "case_id": "M2_normal_59",
+          "path": "archived_outputs/german_cases/test/m2_normal_59/forecast_issues.csv.gz",
+          "sha256": "d036e7560df96bedfb4a48f828bd73a874be501b69f3173d9f867a21f31af19a",
+          "station": "M2__substation_10"
+        }
+      ],
+      "stations": {
+        "M1__substation_1": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "s_dhw_supply_temperature",
+            "s_dhw_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_lower_storage_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_heat_power",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_1.csv",
+          "rows": 112164,
+          "source_sha256": "ccb0802021d1ab67bf4d13dd935a5a65129d20e4c37ecb6586496a516624e78a",
+          "split": "test"
+        },
+        "M1__substation_12": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "s_dhw_supply_temperature",
+            "s_dhw_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_upper_storage_temperature_setpoint",
+            "s_dhw_lower_storage_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_heat_power",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_12.csv",
+          "rows": 300557,
+          "source_sha256": "707d753902669cf3cb359e2130ab85c6af8e71346419d79932c2e071c4331789",
+          "split": "test"
+        },
+        "M1__substation_17": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "p_hc1_return_temperature_setpoint",
+            "s_dhw_upper_storage_temperature_setpoint",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_heat_power",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_17.csv",
+          "rows": 284013,
+          "source_sha256": "1ab471667d9886e59276990d19552f209ea60fe40da06768b14224c902c1d165",
+          "split": "test"
+        },
+        "M1__substation_21": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "p_dhw_return_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "s_dhw_supply_temperature",
+            "s_dhw_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_upper_storage_temperature_setpoint",
+            "s_dhw_lower_storage_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_heat_power",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_21.csv",
+          "rows": 271233,
+          "source_sha256": "0e1ecfee6501845d2264b22e504819c4c709d104fdeea6a708c10c8ac7c69475",
+          "split": "test"
+        },
+        "M1__substation_27": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "s_dhw_supply_temperature",
+            "s_dhw_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_upper_storage_temperature_setpoint",
+            "s_dhw_lower_storage_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_27.csv",
+          "rows": 36070,
+          "source_sha256": "f1a5f30478edfab6e7d6ba80b8cfc942c588f45f5436c47262adcc663c51fec3",
+          "split": "test"
+        },
+        "M1__substation_29": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "p_dhw_return_temperature",
+            "p_dhw_return_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "s_dhw_supply_temperature",
+            "s_dhw_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_upper_storage_temperature_setpoint",
+            "s_dhw_lower_storage_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "s_hc1.1_supply_temperature",
+            "s_hc1.1_supply_temperature_setpoint",
+            "s_hc1.2_supply_temperature_setpoint",
+            "s_hc1.1_return_temperature",
+            "s_hc1.1_return_temperature_setpoint",
+            "s_hc1.2_return_temperature",
+            "s_hc1.2_return_temperature_setpoint"
+          ],
+          "member": "manufacturer 1/operational_data/substation_29.csv",
+          "rows": 46206,
+          "source_sha256": "a162ecdcef3200065838c60be2c22e035fe93eb768a809ccb0acd8a7f4e140e0",
+          "split": "test"
+        },
+        "M2__substation_10": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_control_unit_mode",
+            "s_dhw_control_unit_mode",
+            "p_hc1_return_temperature",
+            "p_hc1_control_valve_position_setpoint",
+            "s_hc1_heating_pump_status_setpoint",
+            "s_hc1_supply_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_flow",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "p_net_meter_volume",
+            "p_net_supply_temperature"
+          ],
+          "member": "manufacturer 2/operational_data/substation_10.csv",
+          "rows": 236084,
+          "source_sha256": "0fc132def9e98ba8f24629af2ca128947e3e33f690daa7ab021a0f019c2bed5c",
+          "split": "test"
+        },
+        "M2__substation_18": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "p_hc1_return_temperature",
+            "s_dhw_3-way_valve_status",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_lower_storage_temperature",
+            "p_hc1_control_valve_position_setpoint",
+            "s_hc1_heating_pump_status_setpoint",
+            "s_hc1_supply_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_flow",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "p_net_meter_volume",
+            "p_net_supply_temperature"
+          ],
+          "member": "manufacturer 2/operational_data/substation_18.csv",
+          "rows": 18089,
+          "source_sha256": "659979f1a9204a698dd42a8652eadb1a835709c6526088c539b754158647f078",
+          "split": "test"
+        },
+        "M2__substation_35": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "p_hc1_return_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_3-way_valve_status",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_lower_storage_temperature",
+            "p_hc1_control_valve_position_setpoint",
+            "s_hc1_heating_pump_status_setpoint",
+            "s_hc1_supply_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_flow",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "p_net_meter_volume",
+            "p_net_supply_temperature"
+          ],
+          "member": "manufacturer 2/operational_data/substation_35.csv",
+          "rows": 26298,
+          "source_sha256": "90a6dc05f0db55b24b89b5c9506ac1b25cdb27e8a4b257778190c80e3bfa5afb",
+          "split": "test"
+        },
+        "M2__substation_45": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_control_unit_mode",
+            "s_hc1_room_temperature_setpoint",
+            "p_hc1_return_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "p_hc1_control_valve_position_setpoint",
+            "s_hc1_heating_pump_status_setpoint",
+            "s_hc1_supply_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_flow",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "p_net_meter_volume",
+            "p_net_supply_temperature"
+          ],
+          "member": "manufacturer 2/operational_data/substation_45.csv",
+          "rows": 17204,
+          "source_sha256": "024ce0118938a84842dd24d6a5b1ca7687228a65dfde841a84ae1a223cca1a12",
+          "split": "test"
+        },
+        "M2__substation_8": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_control_unit_mode",
+            "s_hc1_room_temperature_setpoint",
+            "p_hc1_return_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "p_hc1_control_valve_position_setpoint",
+            "s_hc1_heating_pump_status_setpoint",
+            "s_hc1_supply_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_flow",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "p_net_meter_volume",
+            "p_net_supply_temperature"
+          ],
+          "member": "manufacturer 2/operational_data/substation_8.csv",
+          "rows": 28604,
+          "source_sha256": "3f1584e864d2528f17f4b528abf406a2d3410b7a7509b8a9ee319223f925c655",
+          "split": "test"
+        }
+      }
+    },
+    "validation": {
+      "events": [
+        {
+          "case_id": "M1_fault_10",
+          "path": "archived_outputs/german_cases/validation/m1_fault_10/forecast_issues.csv.gz",
+          "sha256": "8cbca74a4f7deead9770e0ddc9a63c2185df63ac4b3e2c5e69701da95011843c",
+          "station": "M1__substation_30",
+          "validation_control": {
+            "common_30_60_origins": 138,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 12678,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M1_fault_37",
+          "path": "archived_outputs/german_cases/validation/m1_fault_37/forecast_issues.csv.gz",
+          "sha256": "3c44faa6a127cddd62d67a83600263c3672edfbf622aa42ae239b4064251f747",
+          "station": "M1__substation_19",
+          "validation_control": {
+            "common_30_60_origins": 138,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 119311,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M1_fault_47",
+          "path": "archived_outputs/german_cases/validation/m1_fault_47/forecast_issues.csv.gz",
+          "sha256": "1ce0aece875a1d8b8574c2fc1e59fdd2062d9a20598a90edcd99fdb5a1cf757c",
+          "station": "M1__substation_28",
+          "validation_control": {
+            "common_30_60_origins": 138,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 9379,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M1_fault_49",
+          "path": "archived_outputs/german_cases/validation/m1_fault_49/forecast_issues.csv.gz",
+          "sha256": "010838f115bff1d784767d0cc2026793f8666f191593adfbc4f034fa722e290c",
+          "station": "M1__substation_18",
+          "validation_control": {
+            "common_30_60_origins": 118,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 119927,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M1_fault_5",
+          "path": "archived_outputs/german_cases/validation/m1_fault_5/forecast_issues.csv.gz",
+          "sha256": "07f81f0cb8c693f280db6cea677488dee26a84f6e14d80bf626ef56177e75b74",
+          "station": "M1__substation_11",
+          "validation_control": {
+            "common_30_60_origins": 138,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 173547,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M1_fault_64",
+          "path": "archived_outputs/german_cases/validation/m1_fault_64/forecast_issues.csv.gz",
+          "sha256": "4201b6b9a70f8beaf273ea6eadfa5ff6785effe68def8f653bf770c471d3f328",
+          "station": "M1__substation_6",
+          "validation_control": {
+            "common_30_60_origins": 138,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 2867,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M1_fault_65",
+          "path": "archived_outputs/german_cases/validation/m1_fault_65/forecast_issues.csv.gz",
+          "sha256": "19db42aa7bad1b99ce2c1b0e7d1937422a635e22c3027bb88e579658d5885de4",
+          "station": "M1__substation_11",
+          "validation_control": {
+            "common_30_60_origins": 138,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 95369,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M1_fault_7",
+          "path": "archived_outputs/german_cases/validation/m1_fault_7/forecast_issues.csv.gz",
+          "sha256": "7e9391b50ef23d562dacd4eea8471bbf46803a93a45ba46d7fd09d152cb42f1b",
+          "station": "M1__substation_26",
+          "validation_control": {
+            "common_30_60_origins": 138,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 84637,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M1_normal_12",
+          "path": "archived_outputs/german_cases/validation/m1_normal_12/forecast_issues.csv.gz",
+          "sha256": "6c2c04623801fe2c6603d137447a559c3375dfda289b299fe603a19529ab366e",
+          "station": "M1__substation_19",
+          "validation_control": {
+            "common_30_60_origins": 137,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 83613,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M1_normal_14",
+          "path": "archived_outputs/german_cases/validation/m1_normal_14/forecast_issues.csv.gz",
+          "sha256": "9ac9e081e84af397ba4784349cb9b9c81ddbb0cb192fede604af12e47af9b2ad",
+          "station": "M1__substation_26",
+          "validation_control": {
+            "common_30_60_origins": 137,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 59570,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M1_normal_35",
+          "path": "archived_outputs/german_cases/validation/m1_normal_35/forecast_issues.csv.gz",
+          "sha256": "8986fc30f6020c14142c5fd4ba963726b2d94cd8d518f8ce8687bb487aaad716",
+          "station": "M1__substation_11",
+          "validation_control": {
+            "common_30_60_origins": 137,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 92662,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M1_normal_48",
+          "path": "archived_outputs/german_cases/validation/m1_normal_48/forecast_issues.csv.gz",
+          "sha256": "935af8c3fc9ff245f48f6212f7c6fb90b311a49a2c3d5087ca07e7eeeea0a99f",
+          "station": "M1__substation_11",
+          "validation_control": {
+            "common_30_60_origins": 115,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 72750,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M1_normal_66",
+          "path": "archived_outputs/german_cases/validation/m1_normal_66/forecast_issues.csv.gz",
+          "sha256": "4772bd83e66c24adea0c63a3752c2b4c39e7222ad49661415597fa8186bec5b4",
+          "station": "M1__substation_19",
+          "validation_control": {
+            "common_30_60_origins": 137,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 68127,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M1_normal_8",
+          "path": "archived_outputs/german_cases/validation/m1_normal_8/forecast_issues.csv.gz",
+          "sha256": "dc309ef7ac3a95f5f82aa518776c12889789c765d793e1e814dc264ff45e24e5",
+          "station": "M1__substation_6",
+          "validation_control": {
+            "common_30_60_origins": 137,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 58237,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M2_fault_35",
+          "path": "archived_outputs/german_cases/validation/m2_fault_35/forecast_issues.csv.gz",
+          "sha256": "098fde449d0a37e0d4bca265aae1f136a492f73e6cc90b170e8a347d210ef1f5",
+          "station": "M2__substation_4",
+          "validation_control": {
+            "common_30_60_origins": 39,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 25295,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M2_fault_37",
+          "path": "archived_outputs/german_cases/validation/m2_fault_37/forecast_issues.csv.gz",
+          "sha256": "f563c7062cba024210ec0a6667e5e0979df06d76c4a1214d27cfcf823e0b1557",
+          "station": "M2__substation_4",
+          "validation_control": {
+            "common_30_60_origins": 105,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 17964,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M2_fault_41",
+          "path": "archived_outputs/german_cases/validation/m2_fault_41/forecast_issues.csv.gz",
+          "sha256": "cc3d8162d75218a3c3a60a48a31ce1420e9960dd06e89a7fecc82d3b131d3a21",
+          "station": "M2__substation_4",
+          "validation_control": {
+            "common_30_60_origins": 67,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 8904,
+            "window": "pre_service"
+          }
+        },
+        {
+          "case_id": "M2_normal_56",
+          "path": "archived_outputs/german_cases/validation/m2_normal_56/forecast_issues.csv.gz",
+          "sha256": "311e25864e83e1f1dadcebf711d56b97c517061f57b88a1a40a68fad0a739fb7",
+          "station": "M2__substation_19",
+          "validation_control": {
+            "common_30_60_origins": 48,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 54821,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M2_normal_58",
+          "path": "archived_outputs/german_cases/validation/m2_normal_58/forecast_issues.csv.gz",
+          "sha256": "fd8a38819addfadb44b06704190122fafd0686198d12915fc34bc10aa7d1325b",
+          "station": "M2__substation_19",
+          "validation_control": {
+            "common_30_60_origins": 137,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 78280,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M2_normal_61",
+          "path": "archived_outputs/german_cases/validation/m2_normal_61/forecast_issues.csv.gz",
+          "sha256": "bbfc3e8a1542697df4788d5fb49bd1fbb6ff4e617729ea43c073c45aab272575",
+          "station": "M2__substation_4",
+          "validation_control": {
+            "common_30_60_origins": 85,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 28375,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M2_normal_62",
+          "path": "archived_outputs/german_cases/validation/m2_normal_62/forecast_issues.csv.gz",
+          "sha256": "9c7e7227803f2b2cfc87c3567392e461825d6ae70553add5e6ca7f40b069b2e9",
+          "station": "M2__substation_4",
+          "validation_control": {
+            "common_30_60_origins": 25,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 55526,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M2_normal_67",
+          "path": "archived_outputs/german_cases/validation/m2_normal_67/forecast_issues.csv.gz",
+          "sha256": "057d79af0ecc4de95fb164050af163fd520abacf2a686c5d2cd58a6b47a32ed1",
+          "station": "M2__substation_31",
+          "validation_control": {
+            "common_30_60_origins": 123,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 10199,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M2_normal_68",
+          "path": "archived_outputs/german_cases/validation/m2_normal_68/forecast_issues.csv.gz",
+          "sha256": "846617c5764abd26e170541a2a0f2f024dfdffb0b90e5801bac1a6b88fe60889",
+          "station": "M2__substation_40",
+          "validation_control": {
+            "common_30_60_origins": 137,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 95252,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M2_normal_69",
+          "path": "archived_outputs/german_cases/validation/m2_normal_69/forecast_issues.csv.gz",
+          "sha256": "883e2c307376008c0187da87076721d50819d81a553729cf198bfd11f9eac421",
+          "station": "M2__substation_40",
+          "validation_control": {
+            "common_30_60_origins": 79,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 106685,
+            "window": "normal"
+          }
+        },
+        {
+          "case_id": "M2_normal_70",
+          "path": "archived_outputs/german_cases/validation/m2_normal_70/forecast_issues.csv.gz",
+          "sha256": "33c233d579bb039b30847ecfe365447abd9a4ae06be7f6bc33f0221cffa7e694",
+          "station": "M2__substation_49",
+          "validation_control": {
+            "common_30_60_origins": 60,
+            "has_24_eval_and_1024_training": true,
+            "training_bundle_origins": 71120,
+            "window": "normal"
+          }
+        }
+      ],
+      "stations": {
+        "M1__substation_11": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "s_dhw_supply_temperature",
+            "s_dhw_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_lower_storage_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_heat_power",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_11.csv",
+          "rows": 329685,
+          "source_sha256": "e6dad61436d61b6d3ee8d606d1c38b818fd65c3fed67791c9e07732f14254179",
+          "split": "validation"
+        },
+        "M1__substation_18": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "s_dhw_supply_temperature",
+            "s_dhw_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "p_hc1_return_temperature_setpoint",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_upper_storage_temperature_setpoint",
+            "s_dhw_lower_storage_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_heat_power",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_18.csv",
+          "rows": 347562,
+          "source_sha256": "32f1062768783d348a46d7fe07d6b6af8557521df6bc6860f91aaba1c943ff0b",
+          "split": "validation"
+        },
+        "M1__substation_19": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "p_dhw_return_temperature",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "s_dhw_supply_temperature",
+            "s_dhw_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_upper_storage_temperature_setpoint",
+            "s_dhw_lower_storage_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_heat_power",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_return_temperature",
+            "s_hc1.1_supply_temperature",
+            "s_hc1.2_supply_temperature",
+            "s_hc1.1_supply_temperature_setpoint",
+            "s_hc1.2_supply_temperature_setpoint"
+          ],
+          "member": "manufacturer 1/operational_data/substation_19.csv",
+          "rows": 229972,
+          "source_sha256": "ddc52be3407de8f5b981debe501113b29f691d7af205ebca0a3e4665f4b1214b",
+          "split": "validation"
+        },
+        "M1__substation_26": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "p_dhw_return_temperature",
+            "p_dhw_return_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "s_dhw_supply_temperature",
+            "s_dhw_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "p_hc1_return_temperature_setpoint",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_lower_storage_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "s_hc1.1_supply_temperature",
+            "s_hc1.1_supply_temperature_setpoint",
+            "s_hc1.2_supply_temperature_setpoint",
+            "s_hc1.1_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_26.csv",
+          "rows": 93337,
+          "source_sha256": "07d95cb83fa3695241c24b75b639d6ec90373cff1008bc72e2feef836184f1e2",
+          "split": "validation"
+        },
+        "M1__substation_28": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "p_hc1_return_temperature_setpoint",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_28.csv",
+          "rows": 42484,
+          "source_sha256": "8f7944b1c9254d48dbe38030dbd4156c32c68599546ac2e1d9f75a31ac38c25a",
+          "split": "validation"
+        },
+        "M1__substation_30": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "p_dhw_return_temperature",
+            "p_dhw_return_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "s_dhw_supply_temperature",
+            "s_dhw_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_upper_storage_temperature_setpoint",
+            "s_dhw_lower_storage_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_30.csv",
+          "rows": 34056,
+          "source_sha256": "49021c306c3061a5595bee95119c06d4e707a60000ae9bc4a7f4939438043a53",
+          "split": "validation"
+        },
+        "M1__substation_6": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_supply_temperature",
+            "s_hc1_supply_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_volume",
+            "p_net_meter_flow",
+            "p_net_supply_temperature",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature"
+          ],
+          "member": "manufacturer 1/operational_data/substation_6.csv",
+          "rows": 72243,
+          "source_sha256": "9c568704ff7a85717d73275dc02718f7343c51b8586aa0c448e7b30928a8300e",
+          "split": "validation"
+        },
+        "M2__substation_19": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "s_dhw_supply_temperature_setpoint",
+            "outdoor_temperature",
+            "s_hc1_control_unit_mode",
+            "s_dhw_control_unit_mode",
+            "s_hc1_room_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_3-way_valve_status",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_lower_storage_temperature",
+            "p_hc1_control_valve_position_setpoint",
+            "p_dhw_control_valve_position",
+            "s_dhw_upper_storage_temperature_setpoint",
+            "s_hc1_heating_pump_status_setpoint",
+            "s_hc1.2_heating_pump_status",
+            "s_hc1.3_heating_pump_status",
+            "s_hc1_supply_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "s_dhw_supply_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_flow",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "p_net_meter_volume",
+            "p_net_supply_temperature"
+          ],
+          "member": "manufacturer 2/operational_data/substation_19.csv",
+          "rows": 206635,
+          "source_sha256": "47766ff817b35178afcfaf97c0bbe4745268e36f754725ab31673f83ae5294bf",
+          "split": "validation"
+        },
+        "M2__substation_31": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_control_unit_mode",
+            "s_hc1_room_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "p_hc1_control_valve_position_setpoint",
+            "s_hc1_heating_pump_status_setpoint",
+            "s_hc1_supply_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_flow",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "p_net_meter_volume",
+            "p_net_supply_temperature"
+          ],
+          "member": "manufacturer 2/operational_data/substation_31.csv",
+          "rows": 25585,
+          "source_sha256": "3a2c9a323ceff714b34b2ba124eca3fd4aa285602a50908a097f7c8ddc953f41",
+          "split": "validation"
+        },
+        "M2__substation_4": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_control_unit_mode",
+            "s_dhw_control_unit_mode",
+            "p_hc1_return_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "s_dhw_3-way_valve_status",
+            "p_hc1_control_valve_position_setpoint",
+            "s_hc1_heating_pump_status_setpoint",
+            "s_hc1_supply_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_flow",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "p_net_meter_volume",
+            "p_net_supply_temperature"
+          ],
+          "member": "manufacturer 2/operational_data/substation_4.csv",
+          "rows": 206470,
+          "source_sha256": "d1e9ab4c6a8a73aa94b73573a68846e622062474575a760065c2e789118cacf5",
+          "split": "validation"
+        },
+        "M2__substation_40": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "s_dhw_supply_temperature_setpoint",
+            "outdoor_temperature",
+            "s_hc1_control_unit_mode",
+            "s_dhw_control_unit_mode",
+            "s_hc1_room_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "p_dhw_return_temperature",
+            "s_dhw_3-way_valve_status",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_lower_storage_temperature",
+            "p_hc1_control_valve_position_setpoint",
+            "p_dhw_control_valve_position",
+            "s_dhw_upper_storage_temperature_setpoint",
+            "s_hc1_heating_pump_status_setpoint",
+            "s_hc1_supply_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "s_dhw_supply_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_flow",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "p_net_meter_volume",
+            "p_net_supply_temperature"
+          ],
+          "member": "manufacturer 2/operational_data/substation_40.csv",
+          "rows": 236084,
+          "source_sha256": "f0657874fc074ac3c9bcb3947c7f9b27a0e315d596614c31d573fec858e19192",
+          "split": "validation"
+        },
+        "M2__substation_49": {
+          "encoding": "utf-8-sig",
+          "header": [
+            "timestamp",
+            "outdoor_temperature",
+            "s_hc1_control_unit_mode",
+            "s_dhw_control_unit_mode",
+            "s_hc1_room_temperature_setpoint",
+            "p_hc1_return_temperature",
+            "p_dhw_return_temperature",
+            "s_dhw_3-way_valve_status",
+            "s_dhw_upper_storage_temperature",
+            "s_dhw_lower_storage_temperature",
+            "p_hc1_control_valve_position_setpoint",
+            "p_dhw_control_valve_position",
+            "s_hc1_heating_pump_status_setpoint",
+            "s_hc1_supply_temperature_setpoint",
+            "s_hc1_supply_temperature",
+            "s_dhw_supply_temperature",
+            "p_net_meter_energy",
+            "p_net_meter_flow",
+            "p_net_meter_heat_power",
+            "p_net_return_temperature",
+            "p_net_meter_volume",
+            "p_net_supply_temperature"
+          ],
+          "member": "manufacturer 2/operational_data/substation_49.csv",
+          "rows": 236084,
+          "source_sha256": "1d32d480327a1b588d006717f5645ffd7bea2ac4741c2fcd3e147a8dbe2adb05",
+          "split": "validation"
+        }
+      }
+    }
+  }
+}

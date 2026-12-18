@@ -1,0 +1,38 @@
+License notice
+
+Copyright (c) 2026 Abdulaziz Alorf and Ahmed Alshwairek, SIGNAL Lab, Qassim University.
+
+Project-specific software
+-------------------------
+Until the associated article is published, the project-specific software in this
+repository is made available under the PolyForm Strict License 1.0.0:
+https://polyformproject.org/licenses/strict/1.0.0
+
+After publication of the associated article, the project-specific software will be
+made available under the PolyForm Noncommercial License 1.0.0:
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+These terms apply only to rights that the authors have authority to license.
+
+Third-party material
+--------------------
+Third-party material keeps its own copyright, license terms and notices. Nothing in
+this notice alters them.
+
+- REWIND_software/py: the CPython interpreter, under the license in
+  REWIND_software/py/LICENSE.txt.
+- REWIND_software/wheels: unmodified library wheels, each under the license it
+  carries. The PyMuPDF wheel is dual-licensed under the GNU Affero General Public
+  License version 3 or a commercial license from Artifex.
+- source_code/theory_checks: see the Sun notice in gaussian_tail.py and
+  LICENSE-SVML.txt with power_source.md.
+- TimesFM: the model weights are subject to the TimesFM Non-Commercial License in
+  environment/timesfm_license.txt. The TimesFM inference code is not included; it is
+  downloaded from its publisher under the Apache License 2.0 (fetch_timesfm_code.py).
+- Public datasets and model weights are not redistributed here and follow their
+  providers' terms.
+
+Non-software material
+---------------------
+Stored results, archived study outputs and other non-software material are not
+assigned PolyForm terms by this notice.

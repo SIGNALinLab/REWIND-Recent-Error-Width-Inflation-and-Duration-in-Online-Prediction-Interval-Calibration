@@ -1,0 +1,8 @@
+{
+  "files": 2995,
+  "index_sha256": "85c92aaff4f52e6e257b41de48138ca75720e7d79915c68972577cf9bfc3b989",
+  "purpose": "External Windows interpreter, Python wheels and indexed pdfTeX software",
+  "python_files": 2445,
+  "tex_files": 536,
+  "wheel_count": 14
+}

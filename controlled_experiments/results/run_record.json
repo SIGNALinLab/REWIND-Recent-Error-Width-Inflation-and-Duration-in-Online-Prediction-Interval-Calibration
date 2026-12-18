@@ -1,0 +1,24 @@
+{
+ "finished": "2026-12-17T22:48:18",
+ "interpreter_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+ "launcher": "3.11.9",
+ "minutes": 67.7,
+ "numpy_wheel_sha256": "86945f2ee6d10cdfd67bcb4069c1662dd711f7e2a4343db5cecec06b87cf31aa",
+ "package_manifest_sha256": "2d0fc72b0736a3094f281d21ad2a72435f569955eeccdbb6f05c19301e579c56",
+ "pilot_tables_identical_to_development_workspace": true,
+ "plan_sha256": "0624aeddb5cb109b37bddd1fd674aa2c095b8165edd17e715a31acdac125d810",
+ "program_sha256": "506275778283afc64e456e2d68729d6534086d456fb788379e33f2465b42a3be",
+ "result_files": {
+  "census.csv": "78d5fe8240cd163ecc1986d44aff0c2e66a6fe1bdf3f72d008f3f9031f2f039d",
+  "offsets.csv": "0971953f4f38cebf230afb3e664e135e26a90953cec0f5481fec2041914498bf",
+  "streams.csv": "f02740c0d9feea203a8fad4969df915bfdb7adfd200f07e1265fc58bbf106174",
+  "summary.json": "3ddd20daa36bb1637154e32acf3f964f4ccd0158e7277194d9d4d507de491a56"
+ },
+ "run_folder": "run_20261217_214020",
+ "software_index_sha256": "85c92aaff4f52e6e257b41de48138ca75720e7d79915c68972577cf9bfc3b989",
+ "study_files": {
+  "reference_results/front_table.csv": "e5231f6df7af89416444263f045606c8e004adc8ea23ae96b0b92e6fcc1c86cf",
+  "source_code/interval_calibration/german_matched_calibrators.py": "a47dbb49385e1a365f14f9920d2d8cca2b8ddd3f1a63a3dedd9194246cad378c",
+  "source_code/interval_calibration/pace_tracker.py": "6996bc75f05fc55185cc091ab3c0cececfbcc1f5ac9ce59c9ba7d9eb57e4485c"
+ }
+}

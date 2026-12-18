@@ -1,0 +1,58 @@
+{
+  "commit": "918df02c9d366b2145bc5876135fa2131d3ed2a6",
+  "evaluator_license": "source_code/forecast_inference/vendor/LICENSE_timesfm.txt",
+  "files": {
+    "source_code/forecast_inference/vendor/timesfm3/__init__.py": {
+      "git_blob": "9d59bad0139c3106ed94c8983feac1baf93e4db4",
+      "sha256": "de9fc49918550b6a42e04bfdff32ee642307c4aaa86feae699b2e4bac76ec4ba"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/__init__.py": {
+      "git_blob": "eaf6e6e19dca2d3fbd52e1c027cdae69589c1873",
+      "sha256": "654fbd7543b2c42cfae91b4fca371f20f2874ca57fef1025a609533c2e480e46"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/configs.py": {
+      "git_blob": "c60443cfb84c705e8c9149ecb9f22a1d996da358",
+      "sha256": "911e29ab7aa54b34dfa3ca5fe89b2564055b20da87ad490d2c63d64fa4fd3739"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/cpm_revin_refine.py": {
+      "git_blob": "a28d409a59251dc6765adbbd0cb93903a0de1e86",
+      "sha256": "db0b8075464e9a4954342b4be01132fc2ba83097524f4c5480395569061fcb58"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/dense.py": {
+      "git_blob": "0184d2dbb549228367ae79ef8c15162bec66d63d",
+      "sha256": "74d3229d7128f9db3f4c653639d79ac4202dcbc531424394d334d604574ed6bd"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/evaluator.py": {
+      "git_blob": "19e8671f8430cfc76d4baad196f783ac8a0b4529",
+      "sha256": "293bd6313744028de86af3dd754558bc870862c6e562997348f24c5b3b2bd1b8"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/model.py": {
+      "git_blob": "d415b7d6c212d9fad4b8100bea9007224b5a52fe",
+      "sha256": "474b8035db514d852e6358c73ebd1ba90dcd25f17d1ecf4e5bb884ca788e7dbf"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/normalization.py": {
+      "git_blob": "6321f1afefe96f14325f2e7642d8a6cae1f9f98b",
+      "sha256": "0b0ae0e34810f9b9d5e2d1bea2dc2a9b12ec908cf61b53c5055c595b9f4bc013"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/timesfm3_forecaster.py": {
+      "git_blob": "be30a2d4064f8de987e338191149b58ba453bb3a",
+      "sha256": "2057889aebf131a729353667fa20180cdce9335a545e84878752518531154473"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/transformations.py": {
+      "git_blob": "99f20568720a1908cc0a17f31794efd7192cf185",
+      "sha256": "610e07015d665fd6c4b6e51c7f4365cb97856fe32b33d5e7b070d6e1b0729379"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/transformer.py": {
+      "git_blob": "5af18d09e3439a923ccf103917bd81bfa72dadba",
+      "sha256": "45dc35f9791f7a474dc384910a288aca2cc1dec499cb2a0f1a74684b9fda92d6"
+    },
+    "source_code/forecast_inference/vendor/timesfm3/torch/util.py": {
+      "git_blob": "701728cc352839996d782eb68ec2961c5af22bf6",
+      "sha256": "bfa735cf5ca16f23dd42ed6c4cf20263bb14a9e0a3105de32c2e54367faceaa0"
+    }
+  },
+  "model_terms": "environment/timesfm_license.txt",
+  "provenance_sha256": "2f6f45c46d1b502acf699e91da244d243daa4abcd687d917c627dc0fd2a40d3e",
+  "repository": "https://github.com/google-research/timesfm",
+  "vendor_archive_sha256": "2fe6f4e6e56781a8cfd45cb30709e456d38bda7dc2baa3208465f57950476177"
+}

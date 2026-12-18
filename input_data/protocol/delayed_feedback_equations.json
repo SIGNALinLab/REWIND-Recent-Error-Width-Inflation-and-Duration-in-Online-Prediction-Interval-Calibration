@@ -1,0 +1,20 @@
+{
+  "work": "El Halabi and Brandt, Adaptive Conformal Inference Under Delayed Feedback: Coverage Guarantees and a Delay-to-Memory Diagnostic",
+  "edition": "arXiv:2609.07251v1",
+  "doi": "10.48550/arXiv.2609.07251",
+  "phase_update": {
+    "number": 8,
+    "source": "https://arxiv.org/html/2609.07251v1",
+    "description": "Section 4.1, recursion indexed by phase and within-phase update."
+  },
+  "coverage_bound": {
+    "number": 11,
+    "source": "https://arxiv.org/html/2609.07251v1",
+    "description": "Section 4.3, finite-sample bound on absolute time-averaged miscoverage error."
+  },
+  "global_update": {
+    "number": 6,
+    "source": "https://arxiv.org/html/2609.07251v1",
+    "description": "Section 4, delayed recursion indexed by global forecast time."
+  }
+}

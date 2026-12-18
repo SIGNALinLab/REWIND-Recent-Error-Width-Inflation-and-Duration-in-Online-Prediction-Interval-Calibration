@@ -1,0 +1,32 @@
+{
+  "german-source-to-width.pdf": {
+    "archive_sha256": "6f1e903dc8ce5ae0ff4fcc5e10ff5a3f548a5ae321b9ea33ea8da225403fb2f2",
+    "byte_identical": true,
+    "regenerated_sha256": "6f1e903dc8ce5ae0ff4fcc5e10ff5a3f548a5ae321b9ea33ea8da225403fb2f2"
+  },
+  "german-source-to-width.svg": {
+    "archive_sha256": "42212468ef48c5d05dfd1b472e930f4b45c71586dc7bbb852ab8dde09e6c1ab7",
+    "byte_identical": true,
+    "regenerated_sha256": "42212468ef48c5d05dfd1b472e930f4b45c71586dc7bbb852ab8dde09e6c1ab7"
+  },
+  "matched-width-ratios.pdf": {
+    "archive_sha256": "25c0f12303bc597edde0942fa3bf499fd1a7ebd00d493f36a217a75c509f2722",
+    "byte_identical": true,
+    "regenerated_sha256": "25c0f12303bc597edde0942fa3bf499fd1a7ebd00d493f36a217a75c509f2722"
+  },
+  "matched-width-ratios.svg": {
+    "archive_sha256": "deeb3a8105b3047cf1668e4fc8eef16544f524d7c3d08ecbbe9d68c602be94d2",
+    "byte_identical": true,
+    "regenerated_sha256": "deeb3a8105b3047cf1668e4fc8eef16544f524d7c3d08ecbbe9d68c602be94d2"
+  },
+  "weight-duration.pdf": {
+    "archive_sha256": "a05c80fdb504a08c858148bc09d14a6f34674bb106ffe989ffce8247bb3681aa",
+    "byte_identical": true,
+    "regenerated_sha256": "a05c80fdb504a08c858148bc09d14a6f34674bb106ffe989ffce8247bb3681aa"
+  },
+  "weight-duration.svg": {
+    "archive_sha256": "d96861e3bf89ea40f02a685f250a41b8d814cffce549f9d09e40da141e312ce2",
+    "byte_identical": true,
+    "regenerated_sha256": "d96861e3bf89ea40f02a685f250a41b8d814cffce549f9d09e40da141e312ce2"
+  }
+}

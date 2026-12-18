@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "REWIND: Recent-Error Width Inflation and Duration in Online Prediction-Interval Calibration"
+type: software
+message: "If you use this repository, please cite the accompanying article."
+authors:
+  - family-names: "Alorf"
+    given-names: "Abdulaziz"
+    affiliation: "SIGNAL Lab, Electrical Engineering Department, Qassim University"
+  - family-names: "Alshwairek"
+    given-names: "Ahmed"
+    affiliation: "SIGNAL Lab, Mechanical Engineering Department, Qassim University"
+repository-code: "https://github.com/SIGNALinLab/REWIND-Recent-Error-Width-Inflation-and-Duration-in-Online-Prediction-Interval-Calibration"
