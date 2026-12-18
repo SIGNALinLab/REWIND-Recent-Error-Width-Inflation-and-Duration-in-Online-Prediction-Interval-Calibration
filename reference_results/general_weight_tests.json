@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "counts": {
+    "separated_sets": 8112,
+    "replacement_minima": 108,
+    "intact_and_evicted_blocks": 3232,
+    "shift_issues": 660,
+    "sharp_integer_pairs": 45,
+    "unordered_weight_sets": 96,
+    "real_equality_cases": 12,
+    "tie_fixtures": 1,
+    "positive_mixtures": 32,
+    "nonlinear_counterexamples": 16,
+    "exact_box_endpoints": 282
+  },
+  "kernel": "reference/pace.py:68-72,75",
+  "inputs": "synthetic only"
+}

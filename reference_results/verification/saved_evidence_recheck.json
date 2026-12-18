@@ -1,0 +1,41 @@
+{
+  "fixed_profiles": {
+    "figure_1_grid_cells": 28341,
+    "table_1b_profile_combinations": 12
+  },
+  "widths_and_sources": {
+    "native_intervals": 58296,
+    "native_selected_slots": 291480,
+    "above_threshold_selected_slots": 4827,
+    "reconstructed_widths_within_tolerance": 174888,
+    "bitwise_equal_widths": 55831,
+    "largest_absolute_difference_kw": 2.3283064365386963e-10
+  },
+  "matched_summaries": {
+    "matched_eligible_forecast_records": 68248,
+    "figure_3_groups": 36,
+    "table_2_lone_pair_contrasts": 12,
+    "zero_miss_groups": 4
+  },
+  "aalborg_decision": {
+    "prespecified_criteria_passed": 6,
+    "recomputed_customer_sign_p": 1.5366822481155396e-08,
+    "previously_recorded_nonzero_arithmetic_differences": [
+      {
+        "metric": "mean_difference",
+        "saved": "0.433215951140901",
+        "recomputed": "0.43321595114090106",
+        "difference": "5.551115123125783e-17"
+      },
+      {
+        "metric": "relative_gain",
+        "saved": "0.17094451798848959",
+        "recomputed": "0.1709445179884896",
+        "difference": "2.7755575615628914e-17"
+      }
+    ]
+  },
+  "inputs": "Bundled result tables and the previously archived decision checks.",
+  "study_data_calibrator_replays": 0,
+  "model_inference_runs": 0
+}

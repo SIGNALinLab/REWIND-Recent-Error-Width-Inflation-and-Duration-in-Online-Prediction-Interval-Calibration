@@ -1,0 +1,54 @@
+{
+  "cdf": [
+    "0.02390859409304009530886802800031673262904296433406747284420750798930418275881089",
+    "0.96716512495447966101758972491178836392066558721828607966709586182308508612149354"
+  ],
+  "per_tracker": [
+    "0.0048281156697931111425505621284034820931100823112198919559686562928136689251990993",
+    "0.49502826065951024549524718110786683467647407769089827183975485411733237302017662"
+  ],
+  "probabilities": [
+    "0.02390859409304009530886802800031673262904296433406747284420750798930418275881089",
+    "0.94325653086143956570872169691147163129162262288421860682288835383378090336268265",
+    "0.03283487504552033898241027508821163607933441278171392033290413817691491387850646"
+  ],
+  "cutoffs": [
+    1,
+    2,
+    3
+  ],
+  "aci_count": 20,
+  "comparisons": [
+    {
+      "expected": "0.0239",
+      "computed": "0.02390859409304009530886802800031673262904296433406747284420750798930418275881089",
+      "difference": "0.00000859409304009530886802800031673262904296433406747284420750798930418275881089",
+      "matches_expected_precision": true
+    },
+    {
+      "expected": "0.9433",
+      "computed": "0.94325653086143956570872169691147163129162262288421860682288835383378090336268265",
+      "difference": "-0.00004346913856043429127830308852836870837737711578139317711164616621909663731735",
+      "matches_expected_precision": true
+    }
+  ],
+  "unconditional_pace_count": 1,
+  "profile_draws": 5,
+  "quadrature": "Analytic uniform-window average; monotone-root bisection with 80-digit arithmetic, 220 iterations.",
+  "independent_profile_fixture": "Exact iid profile enumeration and archived-quantile Bernoulli mixture passed.",
+  "historical_simulation": {
+    "window": 250,
+    "upper_tail": "0.01",
+    "decays": [
+      "0.99",
+      "0.97"
+    ],
+    "primary": "https://doi.org/10.1016/j.jbankfin.2005.04.013",
+    "author_text": "https://www.federalreserve.gov/pubs/feds/2001/200127/200127pap.pdf",
+    "source_location": "Figures 1 and 2 and Proposition 1. Last ages are our strict-quantile calculation with the worst loss separated throughout.",
+    "last_selected_ages": [
+      8,
+      36
+    ]
+  }
+}

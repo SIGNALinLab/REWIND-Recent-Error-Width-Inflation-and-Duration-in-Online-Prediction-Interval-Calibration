@@ -1,0 +1,70 @@
+{
+  "status": "pass",
+  "shift_assumption_synthetic": {
+    "nonincreasing": {
+      "replacement_count": 1,
+      "admissions_until_first_selection": 1
+    },
+    "older_weight_larger": {
+      "replacement_count": 1,
+      "admissions_until_first_selection": 3
+    }
+  },
+  "changepoint_boundaries_exact": [
+    {
+      "prechange_history": "500",
+      "last_observed_labels": 237,
+      "forecast_issues_starting_at_zero": 238
+    },
+    {
+      "prechange_history": "1500",
+      "last_observed_labels": 238,
+      "forecast_issues_starting_at_zero": 239
+    },
+    {
+      "prechange_history": "unbounded",
+      "last_observed_labels": 238,
+      "forecast_issues_starting_at_zero": 239
+    }
+  ],
+  "widest_held_out_native_german_interval": {
+    "held_out_native_widths_checked": 16200,
+    "maximum_saved_width_kw": 1077090.0602728366,
+    "case": "M1_fault_52",
+    "engine": "timesfm3",
+    "lead_min": 60,
+    "issue_utc": "2016-12-12T05:20:00+00:00"
+  },
+  "matched_forecast_record_units": {
+    "Aalborg": {
+      "model median": {
+        "unique_eligible_records": 17420,
+        "shared_issue_timestamps": true
+      },
+      "past load": {
+        "unique_eligible_records": 17420,
+        "shared_issue_timestamps": true
+      }
+    },
+    "Germany": {
+      "model median": {
+        "unique_eligible_records": 16704,
+        "shared_issue_timestamps": true
+      },
+      "past load": {
+        "unique_eligible_records": 16704,
+        "shared_issue_timestamps": true
+      }
+    }
+  },
+  "primary_miss_check_from_saved_endpoints": {
+    "Germany": {
+      "finite_positive_width_rows": 38864,
+      "disagreements": 0
+    },
+    "Aalborg": {
+      "finite_positive_width_rows": 46860,
+      "disagreements": 0
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "age_extreme_eligible_max": 81,
+  "age_extreme_eligible_median": 2.0,
+  "all_age_exact": 272423,
+  "extreme_age_hist_exact": 179,
+  "extreme_ages_exact": 4827,
+  "extreme_hist": 179,
+  "extreme_ratios_above": 4827,
+  "extreme_slots": 4827,
+  "model_seeds": [
+    3201,
+    3202,
+    3203
+  ],
+  "native": 58296,
+  "native_counts": {
+    "0": 56738,
+    "1": 365,
+    "2": 258,
+    "3": 237,
+    "4": 255,
+    "5": 443
+  },
+  "native_with_extreme": 1558,
+  "passed": 174888,
+  "peak_a_by_seed": [
+    2,
+    3,
+    3
+  ],
+  "peak_ages": [
+    2,
+    1
+  ],
+  "peak_b_by_seed": [
+    0,
+    0,
+    0
+  ],
+  "peak_extreme_by_seed": [
+    3,
+    5,
+    4
+  ],
+  "peak_issue_ns": 1481520000000000000,
+  "peak_source_a": 1481514600000000000,
+  "peak_source_b": 1481515200000000000,
+  "peak_z": [
+    5143.445880965354,
+    6172.135774715031
+  ],
+  "slots": 291480,
+  "total_pace_de": 466368,
+  "total_pace_dk": 210870,
+  "traced": 174888,
+  "width_exact": 55831,
+  "width_max_abs": 2.3283064365386963e-10
+}

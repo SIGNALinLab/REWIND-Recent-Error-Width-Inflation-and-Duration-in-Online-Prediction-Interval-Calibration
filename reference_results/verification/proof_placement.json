@@ -1,0 +1,107 @@
+{
+  "moved_proofs": [
+    {
+      "statement_label": "th:mass",
+      "proof_heading": "Proof of Theorem~\\ref{th:mass}",
+      "original_sha256": "dc5bd9d7ea0d01d682d721668cbe4131496fb17d999f61ce1b9b0748b4ba654c",
+      "final_sha256": "dc5bd9d7ea0d01d682d721668cbe4131496fb17d999f61ce1b9b0748b4ba654c"
+    },
+    {
+      "statement_label": "co:ensemble",
+      "proof_heading": "Proof of Corollary~\\ref{co:ensemble}",
+      "original_sha256": "806764cc81bea0c5059fae1d094dc77495091628854c248c71926e221db60667",
+      "final_sha256": "806764cc81bea0c5059fae1d094dc77495091628854c248c71926e221db60667"
+    },
+    {
+      "statement_label": "co:duration",
+      "proof_heading": "Proof of Corollary~\\ref{co:duration}",
+      "original_sha256": "1e634cd1bf988dae39d96d6fde5bbf43e65a451c433fa9755fc543355f0cd8f9",
+      "final_sha256": "1e634cd1bf988dae39d96d6fde5bbf43e65a451c433fa9755fc543355f0cd8f9"
+    },
+    {
+      "statement_label": "le:universal",
+      "proof_heading": "Proof of Lemma~\\ref{le:universal}",
+      "original_sha256": "b39205a05a4a22eb9ea7e73d0eddc2ea018988d5fa454697e6ef5872fe98d01e",
+      "final_sha256": "b39205a05a4a22eb9ea7e73d0eddc2ea018988d5fa454697e6ef5872fe98d01e"
+    },
+    {
+      "statement_label": "th:shift",
+      "proof_heading": "Proof of Theorem~\\ref{th:shift}",
+      "original_sha256": "c83245b8e94ea6f49f62aa5d2a682756e9e871b7e2f45f63d118980d1b69acc8",
+      "final_sha256": "c83245b8e94ea6f49f62aa5d2a682756e9e871b7e2f45f63d118980d1b69acc8"
+    },
+    {
+      "statement_label": "pr:effective",
+      "proof_heading": "Proof of Proposition~\\ref{pr:effective}",
+      "original_sha256": "67c823ca9fdaf7e831ff408ddbe06ccb2ba153f2b2bdd138587754d16d2603aa",
+      "final_sha256": "67c823ca9fdaf7e831ff408ddbe06ccb2ba153f2b2bdd138587754d16d2603aa"
+    },
+    {
+      "statement_label": "le:exceedance-mass",
+      "proof_heading": "Proof of Lemma~\\ref{le:exceedance-mass}",
+      "original_sha256": "bf4d3743277e30a70c6c5d8e1644bebfe8a7c52fda66e16a373d2dc51584ddc0",
+      "final_sha256": "bf4d3743277e30a70c6c5d8e1644bebfe8a7c52fda66e16a373d2dc51584ddc0"
+    },
+    {
+      "statement_label": "th:radius-tail",
+      "proof_heading": "Proof of Theorem~\\ref{th:radius-tail}",
+      "original_sha256": "db05d60582c7608a7553d80d3135d4084920a8c7435fb9f102a56f7556b27f9f",
+      "final_sha256": "db05d60582c7608a7553d80d3135d4084920a8c7435fb9f102a56f7556b27f9f"
+    },
+    {
+      "statement_label": "pr:dependent-tail",
+      "proof_heading": "Proof of Proposition~\\ref{pr:dependent-tail}",
+      "original_sha256": "2745be8fa725473cb65b15cd009a35517bc217d62418df1ed33843e4a58268df",
+      "final_sha256": "2745be8fa725473cb65b15cd009a35517bc217d62418df1ed33843e4a58268df"
+    },
+    {
+      "statement_label": "pr:clock",
+      "proof_heading": "Proof of Proposition~\\ref{pr:clock}",
+      "original_sha256": "808213c3c80814681f74e4205026841b16757ec5eaec9060f11a2175fde12caf",
+      "final_sha256": "808213c3c80814681f74e4205026841b16757ec5eaec9060f11a2175fde12caf"
+    }
+  ],
+  "all_proof_environments_byte_identical_during_move": true,
+  "proofs_retained_in_appendix_a": [
+    "Proof of Corollary~\\ref{co:geometry}",
+    "Proof of Corollary~\\ref{co:aci}",
+    "Proof of Corollary~\\ref{co:aggregate-tail}",
+    "Proof of Corollary~\\ref{co:radius-frequency}",
+    "Initialization probabilities in Table~\\ref{tab:front}",
+    "A singleton at positive age",
+    "Proof of Lemma~\\ref{le:width}",
+    "Proof of Lemma~\\ref{le:scale}",
+    "Derivation of Remark~\\ref{rem:score}"
+  ],
+  "appendix_b_sha256": "3f9180add96ae6b289b26923fde227eda9f817514405a1d578f84a0e8615a482",
+  "appendix_b_same_as_supplied_source": true,
+  "all_proof_hashes_at_vetting_baseline": [
+    "dc5bd9d7ea0d01d682d721668cbe4131496fb17d999f61ce1b9b0748b4ba654c",
+    "806764cc81bea0c5059fae1d094dc77495091628854c248c71926e221db60667",
+    "1e634cd1bf988dae39d96d6fde5bbf43e65a451c433fa9755fc543355f0cd8f9",
+    "b39205a05a4a22eb9ea7e73d0eddc2ea018988d5fa454697e6ef5872fe98d01e",
+    "67c823ca9fdaf7e831ff408ddbe06ccb2ba153f2b2bdd138587754d16d2603aa",
+    "bf4d3743277e30a70c6c5d8e1644bebfe8a7c52fda66e16a373d2dc51584ddc0",
+    "db05d60582c7608a7553d80d3135d4084920a8c7435fb9f102a56f7556b27f9f",
+    "2745be8fa725473cb65b15cd009a35517bc217d62418df1ed33843e4a58268df",
+    "c83245b8e94ea6f49f62aa5d2a682756e9e871b7e2f45f63d118980d1b69acc8",
+    "808213c3c80814681f74e4205026841b16757ec5eaec9060f11a2175fde12caf",
+    "d3a48fe983156dcaf1d25e4e91f94df18a5d41a2cbe90357b0e1f41aa95b3729",
+    "45ccf82f4512877ffe16e54d63b0ec8e312f6f2c6ed51481ac569e806c3fcb9b",
+    "707604518bd80b0f5cbb11e47654021adcbf22cfaf226dd37e6bdfc7641e4ffb",
+    "ab5e9abc6fbfca20ce7256f961f3c426a4a54df0c855bb5eaad9ce67634c20c1",
+    "91194d773018569d811aaefdcb360db7c58863f278dbac3db7846e1b37ca18ed",
+    "1544d7d65b720983fe14efc0009ff8f8dd86a32455b0b61ef3f02a3deaf24422",
+    "0b55c2aaeb86073fb040f5e1f359a224d7a00ea38b7fd86078636865c34a137c",
+    "fcca8a232dd1a9657d964a6c13eb53db25775d932c31e7b5f01cbea21f2cff1b",
+    "5ec1e28f7cb2b836992cae86085544ed697c47532ba39ea2d502b0d41cfbf65b"
+  ],
+  "unchanged_sections_during_original_proof_relocation": [
+    "Introduction",
+    "Preliminaries",
+    "Calibration Rules",
+    "Numerical Illustration",
+    "Discussion",
+    "Conclusions"
+  ]
+}

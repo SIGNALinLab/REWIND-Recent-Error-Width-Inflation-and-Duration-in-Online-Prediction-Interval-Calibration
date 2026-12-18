@@ -1,0 +1,340 @@
+{
+  "pareto_fixture": {
+    "tail_index": "3/2",
+    "threshold": 10,
+    "study_level": "4/5",
+    "window": 8
+  },
+  "seed": 260721,
+  "sampling_tolerance_sigma": 6,
+  "1a": {
+    "exact_checks": 40800,
+    "tied_vectors": 352,
+    "floating_checks": 23975,
+    "near_boundary_skips": 8,
+    "mismatches": 0
+  },
+  "1b": [
+    {
+      "decay": "17/20",
+      "K": 1,
+      "N_K": 1,
+      "counts": [
+        0,
+        1,
+        21,
+        56,
+        70,
+        56,
+        28,
+        8,
+        1
+      ],
+      "archived_pattern_checks": 256,
+      "probability_at_10": {
+        "computed": "0.044141725062770581543120591469707316667918632130160094060421879240",
+        "expected": "4.414173E-2",
+        "difference": "-4.937229418456879408530292683332081367869839905939578120760E-9",
+        "matches_expected_precision": true
+      },
+      "ratio_checks": [
+        {
+          "computed": "1.13516951140099",
+          "expected": "1.135170",
+          "difference": "-4.8859901E-7",
+          "matches_expected_precision": true
+        },
+        {
+          "computed": "1.0013995100699951001400009999",
+          "expected": "1.001400",
+          "difference": "-4.899300048998599990001E-7",
+          "matches_expected_precision": true
+        },
+        {
+          "computed": "1.000013999951000069999951000014000000999999",
+          "expected": "1.000014",
+          "difference": "-4.8999930000048999985999999000001E-11",
+          "matches_expected_precision": true
+        }
+      ],
+      "tail_ratios_exact": {
+        "1/100": "113516951140099/100000000000000",
+        "1/10000": "10013995100699951001400009999/10000000000000000000000000000",
+        "1/1000000": "1000013999951000069999951000014000000999999/1000000000000000000000000000000000000000000"
+      },
+      "all_threshold_bounds": "Bernstein coefficients verified",
+      "pareto_half_moment_exact": "321489/172040",
+      "first_divergent_order": "3/2",
+      "simulation": {
+        "exceedances": 88584,
+        "draws": 2000000,
+        "empirical": 0.044292,
+        "theoretical": 0.04414172506277058,
+        "tolerance": 0.0008719804628232123
+      }
+    },
+    {
+      "decay": "19/20",
+      "K": 2,
+      "N_K": 28,
+      "counts": [
+        0,
+        0,
+        28,
+        56,
+        70,
+        56,
+        28,
+        8,
+        1
+      ],
+      "archived_pattern_checks": 256,
+      "probability_at_10": {
+        "computed": "0.024661304007759361097635482349226924625013670255057201792123356862",
+        "expected": "2.466130E-2",
+        "difference": "4.007759361097635482349226924625013670255057201792123356862E-9",
+        "matches_expected_precision": true
+      },
+      "ratio_checks": [],
+      "tail_ratios_exact": {
+        "1/100": "26900777395207/1000000000000",
+        "1/10000": "27988802099776013999520007/1000000000000000000000000",
+        "1/1000000": "27999888000209999776000139999952000007/1000000000000000000000000000000000000"
+      },
+      "all_threshold_bounds": "Bernstein coefficients verified",
+      "pareto_half_moment_exact": "39366/21505",
+      "first_divergent_order": "3",
+      "simulation": {
+        "exceedances": 49620,
+        "draws": 2000000,
+        "empirical": 0.02481,
+        "theoretical": 0.02466130400775936,
+        "tolerance": 0.0006584940985017512
+      }
+    },
+    {
+      "decay": "1",
+      "K": 2,
+      "N_K": 28,
+      "counts": [
+        0,
+        0,
+        28,
+        56,
+        70,
+        56,
+        28,
+        8,
+        1
+      ],
+      "archived_pattern_checks": 256,
+      "probability_at_10": {
+        "computed": "0.024661304007759361097635482349226924625013670255057201792123356862",
+        "expected": "2.466130E-2",
+        "difference": "4.007759361097635482349226924625013670255057201792123356862E-9",
+        "matches_expected_precision": true
+      },
+      "ratio_checks": [],
+      "tail_ratios_exact": {
+        "1/100": "26900777395207/1000000000000",
+        "1/10000": "27988802099776013999520007/1000000000000000000000000",
+        "1/1000000": "27999888000209999776000139999952000007/1000000000000000000000000000000000000"
+      },
+      "all_threshold_bounds": "Bernstein coefficients verified",
+      "pareto_half_moment_exact": "39366/21505",
+      "first_divergent_order": "3",
+      "simulation": {
+        "exceedances": 49620,
+        "draws": 2000000,
+        "empirical": 0.02481,
+        "theoretical": 0.02466130400775936,
+        "tolerance": 0.0006584940985017512
+      }
+    }
+  ],
+  "1c_aggregate": {
+    "draws": 2000000,
+    "profiles": [
+      [
+        8,
+        0.85,
+        0.45
+      ],
+      [
+        6,
+        0.95,
+        0.35
+      ],
+      [
+        5,
+        1.0,
+        0.2
+      ]
+    ],
+    "thresholds": [
+      {
+        "x": 3.0,
+        "lower": 0.058094750193111264,
+        "empirical": 0.515208,
+        "upper": 3.0574067220439343,
+        "count": 1030416
+      },
+      {
+        "x": 6.0,
+        "lower": 0.020539595906443733,
+        "empirical": 0.1486625,
+        "upper": 0.9539824071161476,
+        "count": 297325
+      },
+      {
+        "x": 10.0,
+        "lower": 0.009545941546018392,
+        "empirical": 0.05422,
+        "upper": 0.4260960958218893,
+        "count": 108440
+      }
+    ],
+    "archived_pace_crosschecks": 1600
+  },
+  "1c_aci": {
+    "buffer_length": 20,
+    "alpha": "1/5",
+    "rank": 17,
+    "K": 4,
+    "threshold": 4.0,
+    "archived_checks": 160,
+    "simulation": {
+      "exceedances": 117685,
+      "draws": 500000,
+      "empirical": 0.23537,
+      "theoretical": 0.2346681573483455,
+      "tolerance": 0.0035979878970604988
+    }
+  },
+  "1d": {
+    "heterogeneous_marginal_fixture": {
+      "event": "3/10",
+      "bound": "19/22"
+    },
+    "draws": 400000,
+    "window": 10,
+    "age_decay": 0.9,
+    "latent_normal_correlation": 0.6,
+    "thresholds": [
+      {
+        "x": 1.5,
+        "count": 95481,
+        "empirical": 0.2387025,
+        "upper": 0.6680720126885809
+      },
+      {
+        "x": 2.0,
+        "count": 30160,
+        "empirical": 0.0754,
+        "upper": 0.22750131948179217
+      },
+      {
+        "x": 2.5,
+        "count": 6940,
+        "empirical": 0.01735,
+        "upper": 0.06209665325776139
+      },
+      {
+        "x": 3.0,
+        "count": 1195,
+        "empirical": 0.0029875,
+        "upper": 0.013498980316300957
+      }
+    ],
+    "archived_checks": 160,
+    "exact_sharp_probability": "1/4",
+    "each_marginal": "1/20"
+  },
+  "1e": {
+    "length": 400000,
+    "x": 4,
+    "probability": 0.2636951804161072,
+    "empirical": 0.263485,
+    "residue_classes": [
+      {
+        "exceedances": 13216,
+        "draws": 50000,
+        "empirical": 0.26432,
+        "theoretical": 0.2636951804161072,
+        "tolerance": 0.011843503000964865
+      },
+      {
+        "exceedances": 13256,
+        "draws": 50000,
+        "empirical": 0.26512,
+        "theoretical": 0.2636951804161072,
+        "tolerance": 0.011843503000964865
+      },
+      {
+        "exceedances": 13112,
+        "draws": 50000,
+        "empirical": 0.26224,
+        "theoretical": 0.2636951804161072,
+        "tolerance": 0.011843503000964865
+      },
+      {
+        "exceedances": 13139,
+        "draws": 50000,
+        "empirical": 0.26278,
+        "theoretical": 0.2636951804161072,
+        "tolerance": 0.011843503000964865
+      },
+      {
+        "exceedances": 13209,
+        "draws": 50000,
+        "empirical": 0.26418,
+        "theoretical": 0.2636951804161072,
+        "tolerance": 0.011843503000964865
+      },
+      {
+        "exceedances": 13101,
+        "draws": 50000,
+        "empirical": 0.26202,
+        "theoretical": 0.2636951804161072,
+        "tolerance": 0.011843503000964865
+      },
+      {
+        "exceedances": 13172,
+        "draws": 50000,
+        "empirical": 0.26344,
+        "theoretical": 0.2636951804161072,
+        "tolerance": 0.011843503000964865
+      },
+      {
+        "exceedances": 13189,
+        "draws": 50000,
+        "empirical": 0.26378,
+        "theoretical": 0.2636951804161072,
+        "tolerance": 0.011843503000964865
+      }
+    ],
+    "interpretation": "Finite synthetic check of the disjoint-window construction; convergence is proved in the article."
+  },
+  "1f": {
+    "aggregate_fixture": {
+      "count": 1,
+      "time": 2
+    },
+    "profiles": 616,
+    "monotone_equalities": 356,
+    "strict_inequalities": 158,
+    "fixtures": {
+      "nonincreasing": {
+        "replacement_count": 1,
+        "admissions_until_first_selection": 1
+      },
+      "older_weight_larger": {
+        "replacement_count": 1,
+        "admissions_until_first_selection": 3
+      }
+    },
+    "mismatches": 0
+  },
+  "requested_benchmark_discrepancies": [],
+  "status": "scientific checks passed"
+}

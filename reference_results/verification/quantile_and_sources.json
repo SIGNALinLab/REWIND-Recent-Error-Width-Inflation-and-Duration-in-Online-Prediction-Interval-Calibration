@@ -1,0 +1,19 @@
+{
+  "archived_strict_quantile": {
+    "quantile_vectors": 2892,
+    "vectors_with_ties": 2784,
+    "vectors_with_exact_mass_at_zero": 96,
+    "probability_identities": 108
+  },
+  "irregular_clock": {
+    "synthetic_clock_and_delay_combinations": 2187,
+    "distinct_release_schedules": 304,
+    "admissible_full_paths_checked": 170588,
+    "prefix_checks": "all admissible prefixes, including exact clock equality",
+    "boundary_cases": "both full and empty intervals reached"
+  },
+  "supplemental_table_origins": {
+    "cells": 132,
+    "saved_files": 5
+  }
+}

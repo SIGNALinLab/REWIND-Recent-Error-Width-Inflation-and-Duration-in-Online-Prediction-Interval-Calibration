@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "cases": {
+    "aci_interleaved_scores": 1,
+    "aci_level_one_selects_older_maximum": 19,
+    "aci_rank_on_older_scores": 209,
+    "aci_upper_group": 335,
+    "actual_miss_step_and_table_rank": 3,
+    "full_and_renormalized_archived_crossings_agree": 955,
+    "geometric_table_cells": 12,
+    "identity_full_kernel_and_exact_older_rule": 955,
+    "identity_without_complete_separation": 570,
+    "interleaved_boundary_counterexample": 1,
+    "secondary_float_boundary_changes": 0,
+    "separated_above": 854,
+    "separated_below": 385,
+    "separated_equality": 39
+  },
+  "source": "reference/pace.py:68-72 and reference/replay.py:51,59",
+  "precision": "Nominal exact arithmetic compared with isolated archived binary64 statements; boundary changes of a separately normalized floating implementation are counted.",
+  "calibration_on_study_data": false
+}

@@ -1,0 +1,26 @@
+{
+  "lone": {
+    "oldest_to_newest": [
+      0,
+      0,
+      1
+    ],
+    "current_width_ratio": 2.0
+  },
+  "adjacent_pair": {
+    "oldest_to_newest": [
+      0,
+      1,
+      1
+    ],
+    "current_width_ratio": 2.0
+  },
+  "two_earlier": {
+    "oldest_to_newest": [
+      1,
+      1,
+      0
+    ],
+    "current_width_ratio": 2.0
+  }
+}

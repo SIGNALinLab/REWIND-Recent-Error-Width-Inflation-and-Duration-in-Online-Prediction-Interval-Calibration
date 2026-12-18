@@ -1,0 +1,13 @@
+utility,family,status,issues
+Aalborg,model median,ok,17420
+Aalborg,model median,three_same_run_labels_unavailable,6010
+Aalborg,past load,ok,17420
+Aalborg,past load,three_same_run_labels_unavailable,6010
+Germany,model median,ok,16704
+Germany,model median,recent_label_without_saved_same_run_ACI,1080
+Germany,model median,release_order_uncertified,354
+Germany,model median,three_same_run_labels_unavailable,1294
+Germany,past load,ok,16704
+Germany,past load,recent_label_without_saved_same_run_ACI,1080
+Germany,past load,release_order_uncertified,354
+Germany,past load,three_same_run_labels_unavailable,1294

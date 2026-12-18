@@ -1,0 +1,20 @@
+{
+  "scope": "Post hoc; supplied saved German native outputs.",
+  "selected_slots": 291480,
+  "selected_above": 4827,
+  "selected_fraction_exact": "1609/97160",
+  "run_day_records_with_uncertain_issue_times": 256,
+  "example": {
+    "split": "validation",
+    "window": "pre_service",
+    "case_id": "M1_fault_5",
+    "station": "M1__substation_11",
+    "engine": "chronos2",
+    "lead_min": "30",
+    "day": "17857",
+    "possible_additional_issue_times": "99"
+  },
+  "admitted_score_denominator": null,
+  "admitted_above_threshold": null,
+  "decision": "Omitted. Selected-slot rows repeat or omit admissions; the release-order audit leaves possible additional issues. No complete all-admissions table with source target, center and native issuance scale is included. A full admission rate and an empirical f/q comparison are unidentified from these returns."
+}

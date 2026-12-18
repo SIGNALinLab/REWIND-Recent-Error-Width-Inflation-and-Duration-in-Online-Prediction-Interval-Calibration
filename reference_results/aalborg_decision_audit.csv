@@ -1,0 +1,9 @@
+criterion,engine,comparison,threshold,archived,recomputed,difference,passed
+non_tied_customers,all,>=,8,32,32,0,True
+two_sided_sign,all,<=,0.05,1.5366822481155396e-08,1.5366822481155396e-08,0.0,True
+majority_favors_aci,all,>,1,31,31,0,True
+relative_gain,all,>=,0.05,0.17094451798848959,0.17094451798848959,0.0,True
+both_model_directions,chronos2,>,0.0,0.4605990690454185,0.4605990690454185,0.0,True
+both_coverages,chronos2,>=,0.78,0.8053811908613532,0.8053811908613532,0.0,True
+both_model_directions,timesfm3,>,0.0,0.40583283323638364,0.40583283323638364,0.0,True
+both_coverages,timesfm3,>=,0.78,0.8073855179358094,0.8073855179358094,0.0,True

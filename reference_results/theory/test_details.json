@@ -1,0 +1,86 @@
+{
+  "ACI_floating_boundary": {
+    "different_from_real_arithmetic": 0,
+    "fixtures": 23
+  },
+  "ACI_initial_min_extremes": 20,
+  "R1_synthetic": {
+    "duplicate_sources": 199,
+    "intervals": 225,
+    "online_sources": 214
+  },
+  "R2_synthetic": {
+    "associated_width": 0.0,
+    "intervals_in_stream": 225,
+    "older_excluded_score": 1000000000.0,
+    "unselected_active_max": 10000.0
+  },
+  "R3_synthetic": {
+    "median_half_widths": [
+      0,
+      4
+    ],
+    "variants": 3
+  },
+  "R4_synthetic": {
+    "issue_time_ratios": [
+      1.0,
+      1000.0,
+      1000000000.0
+    ]
+  },
+  "R6_synthetic": {
+    "batched_release": true,
+    "included_at_equality": true,
+    "pending_counts": [
+      0,
+      1,
+      2
+    ],
+    "streams": 4
+  },
+  "R7_synthetic": {
+    "equal_center_score_differences": [
+      10.0,
+      -40.0
+    ]
+  },
+  "aggregate_radius_slopes": {
+    "one_selected": 0.2,
+    "one_unselected": 0.0
+  },
+  "arbitrary_replacements": {
+    "breaking_subsets_by_size": {
+      "1": 0,
+      "2": 22
+    },
+    "minimum_count": 2,
+    "n": 10,
+    "rho": 0.93
+  },
+  "block_parameter_combinations": 120,
+  "boundary_mass_case": {
+    "all_equal_source_index": 1,
+    "clean_cumulative": 8,
+    "decay": 1,
+    "extreme_source_index": 9,
+    "k": 2,
+    "n": 10,
+    "p_total": 8
+  },
+  "correction_clips_reached": [
+    1.25,
+    0.85
+  ],
+  "endpoint_rounding": {
+    "center": 72057594037927936,
+    "exact_width": 2,
+    "stored_width": 0
+  },
+  "floating_boundary": {
+    "different_from_real_arithmetic": 5,
+    "fixtures": 12
+  },
+  "independent_quadrature_subintervals": 4096,
+  "minimum_formula_cases": 16
+}

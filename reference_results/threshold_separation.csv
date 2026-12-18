@@ -1,0 +1,13 @@
+utility,family,threshold,min_distance_from_threshold
+Aalborg,model median,1.0,0.00011215509566930848
+Aalborg,model median,1.5,0.00032653439693253183
+Aalborg,model median,2.0,0.00014005971161434871
+Aalborg,past load,1.0,4.3173438303956146e-05
+Aalborg,past load,1.5,0.0019364959455294706
+Aalborg,past load,2.0,0.0009644072655794478
+Germany,model median,1.0,0.0003352507855226561
+Germany,model median,1.5,0.00023529304369751536
+Germany,model median,2.0,0.0003088788406131471
+Germany,past load,1.0,0.0002030326594988363
+Germany,past load,1.5,2.2897395320464753e-05
+Germany,past load,2.0,0.0019200515190420653

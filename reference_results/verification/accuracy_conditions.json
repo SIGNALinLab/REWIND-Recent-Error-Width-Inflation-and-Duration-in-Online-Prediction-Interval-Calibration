@@ -1,0 +1,66 @@
+{
+  "binomial_equal_weights": {
+    "marginal": "1/4",
+    "iid_probability": "5/32",
+    "perfect_dependence_probability": "1/4"
+  },
+  "moment_boundary": {
+    "count": 2,
+    "tail_index": 1,
+    "moment_order": 2,
+    "pure_power_limit": "infinite",
+    "with_log_factor_limit": "1",
+    "truncated_integrals": [
+      {
+        "log_cutoff": 1,
+        "pure_power_integral": "1",
+        "with_log_factor_integral": "1/2"
+      },
+      {
+        "log_cutoff": 4,
+        "pure_power_integral": "4",
+        "with_log_factor_integral": "4/5"
+      },
+      {
+        "log_cutoff": 16,
+        "pure_power_integral": "16",
+        "with_log_factor_integral": "16/17"
+      },
+      {
+        "log_cutoff": 64,
+        "pure_power_integral": "64",
+        "with_log_factor_integral": "64/65"
+      }
+    ]
+  },
+  "german_peak": {
+    "members": 5,
+    "distinct_source_issues": 3,
+    "seed": 3203,
+    "saved_width_kw": 1077090.0602728366,
+    "contribution_sum_kw": 1077090.0602728366,
+    "contributions_by_source_kw": {
+      "2016-12-11T17:40:00+00:00": 94.35065771764619,
+      "2016-12-12T03:30:00+00:00": 1722.801759582163,
+      "2016-12-12T03:50:00+00:00": 1075272.9078555368
+    },
+    "largest_contribution_fraction": 0.998312905777963
+  },
+  "initial_count_probability_enclosures": [
+    {
+      "lower_exact": "1713536461633989933333567964556319053065288841729558549315099/71670314687500000000000000000000000000000000000000000000000000",
+      "upper_exact": "1754661338512787804893535168040210638449674733825839453902332843/73390402240000000000000000000000000000000000000000000000000000000",
+      "agree_to_eight_decimal_places": true
+    },
+    {
+      "lower_exact": "42054780550210210187727510805709920280013026647407079858366772707/44584669360800000000000000000000000000000000000000000000000000000",
+      "upper_exact": "69225976216255832505562855818330635403326979827720773009982665967/73390402240000000000000000000000000000000000000000000000000000000",
+      "agree_to_eight_decimal_places": true
+    },
+    {
+      "lower_exact": "2409764687030961802703570585963693886334164398348159035518672657/73390402240000000000000000000000000000000000000000000000000000000",
+      "upper_exact": "585572818977308488319866631882260702851518380717489069355024036351/17833867744320000000000000000000000000000000000000000000000000000000",
+      "agree_to_eight_decimal_places": true
+    }
+  ]
+}
