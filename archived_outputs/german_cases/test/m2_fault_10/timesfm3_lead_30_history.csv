@@ -1,0 +1,3 @@
+day,engine,lead_min,floor_kw,historical_n,history_bound,online_n,online_bound,scored_bound
+18281,timesfm3,30,0.0015821309089660645,512,0,252,0,0
+18282,timesfm3,30,0.0015821309089660645,512,0,159,0,0

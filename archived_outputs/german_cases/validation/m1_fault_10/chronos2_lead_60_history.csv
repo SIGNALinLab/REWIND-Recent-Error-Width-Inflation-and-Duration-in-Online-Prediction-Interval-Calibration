@@ -1,0 +1,3 @@
+day,engine,lead_min,floor_kw,historical_n,history_bound,online_n,online_bound,scored_bound
+18336,chronos2,60,0.0026083884835243227,512,4,288,56,16
+18337,chronos2,60,0.0026083884835243227,512,4,235,88,37

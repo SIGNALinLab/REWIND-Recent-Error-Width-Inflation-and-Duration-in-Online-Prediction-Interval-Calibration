@@ -1,0 +1,29 @@
+{
+  "status": "evaluated",
+  "replicated": true,
+  "customers": 32,
+  "aci_wins": 31,
+  "pace_wins": 1,
+  "ties": 0,
+  "two_sided_p": 1.5366822481155396e-08,
+  "pace_mean": 2.534248867635938,
+  "aci_mean": 2.1010329164950368,
+  "mean_difference": 0.433215951140901,
+  "relative_gain": 0.17094451798848959,
+  "coverage_by_engine": {
+    "chronos2": 0.8053811908613532,
+    "timesfm3": 0.8073855179358094
+  },
+  "difference_by_engine": {
+    "chronos2": 0.4605990690454185,
+    "timesfm3": 0.40583283323638364
+  },
+  "gates": {
+    "non_tied_customers": true,
+    "two_sided_sign": true,
+    "majority_favors_aci": true,
+    "relative_gain": true,
+    "both_model_directions": true,
+    "both_coverages": true
+  }
+}
