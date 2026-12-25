@@ -328,7 +328,7 @@ Each command checks the SHA-256 of every file, including files already present. 
 
 #### Downloading by hand
 
-Download each file from its publisher record, give it the name shown above and place it in the input folder with this layout:
+Run `python fetch_timesfm_code.py` from the repository root to fetch the TimesFM code and license. Download the datasets and model weights from their publisher records and save them in the input folder as shown below.
 
 ```text
 REWIND_inputs/
@@ -429,7 +429,7 @@ The plan and run record are unchanged. They identify the study files by the fing
 #### Reproducibility notes
 
 > [!NOTE]
-> **Exact comparison.** Regenerated result files and vector figures must match the stored copies byte for byte. Two recorded native rounding differences in the near-threshold proof fixtures are accepted only for the documented pair of exact hashes.
+> **Exact comparison.** Level A compares regenerated results and vector figures with the stored copies byte for byte. For `.gz` files, it compares the decompressed contents. Two recorded native rounding differences in the near-threshold proof fixtures are accepted only for the documented pair of exact hashes.
 
 > [!NOTE]
 > **Isolation.** Level A uses the supplied interpreter for all calculations. The local Python installation runs only the launcher. Level A copies the calculation files and runtime to a temporary folder, checks every file, blocks network access and records which files each process opens.
