@@ -422,9 +422,9 @@ The `verify-german-inputs` stage checks the clocks and targets of the 44 German 
 python controlled_experiments/rerun_experiments.py
 ```
 
-The script checks the frozen plan and program against their fingerprints, builds a private runtime from `REWIND_software/` (the interpreter and the numpy wheel), reruns the experiments and compares the output with `controlled_experiments/results/`. It ends with `RESULT REPRODUCED` or `RESULT NOT REPRODUCED`. Expect 30 to 90 minutes on one CPU core. Output is written to `regenerated_results/controlled_experiments_<time>`.
+The script checks the frozen plan and program against their fingerprints, builds a private runtime from `REWIND_software/` (the interpreter and the numpy wheel), reruns the experiments and compares the output with `controlled_experiments/results/`. A completed comparison prints `RESULT REPRODUCED` or `RESULT NOT REPRODUCED`. If an error prevents the comparison from finishing, the script prints `RESULT NOT DONE`. Expect 30 to 90 minutes on one CPU core. Output is written to `regenerated_results/controlled_experiments_<time>`.
 
-The plan and run record are unchanged. They identify the study files by the fingerprints recorded when the plan was frozen, before the repository was organized. The package name and manifest fingerprint therefore refer to the authors' working copy. The rerun script checks the same study routines against their individual SHA-256 values.
+The plan and run record are unchanged. They identify the study files by the fingerprints recorded when the plan was frozen, before the repository was organized. The package name and manifest fingerprint therefore refer to the authors' working copy. The rerun script checks the same study routines against their individual SHA-256 values. For each score distribution, the intervention schedule in Section 3 of the plan assigns 133 or 134 streams to each of the 15 phases of the replacement cycle.
 
 #### Reproducibility notes
 
