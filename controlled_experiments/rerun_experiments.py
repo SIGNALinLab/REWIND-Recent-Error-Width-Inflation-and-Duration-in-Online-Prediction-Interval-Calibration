@@ -1,15 +1,15 @@
 """Rerun the frozen controlled experiments and compare the output with the stored results.
 
-Standard library only; Python 3.10 or newer on Windows. About 30 to 90 minutes on one CPU core.
-No repository file, software file or stored result is changed. Everything is
-written into a new folder regenerated_results/controlled_experiments_<time> of the repository.
+The launcher uses only the standard library and requires Python 3.10 or newer on Windows.
+A run takes about 30 to 90 minutes on one CPU core. All output goes to a new folder,
+regenerated_results/controlled_experiments_<time>. The original files and stored results stay unchanged.
 
     python rerun_experiments.py [--repository DIR] [--software DIR]
 
-Defaults: the repository that holds this folder and its REWIND_software folder. The run uses the Level A
-interpreter and the locked numpy wheel, each file compared with the software index. The three
-result tables must be identical, byte for byte, to those in results/ ; summary.json must be
-identical apart from the recorded running time.
+By default, the repository root is the parent of this script's directory, and the software is in
+REWIND_software/ at the root. The script checks the Level A interpreter files and the locked numpy
+wheel against the software index. The three result tables must match those in results/ byte for byte.
+Only the running time may differ in summary.json.
 """
 import argparse
 import csv
@@ -162,7 +162,7 @@ if __name__ == "__main__":
         print("STOP.", exc)
         print("RESULT NOT DONE")
         raise SystemExit(1)
-    except Exception as exc:                                  # unexpected: say plainly where things stand
+    except Exception as exc:                                  # Limit the exception text to 300 characters.
         print("STOP. Unexpected problem:", type(exc).__name__, str(exc)[:300])
         print("RESULT NOT DONE")
         raise SystemExit(1)

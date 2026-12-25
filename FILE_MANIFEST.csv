@@ -1,10 +1,10 @@
 path,sha256,purpose
-FILE_MANIFEST.csv,5cd2c74a18e7e6236f3e9ecbee73436aebb55a4aec3d73cdcc74fe799fc84460,SHA-256 of canonical CSV with the manifest digest cell empty
+FILE_MANIFEST.csv,3fb5300333c3bc3f9cdf8ab994312fee063ca693d53defc5a9270bd2b17eb20b,SHA-256 of canonical CSV with the manifest digest cell empty
 .gitattributes,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da,Keeps every file byte for byte on checkout.
 .gitignore,d86a03483af49f624b67020c80d10a7cdc5aa03775c35afad8eab24ed8eff4a7,Keeps regenerated output and fetched code out of commits.
 CITATION.cff,d1cd369a4b901e9bdbfc7b3f493702cf58848e27e61f4b05d76908d22144668a,Citation record.
 LICENSE,53d2c4f28d9aa794af7875bb9df03155a44dc4658d267773c02299a495a292c6,License notice and third-party terms.
-README.md,11a602ce656cd61b5c587c4f190f532b857025ee4ba7301514d782aac151de90,Repository guide.
+README.md,5efd6dda921e51b70ecdeabcadcaf0147edabb8c89a4339958735d8483dc87fd,Repository guide.
 archived_outputs/aalborg/chronos2/customer_0011b3a3b9988f195728_intervals.csv.gz,6a4012b062eaf70a61abfca3c07138bdfd419af85ecb4bdcca627488f2faecfb,Archived study output read by the calculations.
 archived_outputs/aalborg/chronos2/customer_00202a477988211cf32e_intervals.csv.gz,1f29a793bb42e1ffae8fec2b28273fd0a2a5472c3aff40885828a41feeb71289,Archived study output read by the calculations.
 archived_outputs/aalborg/chronos2/customer_002b572cf45ea59a676b_intervals.csv.gz,5bd2dcb0c328ac89b7edf4ad716ed8a450bd5cc4392577e8797f7475aa31f802,Archived study output read by the calculations.
@@ -482,7 +482,7 @@ audit/verify_saved_evidence.py,e9254386a3ccb335fe39a26879872c460cfcc84a79a30b9f8
 audit/verify_width_and_miss_classifications.py,b2f252885435e89d2a2bade2d9bf70e444664c8d637b81bcd718f6fc2caa6f54,Check script used by the calculation or kept as a standalone check.
 controlled_experiments/plan/controlled_experiments_plan.md,0624aeddb5cb109b37bddd1fd674aa2c095b8165edd17e715a31acdac125d810,The frozen plan of the controlled experiments.
 controlled_experiments/program/controlled_experiments.py,506275778283afc64e456e2d68729d6534086d456fb788379e33f2465b42a3be,The frozen program of the controlled experiments.
-controlled_experiments/rerun_experiments.py,cbd98dfbe7be19289ff31b7c02c901942909e3ffdf3148d6abf0c15ee21e6552,Reruns the controlled experiments and compares them with the stored results.
+controlled_experiments/rerun_experiments.py,369915cf8d40e9b37cb25464339ecce256fdef4b1fdc5e93b40684b72b7fac2a,Reruns the controlled experiments and compares them with the stored results.
 controlled_experiments/results/census.csv,78d5fe8240cd163ecc1986d44aff0c2e66a6fe1bdf3f72d008f3f9031f2f039d,Stored result of the controlled experiments: census of the state space.
 controlled_experiments/results/offsets.csv,0971953f4f38cebf230afb3e664e135e26a90953cec0f5481fec2041914498bf,Stored result of the controlled experiments: results by offset.
 controlled_experiments/results/result_hashes.json,080dbfab8697481a6b1552337d077adf92a04b915811dd73daa6a24c787a50df,SHA-256 values of the stored controlled-experiment results.
@@ -498,7 +498,7 @@ environment/theory_requirements.txt,6979eeaed30ec7f45ff725f33240136e49c396fdf8a5
 environment/timesfm_license.txt,3e36db7240d23adb6ac6d7d931892dcc5706a14a7d31581f08c35d2f25736dfd,"TimesFM Non-Commercial License, which applies to the TimesFM model weights."
 environment/timesfm_model_configuration.json,ff17bbc07b792c5a904cca265b8468579d736a4fe84981da25eb871b0a125bc6,Configuration file of the TimesFM model.
 environment/timesfm_source.json,a69dfc53cb05e420a59c1a24b714938784c7cac6ec5c2162026df5c3f2d770f7,"Publisher, commit and SHA-256 values of the TimesFM inference code."
-fetch_timesfm_code.py,c8e066cf6b2584d44a149bb173b9afb651f9300f5a8cf51fe917b6eee04cd195,Downloads the TimesFM inference code from its publisher and checks every file.
+fetch_timesfm_code.py,4ac6ebf67b5dc25ab5686e1c23680a5a74d8b8b2c13f4d43cc676c6bd0162900,Downloads the TimesFM inference code from its publisher and checks every file.
 input_data/aalborg_smoke.json,35cd4f6c6f8332863da7cbacd32557ad4f590c8ef88c086cfcbcfada07ab2a61,Settings and input SHA-256 values of the Level B customer-day.
 input_data/downloads.json,4f467e84154edb60b4409d50a37286bc580a9f8adfec254033ba33b43368c1ec,"Identifiers, versions and SHA-256 values of the public data and model files."
 input_data/forecast_replay_settings.json,6f6f35555430c8170122d26700a23bba81947c9952055ed227a0ba40b8277627,Forecast replay settings and model identities.

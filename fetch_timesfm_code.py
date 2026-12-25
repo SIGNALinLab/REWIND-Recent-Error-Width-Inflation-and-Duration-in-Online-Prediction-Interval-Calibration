@@ -1,10 +1,10 @@
-"""Download the TimesFM inference code that Level B uses from its publisher.
+"""Download the TimesFM inference code for Level B.
 
-The twelve Python files and the licence file are taken from the public repository
-https://github.com/google-research/timesfm at the commit recorded in
-environment/timesfm_source.json. Every file is compared with its recorded SHA-256
-before it is written to source_code/forecast_inference/vendor/. Existing files are
-checked, not replaced. Standard library only.
+The script uses only the standard library. It downloads twelve Python files and
+the licence file from https://github.com/google-research/timesfm at the commit
+recorded in environment/timesfm_source.json. It checks each file against its
+recorded SHA-256 before writing it to source_code/forecast_inference/vendor/.
+Files already present are checked and left in place.
 
     python fetch_timesfm_code.py
 """

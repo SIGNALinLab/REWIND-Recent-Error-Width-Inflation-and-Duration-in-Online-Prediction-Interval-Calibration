@@ -87,7 +87,7 @@ Strict weighted quantiles | PACE | ACI | Breakdown count | Delayed feedback | Ge
 </div>
 
 > [!NOTE]
-> **Source basis:** The article is the basis for the scientific statements in this README. The repository holds the code, the archived study outputs that the calculations read and the stored results that regenerated output is compared with. The article itself is not part of the repository.
+> **The REWIND article** is the source of the scientific statements in this README. The article itself is not included. The repository contains the code, the archived study outputs that serve as inputs and the reference results for comparison.
 
 ---
 
@@ -101,14 +101,14 @@ A past forecast error can determine the widths of several later prediction inter
 
 The repository reproduces three kinds of results:
 
-1. the theory checks that accompany the proofs (17 synthetic tests);
-2. the post hoc analyses of German and Danish heat-load forecasts, which compare Population-based Adaptive Conformal Ensembles (PACE) with adaptive conformal inference (ACI); and
-3. the controlled experiments with complete state records.
+1. The theory checks that accompany the proofs (17 synthetic tests).
+2. Post hoc analyses of German and Danish heat-load forecasts comparing Population-based Adaptive Conformal Ensembles (PACE) with adaptive conformal inference (ACI).
+3. Controlled experiments with complete state records.
 
 #### Limitations
 
-- The heat-load analyses start from archived forecasts of two fixed pretrained models. The repository does not regenerate the forecasts of the full cohorts; Level B repeats one enrolled customer-day and verifies the public German inputs.
-- Level A and the controlled experiments run on 64-bit Windows, because exact agreement depends on the supplied interpreter and library files.
+- The heat-load analyses use archived forecasts from two fixed pretrained models. The repository does not regenerate forecasts for the full cohorts. Level B repeats the forecasts for one enrolled customer-day and verifies the public German inputs.
+- Level A and the controlled experiments run on 64-bit Windows because exact agreement depends on the supplied interpreter and library files.
 
 ---
 
@@ -118,10 +118,10 @@ The repository reproduces three kinds of results:
 
 <kbd>🟩 STUDY OUTPUTS</kbd>
 
-1. <ins>Selection criterion and breakdown count</ins>: an exact selection criterion for positive age weights; for weights nonincreasing in age, the upper replacement breakdown count, its relation to first selection after a separated shift, and a sharp bound on selection duration.
-2. <ins>Tail probability and moments</ins>: for independent, identically distributed scores, the breakdown count determines the leading power of the tail probability of the tracker quantile and, together with the score distribution, which moments are finite.
+1. <ins>Selection criterion and breakdown count</ins>: an exact selection criterion for positive age weights. For weights nonincreasing in age, the study gives the upper replacement breakdown count, relates it to first selection after a separated shift and proves a sharp bound on selection duration.
+2. <ins>Tail probability and moments</ins>: for independent, identically distributed scores, the breakdown count determines the leading power in the tail probability of the tracker quantile. Together with the score distribution, it determines which moments are finite.
 3. <ins>Irregular feedback</ins>: a bound on time-averaged ACI miscoverage when labels are released at irregular forecast times.
-4. <ins>Heat-load analyses</ins>: PACE and ACI interval widths compared on German and Danish heat-load forecasts and grouped by recent exceedances; German traces that identify which past errors contributed to the issued widths.
+4. <ins>Heat-load analyses</ins>: comparisons of PACE and ACI interval widths for German and Danish heat-load forecasts, grouped by recent exceedances. The German traces identify which past errors contributed to the issued widths.
 5. <ins>Controlled experiments</ins>: simulated score streams with complete state records that test the exact statements directly.
 
 ---
@@ -162,15 +162,15 @@ The repository reproduces three kinds of results:
 ├── input_data/                    # Protocols, settings and dataset release records
 ├── archived_outputs/              # Archived study outputs read by the calculations
 ├── reference_results/             # Stored results that regenerated files must match
-├── reported_values/               # Stored generated values and figure files for comparison
+├── reported_values/               # Reference values and figures for comparison
 ├── controlled_experiments/
 │   ├── plan/                      # Frozen plan
 │   ├── program/                   # Frozen program
 │   ├── results/                   # Stored results and run record
-│   └── rerun_experiments.py       # Reruns the experiments and compares
+│   └── rerun_experiments.py       # Reruns the experiments and compares results
 ├── environment/                   # Library lock, calculation file list, model records
 ├── REWIND_software/               # Windows interpreter and 14 library wheels
-├── FILE_MANIFEST.csv              # SHA-256 and description of every repository file
+├── FILE_MANIFEST.csv              # SHA-256 checksums and file descriptions
 ├── CITATION.cff
 ├── LICENSE
 └── README.md
@@ -194,21 +194,21 @@ Some messages in the code use the study's internal labels: E21 for the pinned GP
   <kbd>🟪 Level B: PyTorch 2.7.1 + CUDA</kbd>
 </p>
 
-**Launcher.** Any Python 3.10 or newer starts `run_all.py`. The launcher uses the standard library only.
+**Launcher.** `run_all.py` requires Python 3.10 or newer and uses only the standard library.
 
-**Level A and controlled experiments.** Nothing needs to be installed. The launcher builds a private runtime from `REWIND_software/` (CPython 3.12 for 64-bit Windows and the 14 wheels recorded in `environment/requirements.lock`, among them numpy 2.3.5, pandas 2.2.3 and matplotlib 3.10.8) and compares every file with `REWIND_software/files.csv`. That index also lists a typesetting distribution (paths beginning with `r/`) that was used only to typeset the article; no workflow in this repository needs it, and it is not included.
+**Level A and controlled experiments.** No installation is required. The launcher builds a private runtime from `REWIND_software/` and checks each file against `REWIND_software/files.csv`. The folder contains CPython 3.12 for 64-bit Windows and the 14 wheels listed in `environment/requirements.lock`, including numpy 2.3.5, pandas 2.2.3 and matplotlib 3.10.8. The index entries beginning with `r/` refer to software used only to typeset the article. The workflows do not need this software, so it is omitted.
 
-**Level B.** A separate Python environment with a CUDA GPU is required. The recorded package versions are chronos-forecasting 2.2.2, huggingface-hub 0.36.2, numpy 2.1.3, pandas 2.3.3, safetensors 0.8.0, torch 2.7.1+cu126 and transformers 4.57.6; the GPU check compares the installed versions with the recorded ones. The hardware used for the study includes a GeForce GTX 1080 Ti.
+**Level B.** A separate Python environment with a CUDA GPU is required. The recorded versions are chronos-forecasting 2.2.2, huggingface-hub 0.36.2, numpy 2.1.3, pandas 2.3.3, safetensors 0.8.0, torch 2.7.1+cu126 and transformers 4.57.6. The GPU check verifies that the installed versions match. The study hardware included a GeForce GTX 1080 Ti.
 
 > [!IMPORTANT]
-> **Use a short folder path.** The launcher refuses file paths of 200 characters or more, and the rerun of the controlled experiments needs shorter paths still. Keep the path of the repository folder to 70 characters or fewer; clone into a short folder, for example:
+> **Use a short folder path.** Keep the full path to the repository folder at 70 characters or fewer. The launcher rejects file paths of 200 characters or more, and the controlled experiments need shorter paths. The command below clones the repository into a folder named `REWIND`.
 >
 > ```bash
 > git clone https://github.com/SIGNALinLab/REWIND-Recent-Error-Width-Inflation-and-Duration-in-Online-Prediction-Interval-Calibration.git REWIND
 > ```
 
 > [!NOTE]
-> **Files must stay byte for byte.** The repository sets `* -text` in `.gitattributes`, so Git does not convert line endings. Do not edit or re-save repository files before a run; the launcher compares every file with `FILE_MANIFEST.csv`.
+> **Keep the files unchanged.** The `* -text` setting in `.gitattributes` prevents Git from converting line endings. The launcher checks file contents against `FILE_MANIFEST.csv`, so do not edit or re-save files before a run.
 
 ---
 
@@ -218,7 +218,7 @@ Some messages in the code use the study's internal labels: E21 for the pinned GP
 
 <kbd>🟦 EXTERNAL INPUTS FOR LEVEL B</kbd>
 
-Level A and the controlled experiments need none of the files below. Level B needs them in one input folder outside the repository; the default is a folder named `REWIND_inputs` beside the repository folder, and `--inputs` selects another one. The launcher compares each file with its recorded SHA-256 before use. The files are not redistributed in this repository.
+Only Level B requires the inputs listed below. Store the datasets and model weights in one folder outside the repository. By default, the launcher looks for `REWIND_inputs` beside the repository folder. Use `--inputs` to specify another location. The launcher verifies each file's SHA-256 before use. These files are not redistributed here.
 
 <div align="center">
 
@@ -273,7 +273,7 @@ Level A and the controlled experiments need none of the files below. Level B nee
 
 </div>
 
-The publisher titles of the two datasets are "Three years of hourly data from 3021 smart heat meters installed in Danish residential buildings" (Aalborg) and "PreDist Dataset - Operational data of district heating substations labelled with faults and maintenance information" (German).
+The publishers list the two datasets as "Three years of hourly data from 3021 smart heat meters installed in Danish residential buildings" (Aalborg) and "PreDist Dataset - Operational data of district heating substations labelled with faults and maintenance information" (German).
 
 Model revisions and code commit:
 
@@ -302,7 +302,7 @@ ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42  chronos2/model
 a7592b0a8432baee54483254e5647856911ce69e09d09a9bb65904b2d98f17da  timesfm3/model.safetensors
 ```
 
-The TimesFM inference code consists of 12 files under `src/timesfm3/` and the file `LICENSE` of the publisher's repository; their SHA-256 values are recorded in `environment/timesfm_source.json` and `fetch_timesfm_code.py`. The two model configuration files are part of this repository (`environment/chronos_model_configuration.json` and `environment/timesfm_model_configuration.json`); the launcher supplies them.
+The TimesFM inference code comes from 12 files under `src/timesfm3/` in the publisher's repository. The download also includes the publisher's `LICENSE` file. The SHA-256 values are recorded in `environment/timesfm_source.json` and `fetch_timesfm_code.py`. The launcher supplies both model configurations from this repository (`environment/chronos_model_configuration.json` and `environment/timesfm_model_configuration.json`).
 
 #### Downloading with the launcher
 
@@ -314,17 +314,17 @@ python -I -B run_all.py --level B --stage download-data --german-url <PreDist ad
 python -I -B run_all.py --level B --stage download-models
 ```
 
-Replace `<PreDist address>` with the address of the PreDist file at its publisher:
+Replace `<PreDist address>` with the following PreDist download URL from Zenodo.
 
 ```text
 https://zenodo.org/records/19496480/files/predist_dataset.zip
 ```
 
 - `fetch_timesfm_code.py` downloads the TimesFM inference code from the publisher's repository at the commit above and writes it to `source_code/forecast_inference/vendor/`.
-- `download-data` downloads the Aalborg archive from its Zenodo record and stores it under its name in the input folder. With `--german-url` it also downloads the PreDist archive from the address given; without that option it downloads the Aalborg archive only.
-- `download-models` downloads `model.safetensors` of both models from Hugging Face at the revisions above.
+- `download-data` saves the Aalborg archive from Zenodo under the input file name shown above. It downloads the PreDist archive only if you supply its address with `--german-url`.
+- `download-models` downloads `model.safetensors` for each model from Hugging Face at the revisions listed above.
 
-Each command verifies the SHA-256 of every file. A file that is already present is verified and not downloaded again.
+Each command checks the SHA-256 of every file, including files already present. Only missing files are downloaded.
 
 #### Downloading by hand
 
@@ -401,20 +401,20 @@ python -I -B run_all.py --stage verify-inputs --check
 python -I -B run_all.py --level A --check
 ```
 
-The first command lists the stages. The second compares every repository file with `FILE_MANIFEST.csv` and the list of calculation files with its fingerprint. The third runs the calculations in a temporary folder outside the repository, without network access, and compares all output with the stored copies. It takes a few minutes and ends with `PASS` or `FAIL`. The regenerated files are written to a new folder `regenerated_results/level_a_<time>`, and a report archive is written to `regenerated_results/run_report.zip`.
+`--list` shows the available stages. The `verify-inputs` stage checks the repository files against `FILE_MANIFEST.csv` and verifies the fingerprint of the calculation file list. Level A runs the calculations offline in a temporary folder outside the repository and compares all output with the stored copies. The run takes a few minutes and ends with `PASS` or `FAIL`. The launcher writes the regenerated files to a new folder, `regenerated_results/level_a_<time>`, and the report to `regenerated_results/run_report.zip`.
 
 The stages `analyses`, `tables-figures`, `generated-values` and `proof-tests` run the same complete calculation; `--resume` reuses a matching calculation checkpoint.
 
 #### Level B: public data to one customer-day
 
-After the downloads described above, start the launcher with the interpreter of the Level B environment, or pass the path of that interpreter with `--gpu-python` (shown as `<gpu-python>`):
+After downloading the inputs, run the launcher with the Level B Python interpreter or specify its path with `--gpu-python` (shown below as `<gpu-python>`).
 
 ```bash
 python -I -B run_all.py --level B --stage verify-german-inputs --check --gpu-python <gpu-python>
 python -I -B run_all.py --level B --smoke --check --gpu-python <gpu-python>
 ```
 
-The first command checks the clocks and targets of the 44 German cases against the public archive; it runs no forecast. The second prepares one enrolled Aalborg customer-day, runs forecast inference with both models on the GPU, repeats the interval calibration and the scores, and compares the result with the recorded digests.
+The `verify-german-inputs` stage checks the clocks and targets of the 44 German cases against the public archive without running forecasts. With `--smoke`, the launcher prepares data for one enrolled Aalborg customer-day and runs both forecast models on the GPU. It then recalibrates the intervals, recomputes the scores and compares the results with the recorded digests.
 
 #### Controlled experiments
 
@@ -424,7 +424,7 @@ python controlled_experiments/rerun_experiments.py
 
 The script checks the frozen plan and program against their fingerprints, builds a private runtime from `REWIND_software/` (the interpreter and the numpy wheel), reruns the experiments and compares the output with `controlled_experiments/results/`. It ends with `RESULT REPRODUCED` or `RESULT NOT REPRODUCED`. Expect 30 to 90 minutes on one CPU core. Output is written to `regenerated_results/controlled_experiments_<time>`.
 
-The plan and the run record are reproduced unchanged. They identify the study files by the fingerprints recorded when the plan was frozen, before this repository was arranged, so the package name and the manifest fingerprint that they cite refer to the authors' working copy. The rerun script checks the same study routines by their individual SHA-256 values.
+The plan and run record are unchanged. They identify the study files by the fingerprints recorded when the plan was frozen, before the repository was organized. The package name and manifest fingerprint therefore refer to the authors' working copy. The rerun script checks the same study routines against their individual SHA-256 values.
 
 #### Reproducibility notes
 
@@ -432,10 +432,10 @@ The plan and the run record are reproduced unchanged. They identify the study fi
 > **Exact comparison.** Regenerated result files and vector figures must match the stored copies byte for byte. Two recorded native rounding differences in the near-threshold proof fixtures are accepted only for the documented pair of exact hashes.
 
 > [!NOTE]
-> **Isolation.** Level A does not use the Python installation that starts the launcher for any calculation. It copies the calculation files and the supplied runtime to a temporary folder, checks every file, blocks network access and records every file that each process opens.
+> **Isolation.** Level A uses the supplied interpreter for all calculations. The local Python installation runs only the launcher. Level A copies the calculation files and runtime to a temporary folder, checks every file, blocks network access and records which files each process opens.
 
 > [!NOTE]
-> **Additional stored records.** `reference_results/verification/` also holds records of further checks made during the study, and `audit/` holds four standalone check scripts (`check_irregular_clock.py`, `check_width_stratification.py`, `verify_accuracy_conditions.py` and `verify_quantile_and_sources.py`). The launcher does not rerun these four scripts. The reported values are generated from the regenerated results.
+> **Additional checks.** `reference_results/verification/` contains records of other checks made during the study. The launcher does not run the four standalone scripts in `audit/` (`check_irregular_clock.py`, `check_width_stratification.py`, `verify_accuracy_conditions.py` and `verify_quantile_and_sources.py`). It computes the reported values from the results of the current run.
 
 ---
 
@@ -451,9 +451,9 @@ The plan and the run record are reproduced unchanged. They identify the study fi
   <kbd>🟪 Calibrators: PACE | ACI</kbd>
 </p>
 
-No model is trained in this study, so the repository contains no training code. The forecasts come from two fixed pretrained models, Chronos-2 and TimesFM 3.0, used at the revisions listed above without fine-tuning. PACE and ACI are online calibrators: they have no training phase and update their state as measured targets are released.
+The study uses the two pretrained models, Chronos-2 and TimesFM 3.0, at the fixed revisions listed above. Neither model is trained or fine-tuned in this study, and the repository contains no training code. The online calibrators PACE and ACI require no training phase. They update their state as measured targets are released.
 
-Testing consists of the comparisons described under Main workflows. The Aalborg comparison of ACI and PACE scores follows a prespecified protocol (`input_data/protocol/aalborg_protocol.md`); the German matched-method score comparison was exploratory.
+Testing consists of the comparisons described under Main workflows. The Aalborg comparison of ACI and PACE scores follows a prespecified protocol (`input_data/protocol/aalborg_protocol.md`). The German matched-method score comparison was exploratory.
 
 ---
 
@@ -468,7 +468,7 @@ Testing consists of the comparisons described under Main workflows. The Aalborg 
 - [Chronos-2](https://huggingface.co/amazon/chronos-2)
 - [TimesFM weights](https://huggingface.co/google/timesfm-3.0-pytorch) and [TimesFM code](https://github.com/google-research/timesfm)
 
-Each dataset record names a related journal article; the article cites both.
+The REWIND article cites the journal papers listed in the two dataset records.
 
 ---
 
