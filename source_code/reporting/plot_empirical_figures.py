@@ -50,18 +50,18 @@ def figures(res,out):
         color=teal if r.source_issue_ns==a else rust if r.source_issue_ns==b else '#697782'
         ax.vlines(i,1,r.z,color=color,alpha=.55);ax.scatter(i,r.z,s=22,color=color,zorder=3)
     ax.set_yscale('log');ax.set_ylim(.8,18000);ax.set_xticks(xx,[time(k) for k in early.source_issue_ns],rotation=50,ha='right')
-    ax.set_ylabel('Absolute error / source scale');ax.set_xlabel('Source issue (UTC)');ax.set_title('A  Source scores',loc='left')
+    ax.set_ylabel('Absolute error / source scale');ax.set_xlabel('Source issue (UTC)');ax.set_title('(a)  Source scores',loc='left')
     ax=axs[1];x=np.arange(len(shown))
     ax.bar(x,shown.slots_a,color=teal,label=time(a)+' source');ax.bar(x,shown.slots_b,bottom=shown.slots_a,color=rust,label=time(b)+' source')
     ax.bar(x,shown.extreme_slots-shown.slots_a-shown.slots_b,bottom=shown.slots_a+shown.slots_b,color=other,label='Other extremes')
-    ax.set_ylim(0,15.6);ax.set_yticks([0,5,10,15]);ax.set_ylabel('Selected slots');ax.set_title('B  Source selection',loc='left')
+    ax.set_ylim(0,15.6);ax.set_yticks([0,5,10,15]);ax.set_ylabel('Selected slots');ax.set_title('(b)  Source selection',loc='left')
     ax.set_xticks(x,[time(k) for k in shown.index],rotation=50,ha='right');ax.set_xlabel('Forecast issue (UTC)')
     ax.legend(loc='upper center',bbox_to_anchor=(.51,-.38),ncol=2,frameon=False,fontsize=6.2,handlelength=1.0,columnspacing=.7)
     ax=axs[2]
     for j,seed in enumerate(wp.columns):
         ax.plot(x,wp[seed],color=('#185a73','#af512c','#54a3a0')[j],marker=('o','s','^')[j],lw=1.25,ms=3.5,label=str(seed))
     ax.set_xticks(x,[time(k) for k in shown.index],rotation=50,ha='right');ax.set_xlabel('Forecast issue (UTC)')
-    ax.set_ylabel('Interval width (MW)');ax.set_title('C  Issued width',loc='left')
+    ax.set_ylabel('Interval width (MW)');ax.set_title('(c)  Issued width',loc='left')
     ax.legend(loc='upper center',bbox_to_anchor=(.50,-.38),ncol=3,frameon=False,fontsize=6.2,columnspacing=.5,handlelength=1.1)
     for ax in axs:ax.grid(axis='y',alpha=.28,lw=.55)
     savefig(fig,out,'german-source-to-width')

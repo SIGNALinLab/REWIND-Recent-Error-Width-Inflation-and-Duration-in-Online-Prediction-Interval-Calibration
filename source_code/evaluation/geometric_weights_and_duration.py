@@ -151,7 +151,7 @@ def figure(df,dst):
     plt.rcParams.update({'font.size':8,'font.family':'DejaVu Sans','pdf.fonttype':42,'svg.fonttype':'none','svg.hashsalt':'monotone-tracker-duration-v1','axes.spines.right':False,'axes.spines.top':False})
     fig,axes=plt.subplots(1,2,figsize=(7.05,3.55))
     fig.subplots_adjust(left=.08,right=.974,bottom=.34,top=.87,wspace=.28)
-    for k,(ax,field,title) in enumerate(zip(axes,['breakdown','last_intact_age'],['A   Tracker breakdown count','B   Last intact age of a pair'])):
+    for k,(ax,field,title) in enumerate(zip(axes,['breakdown','last_intact_age'],['(a)   Tracker breakdown count','(b)   Last intact age of a pair'])):
         if k==0:
             mx=int(df[field].max()); colors=plt.get_cmap('viridis')(np.linspace(.12,.95,mx))
             lower=1;ticks=[1,5,10,15,20,25,mx];lab='Replaced labels'

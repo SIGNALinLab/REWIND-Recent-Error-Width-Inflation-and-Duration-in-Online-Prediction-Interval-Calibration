@@ -1,5 +1,5 @@
 path,sha256,purpose
-FILE_MANIFEST.csv,9f1b9c14346f847128c4577cf242fdfe606752c33610fac870e1b16fbc24c033,SHA-256 of canonical CSV with the manifest digest cell empty
+FILE_MANIFEST.csv,8f1b2172899ed83b9b39d834e6dbee3819102fd8673f2caf02799c997aeaf354,SHA-256 of canonical CSV with the manifest digest cell empty
 .gitattributes,705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da,Keeps every file byte for byte on checkout.
 .gitignore,d86a03483af49f624b67020c80d10a7cdc5aa03775c35afad8eab24ed8eff4a7,Keeps regenerated output and fetched code out of commits.
 CITATION.cff,d1cd369a4b901e9bdbfc7b3f493702cf58848e27e61f4b05d76908d22144668a,Citation record.
@@ -472,7 +472,7 @@ archived_outputs/german_cases/validation/m2_normal_70/timesfm3_lead_60_trace.csv
 archived_outputs/study_records/decision.json,20b97a9bb0a63162efede5593a932efef90e797f8b10fb7c2dff7732bdc3e072,Archived study output read by the calculations.
 audit/check_irregular_clock.py,f3f094a5026404a2cd34bd06b4e8572a97f27bab9e41726aa5456ee6cb956838,Check script used by the calculation or kept as a standalone check.
 audit/check_width_stratification.py,27aab26def551c2f43db5fdd48d93781464f00fd2bf44db00846288fcf75c4d6,Check script used by the calculation or kept as a standalone check.
-audit/figure_verification.json,04e0157f978101b96082f6fb71b6abe1b0a4217c38d502b03f2af905734d29f0,SHA-256 values of the stored and regenerated figure files.
+audit/figure_verification.json,14099f59242c7ed24a24923bdfd881881f8bad4497359170df9df686e9948703,SHA-256 values of the stored and regenerated figure files.
 audit/smoke_controls.json,352813ec749ec177e43d8b897b7da6208359d734373f01b3abc3c9ccb460062f,Recorded digests of the Level B customer-day.
 audit/supplement_value_origins.py,5fb8dd81639bd13bd3df46cbdfe67b44fdd7885032555fd867b1803944d536b6,Check script used by the calculation or kept as a standalone check.
 audit/verify_accuracy_conditions.py,7efa5c3d5094a6c6b06be3d62d0d3a2c2dc9804de30fc6bec442e91b2c7da26f,Check script used by the calculation or kept as a standalone check.
@@ -491,7 +491,7 @@ controlled_experiments/results/streams.csv,f02740c0d9feea203a8fad4969df915bfdb7a
 controlled_experiments/results/summary.json,3ddd20daa36bb1637154e32acf3f964f4ccd0158e7277194d9d4d507de491a56,Stored result of the controlled experiments: summary values.
 environment/chronos_model_configuration.json,ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031,Configuration file of the Chronos-2 model.
 environment/chronos_model_receipt.json,a324fdd72164e97d120872badb2934b1c378473e405f53a41b5be3ba8156784b,Record of the Chronos-2 model files.
-environment/computation.csv,fcbb954fed1def922e63a89aba30ec36edd12f3d78e50ad0960ff6bb3e417599,"List of the files that make up the calculation, with their SHA-256 values."
+environment/computation.csv,20f81e669782804f72cd735b24d42bdd8468f81b973c4d4269dd990bd5836abc,"List of the files that make up the calculation, with their SHA-256 values."
 environment/requirements.lock,8115c2d688b27a16a4d25b9d6d665b59e074e3df1357ed0eddcda5bb9c88cef4,Library versions and wheel SHA-256 values for Level A; package versions for Level B.
 environment/software.json,8484d41af17d0631531795ebdf31be5f5e71ed55692123ec20e126721a55468a,File count and index SHA-256 of the software in REWIND_software.
 environment/theory_requirements.txt,6979eeaed30ec7f45ff725f33240136e49c396fdf8a5ef12964fb2960c8a5d1e,Library requirements of the theory checks.
@@ -575,12 +575,12 @@ reference_results/weight_duration_grid.csv.gz,e41cc05c1148c1c0e8c344446499d609e7
 reference_results/width_failures.csv,ca72942ab301c9df15641f1914d2bf09e7ce7a9614b347e403ca9c055170aea6,Stored result that the regenerated result is compared with.
 reference_results/width_reconstructions.csv.gz,861a39d275b63ed6aafbf1d4b5805bb37a1e7ed78cef1532b833575c4d51f094,Stored result that the regenerated result is compared with.
 reference_results/zero_miss_widths.csv,f66007a2b82bc29dbb42ad05b570e5e9f0566116c1e77145ed09b93a64c42303,Stored result that the regenerated result is compared with.
-reported_values/figures/german_source_to_width.pdf,6f1e903dc8ce5ae0ff4fcc5e10ff5a3f548a5ae321b9ea33ea8da225403fb2f2,Stored figure that the regenerated figure is compared with.
-reported_values/figures/german_source_to_width.svg,42212468ef48c5d05dfd1b472e930f4b45c71586dc7bbb852ab8dde09e6c1ab7,Stored figure that the regenerated figure is compared with.
+reported_values/figures/german_source_to_width.pdf,84627413f400263a332b90a782957712919d54cc25cd03ac2d9d104c3afe057b,Stored figure that the regenerated figure is compared with.
+reported_values/figures/german_source_to_width.svg,3ac50f5a9b9b669bdc9dd9ddfa09731ed71f2fc06ae67aff22a69756dedcbbe3,Stored figure that the regenerated figure is compared with.
 reported_values/figures/matched_width_ratios.pdf,25c0f12303bc597edde0942fa3bf499fd1a7ebd00d493f36a217a75c509f2722,Stored figure that the regenerated figure is compared with.
 reported_values/figures/matched_width_ratios.svg,deeb3a8105b3047cf1668e4fc8eef16544f524d7c3d08ecbbe9d68c602be94d2,Stored figure that the regenerated figure is compared with.
-reported_values/figures/weight_duration.pdf,a05c80fdb504a08c858148bc09d14a6f34674bb106ffe989ffce8247bb3681aa,Stored figure that the regenerated figure is compared with.
-reported_values/figures/weight_duration.svg,d96861e3bf89ea40f02a685f250a41b8d814cffce549f9d09e40da141e312ce2,Stored figure that the regenerated figure is compared with.
+reported_values/figures/weight_duration.pdf,0ea555edfec34d1f05ab74386dc10d114f86bce8ec0085ebd4d9a723b5a1bb11,Stored figure that the regenerated figure is compared with.
+reported_values/figures/weight_duration.svg,1bc7c7c24705c5f526b0d588eea134a1e396d1161f7661bf04282a8225c04905,Stored figure that the regenerated figure is compared with.
 reported_values/generated_theory_values.tex,d0e82e1f54c9cde05af06a096183291fdd92718188b482aacf08f3b06b1a949e,Stored values of the theory checks that the regenerated values are compared with.
 reported_values/rewind_values.tex,134e17f4a5783c2c6e061faf286ad40b645ed0f3f20bf0143c377b381e0a7366,Stored generated values that the regenerated values are compared with.
 reported_values/supplement/derived_tables.tex,efcfc559cd14208547b7d8773ccc96486304b13800d3e9202fb40739facf60e7,Stored generated values that the regenerated values are compared with.
@@ -588,7 +588,7 @@ reported_values/supplement/supplement_values.tex,c6c748913c7c55f7cb5dd4ef085f59c
 reported_values/supplement/value_origins.csv,00618d5c437fe9889726699d473e8d573c82d07ae7b6624616c662af5995b3c3,Stored generated values that the regenerated values are compared with.
 reported_values/value_origins.csv,1626d8a27a080bfea545a3d96869907f80ec58f256bdc9db8b00dc01657e7250,Stored generated values that the regenerated values are compared with.
 run_all.bat,2c6dbe99fab02435b6253050db15a3ecc90ecc6b6632458475f362f06e1d9096,Windows entry point that forwards its arguments to run_all.py.
-run_all.py,b5908a6a639137f8976855a2e19d4d01f56552d7692b89294820b29e83ca9283,Launcher for the Level A and Level B reproduction workflows.
+run_all.py,31e1e3c080708aad5648aef20fb8694c5e03b50c5ce861068d69ee56beef65e5,Launcher for the Level A and Level B reproduction workflows.
 source_code/data_preparation/aalborg_meters.py,635b75ead5c76c8e59a784273f021a894f1e1c03ae503b137622d32317d6f402,Data preparation and input verification.
 source_code/data_preparation/german_lead_grid.py,dcb6ae5116cce8b9562d7bfebeb2df76bccec29ed365e06f7e2dd068ca1c4ac7,Data preparation and input verification.
 source_code/data_preparation/german_observation_clock.py,7a2a091bc8732098ef13bb3eec52e342757c08d770dedde73cc51d8a5c03116d,Data preparation and input verification.
@@ -602,7 +602,7 @@ source_code/evaluation/analyze_saved_intervals.py,e42f493ae316bd1d1cd84bbc5b79cd
 source_code/evaluation/block_duration_tests.py,a5feff6b313ad28f96e6990a01de4262a0bf4ee27f43838a72082da9a7d3a0ec,"Evaluation of interval widths, exceedances and scores."
 source_code/evaluation/changepoint_example.py,ce2fdd21cad9539a8d294d70c05077874427de1e55effccfd6ac0b602fc6cf17,"Evaluation of interval widths, exceedances and scores."
 source_code/evaluation/effective_quantile_levels.py,fe1468b82806f5db7d73fd4ee29053e4535c9584462f304102cd2ed2540b96fa,"Evaluation of interval widths, exceedances and scores."
-source_code/evaluation/geometric_weights_and_duration.py,6dc08429d2872c4458451e4920cdea23996422c849c0c263dea6f33b37b85f68,"Evaluation of interval widths, exceedances and scores."
+source_code/evaluation/geometric_weights_and_duration.py,6ecb640ac8a5506c880a8b70c9e53c647e22cbbcd6c72c621a36ace5b5a8d932,"Evaluation of interval widths, exceedances and scores."
 source_code/evaluation/german_label_release_clock.py,04b16550eb96358437df662850aca69497dd631575d6a7fca14576fd696ee97c,"Evaluation of interval widths, exceedances and scores."
 source_code/evaluation/initial_profile_probabilities.py,82202f1fba7dfc8f3eed9ae549f966166a9c57b3155fe6f1a2b19401f7ced325,"Evaluation of interval widths, exceedances and scores."
 source_code/evaluation/matched_interval_scores.py,b0cf6e57660e747613a4dcda66e440d4050af7a26514cfa802c2141cbb5c717a,"Evaluation of interval widths, exceedances and scores."
@@ -623,7 +623,7 @@ source_code/interval_calibration/replay_german_comparators.py,fbc943c11b00590de8
 source_code/reporting/generate_distributional_supplement.py,e519b22d7a04cb5ac59c845965d759dfd5f4d4b575c0ce3dde46caf94909f938,Calculation workflow and generation of the reported values.
 source_code/reporting/generate_manuscript_values.py,1aa22132a772bc6efba88ad2c71da5892c9f93894061befed240c38388391cfa,Calculation workflow and generation of the reported values.
 source_code/reporting/generate_supplement_values.py,90300814ba3439a3297111a12a5de23d124dd79d164f6d16ca398def7401819e,Calculation workflow and generation of the reported values.
-source_code/reporting/plot_empirical_figures.py,745698264f64a5c0e9ad84db755bd5d3c93afe56e868e804df88540c3b9c7b8b,Calculation workflow and generation of the reported values.
+source_code/reporting/plot_empirical_figures.py,3a87d51a72df37e5ef5117e8a5eb3479049349e2025b91847485019ff8493288,Calculation workflow and generation of the reported values.
 source_code/reporting/study_workflow.py,6b4f8cfdab7517cc1d6de5dc96bfb7704b87ab6c260baa80dc0714602aba1eb3,Calculation workflow and generation of the reported values.
 source_code/theory_checks/LICENSE-SVML.txt,c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9,License terms of the reference power table.
 source_code/theory_checks/foundation_runner.py,15cdab961a1385a3306ab747bc0f6539589d4be845d552b50fef3d3c3dae0d50,Theory check that accompanies the proofs.
