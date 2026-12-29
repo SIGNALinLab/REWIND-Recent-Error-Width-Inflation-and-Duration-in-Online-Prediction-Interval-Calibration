@@ -485,7 +485,7 @@ Until the article is published, please cite it as a submitted manuscript togethe
   author       = {Alorf, Abdulaziz and Alshwairek, Ahmed},
   title        = {{REWIND}: Recent-Error Width Inflation and Duration in Online Prediction-Interval Calibration},
   howpublished = {GitHub repository},
-  year         = {2026},
+  year         = {2027},
   url          = {https://github.com/SIGNALinLab/REWIND-Recent-Error-Width-Inflation-and-Duration-in-Online-Prediction-Interval-Calibration},
   note         = {Article submitted to Mathematics (MDPI)}
 }
