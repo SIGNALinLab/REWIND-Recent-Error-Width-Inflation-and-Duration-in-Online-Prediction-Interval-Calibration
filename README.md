@@ -1,7 +1,7 @@
 <h1 align="center">📈 REWIND: Recent-Error Width Inflation and Duration in Online Prediction-Interval Calibration</h1>
 
 <p align="center">
-Reproduction repository for the REWIND study by Abdulaziz Alorf and Ahmed Alshwairek (SIGNAL Lab, Qassim University).<br>
+Reproduction repository for the REWIND study by Abdulaziz Alorf and Ahmed M. Alshwairekh (SIGNAL Lab, Qassim University).<br>
 Strict weighted quantiles | PACE | ACI | Breakdown count | Delayed feedback | German and Danish heat-load forecasts
 </p>
 
@@ -67,7 +67,7 @@ Strict weighted quantiles | PACE | ACI | Breakdown count | Delayed feedback | Ge
     </tr>
     <tr>
       <td align="left">Authors</td>
-      <td align="left">Abdulaziz Alorf (Electrical Engineering Department); Ahmed Alshwairek (Mechanical Engineering Department)</td>
+      <td align="left">Abdulaziz Alorf (Electrical Engineering Department); Ahmed M. Alshwairekh (Mechanical Engineering Department)</td>
     </tr>
     <tr>
       <td align="left">Research group</td>
@@ -482,7 +482,7 @@ Until the article is published, please cite it as a submitted manuscript togethe
 
 ```bibtex
 @misc{alorf2026rewind,
-  author       = {Alorf, Abdulaziz and Alshwairek, Ahmed},
+  author       = {Alorf, Abdulaziz and Alshwairekh, Ahmed},
   title        = {{REWIND}: Recent-Error Width Inflation and Duration in Online Prediction-Interval Calibration},
   howpublished = {GitHub repository},
   year         = {2027},
